@@ -1,0 +1,688 @@
+EPOCH - 1 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 467 Odd FIDs : 472
+Generated flows : 2198 Completed (noted) : 2198 Missing : 0
+Noted flows : 2198
+Noted SRPT flows : 505 Average FCT : 436.724 Normalized : 1.08824
+Noted deadline flows : 256 Deadlines met : 248 Percentage met : 96.875
+Noted throughput flows : 97 Tail min bw : 0.025604 % below min bw : 0.0103093 95th percentile bw : 0.189834
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 61 Average CCT : 1540.29 Normalized : 1.17505
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+474.0100000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 2 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 475 Odd FIDs : 477
+Generated flows : 1946 Completed (noted) : 1946 Missing : 0
+Noted flows : 1946
+Noted SRPT flows : 530 Average FCT : 414.96 Normalized : 1.10845
+Noted deadline flows : 288 Deadlines met : 281 Percentage met : 97.5694
+Noted throughput flows : 84 Tail min bw : 0.0536463 % below min bw : 0 95th percentile bw : 0.196329
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 48 Average CCT : 1726.31 Normalized : 1.28916
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+448.78
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 3 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 479 Odd FIDs : 480
+Generated flows : 1763 Completed (noted) : 1763 Missing : 0
+Noted flows : 1763
+Noted SRPT flows : 359 Average FCT : 645.035 Normalized : 1.09685
+Noted deadline flows : 450 Deadlines met : 440 Percentage met : 97.7778
+Noted throughput flows : 82 Tail min bw : 0.0147809 % below min bw : 0.0121951 95th percentile bw : 0.0748108
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1637.32 Normalized : 1.28861
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+408.00999999999993
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 4 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 472 Odd FIDs : 479
+	Generated flows : 1954 Completed (noted) : 1954 Missing : 0
+Noted flows : 1954
+Noted SRPT flows : 531 Average FCT : 373.757 Normalized : 1.11558
+Noted deadline flows : 215 Deadlines met : 210 Percentage met : 97.6744
+Noted throughput flows : 89 Tail min bw : 0.0477533 % below min bw : 0.011236 95th percentile bw : 0.161349
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 49 Average CCT : 1728.65 Normalized : 1.3035
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+440.92
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 5 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 476 Odd FIDs : 473
+Generated flows : 1838 Completed (noted) : 1838 Missing : 0
+Noted flows : 1838
+Noted SRPT flows : 392 Average FCT : 431.084 Normalized : 1.10217
+Noted deadline flows : 353 Deadlines met : 335 Percentage met : 94.9008
+Noted throughput flows : 84 Tail min bw : 0.0478022 % below min bw : 0.0119048 95th percentile bw : 0.109488
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 51 Average CCT : 1609.11 Normalized : 1.32772
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+452.83000000000004
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 6 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 485 Odd FIDs : 489
+Generated flows : 1543 Completed (noted) : 1543 Missing : 0
+Noted flows : 1543
+Noted SRPT flows : 465 Average FCT : 490.72 Normalized : 1.12265
+Noted deadline flows : 254 Deadlines met : 247 Percentage met : 97.2441
+Noted throughput flows : 107 Tail min bw : 0.0443001 % below min bw : 0.0280374 95th percentile bw : 0.0553976
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 26 Average CCT : 1906.35 Normalized : 1.31108
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+483.12
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 7 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 476 Odd FIDs : 478
+Generated flows : 1742 Completed (noted) : 1742 Missing : 0
+Noted flows : 1742
+Noted SRPT flows : 573 Average FCT : 504.103 Normalized : 1.12393
+Noted deadline flows : 197 Deadlines met : 188 Percentage met : 95.4315
+Noted throughput flows : 125 Tail min bw : 0.0067038 % below min bw : 0.016 95th percentile bw : 0.0864307
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 46 Average CCT : 1617.8 Normalized : 1.42598
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+538.2199999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 8 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 475 Odd FIDs : 481
+Generated flows : 1805 Completed (noted) : 1805 Missing : 0
+Noted flows : 1805
+Noted SRPT flows : 645 Average FCT : 405.02 Normalized : 1.13625
+Noted deadline flows : 87 Deadlines met : 83 Percentage met : 95.4023
+Noted throughput flows : 128 Tail min bw : 0.00425826 % below min bw : 0.015625 95th percentile bw : 0.0959067
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 44 Average CCT : 1693.15 Normalized : 1.39064
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+578.4600000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 9 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 484 Odd FIDs : 485
+Generated flows : 1625 Completed (noted) : 1625 Missing : 0
+Noted flows : 1625
+Noted SRPT flows : 476 Average FCT : 520.915 Normalized : 1.15622
+Noted deadline flows : 257 Deadlines met : 228 Percentage met : 88.716
+Noted throughput flows : 121 Tail min bw : 0.00793971 % below min bw : 0.0165289 95th percentile bw : 0.102827
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 31 Average CCT : 2211.96 Normalized : 1.65188
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+651.5899999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 10 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 490 Odd FIDs : 486
+Generated flows : 1467 Completed (noted) : 1467 Missing : 0
+Noted flows : 1467
+Noted SRPT flows : 465 Average FCT : 478.588 Normalized : 1.1146
+Noted deadline flows : 284 Deadlines met : 244 Percentage met : 85.9155
+Noted throughput flows : 121 Tail min bw : 0.00164253 % below min bw : 0.140496 95th percentile bw : 0.0129728
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 24 Average CCT : 1962.9 Normalized : 1.41083
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+687.5599999999998
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 11 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 488 Odd FIDs : 486
+Generated flows : 1500 Completed (noted) : 1500 Missing : 0
+Noted flows : 1500
+Noted SRPT flows : 469 Average FCT : 550.926 Normalized : 1.14606
+Noted deadline flows : 331 Deadlines met : 265 Percentage met : 80.0604
+Noted throughput flows : 121 Tail min bw : 0.000399581 % below min bw : 0.157025 95th percentile bw : 0.00120741
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 26 Average CCT : 2149.08 Normalized : 1.56194
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+718.4699999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 12 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 492 Odd FIDs : 487
+Generated flows : 1318 Completed (noted) : 1318 Missing : 0
+Noted flows : 1318
+Noted SRPT flows : 488 Average FCT : 525.755 Normalized : 1.13867
+Noted deadline flows : 295 Deadlines met : 254 Percentage met : 86.1017
+Noted throughput flows : 118 Tail min bw : 0.00164788 % below min bw : 0.110169 95th percentile bw : 0.00555816
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 21 Average CCT : 1775.1 Normalized : 1.55191
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+704.4799999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 13 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 484 Odd FIDs : 481
+Generated flows : 1721 Completed (noted) : 1721 Missing : 0
+Noted flows : 1721
+Noted SRPT flows : 677 Average FCT : 409.165 Normalized : 1.1871
+Noted deadline flows : 78 Deadlines met : 74 Percentage met : 94.8718
+Noted throughput flows : 141 Tail min bw : 0.100775 % below min bw : 0 95th percentile bw : 0.163643
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 35 Average CCT : 2292.8 Normalized : 1.8535
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+775.5500000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 14 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 491 Odd FIDs : 487
+Generated flows : 1405 Completed (noted) : 1405 Missing : 0
+Noted flows : 1405
+Noted SRPT flows : 534 Average FCT : 489.051 Normalized : 1.11553
+Noted deadline flows : 205 Deadlines met : 182 Percentage met : 88.7805
+Noted throughput flows : 125 Tail min bw : 1.73584e-08 % below min bw : 0.24 95th percentile bw : 0.000205563
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 22 Average CCT : 1597.84 Normalized : 1.29652
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+754.3100000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 15 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 494 Odd FIDs : 495
+Generated flows : 1220 Completed (noted) : 1220 Missing : 0
+Noted flows : 1220
+Noted SRPT flows : 547 Average FCT : 563.51 Normalized : 1.26041
+Noted deadline flows : 221 Deadlines met : 192 Percentage met : 86.8778
+Noted throughput flows : 115 Tail min bw : 0.0462419 % below min bw : 0.00869565 95th percentile bw : 0.169007
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 11 Average CCT : 2430.45 Normalized : 1.79153
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+790.0400000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 16 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 493 Odd FIDs : 493
+Generated flows : 1333 Completed (noted) : 1333 Missing : 0
+Noted flows : 1333
+Noted SRPT flows : 648 Average FCT : 402.901 Normalized : 1.15864
+Noted deadline flows : 81 Deadlines met : 70 Percentage met : 86.4198
+Noted throughput flows : 121 Tail min bw : 0.0152573 % below min bw : 0.198347 95th percentile bw : 0.0283868
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 14 Average CCT : 2410.09 Normalized : 1.72468
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+779.3299999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 17 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 492 Odd FIDs : 490
+Generated flows : 1329 Completed (noted) : 1329 Missing : 0
+Noted flows : 1329
+Noted SRPT flows : 534 Average FCT : 397.963 Normalized : 1.16276
+Noted deadline flows : 199 Deadlines met : 185 Percentage met : 92.9648
+Noted throughput flows : 130 Tail min bw : 0.0027043 % below min bw : 0.00769231 95th percentile bw : 0.236394
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 18 Average CCT : 2044.9 Normalized : 1.70703
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+787.4300000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 18 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 496 Odd FIDs : 497
+Generated flows : 1166 Completed (noted) : 1166 Missing : 0
+Noted flows : 1166
+Noted SRPT flows : 482 Average FCT : 542.019 Normalized : 1.23661
+Noted deadline flows : 238 Deadlines met : 209 Percentage met : 87.8151
+Noted throughput flows : 153 Tail min bw : 0.0308636 % below min bw : 0.0130719 95th percentile bw : 0.146343
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 7 Average CCT : 2828.23 Normalized : 1.8343
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+854.11
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 19 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 492 Odd FIDs : 493
+Generated flows : 1241 Completed (noted) : 1241 Missing : 0
+Noted flows : 1241
+Noted SRPT flows : 562 Average FCT : 390.904 Normalized : 1.12978
+Noted deadline flows : 227 Deadlines met : 200 Percentage met : 88.1057
+Noted throughput flows : 126 Tail min bw : 1.20945e-07 % below min bw : 0.222222 95th percentile bw : 9.05616e-05
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 15 Average CCT : 1617.61 Normalized : 1.35905
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+789.6099999999998
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 20 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 494 Odd FIDs : 493
+Generated flows : 1296 Completed (noted) : 1296 Missing : 0
+Noted flows : 1296
+Noted SRPT flows : 526 Average FCT : 524.059 Normalized : 1.29306
+Noted deadline flows : 277 Deadlines met : 257 Percentage met : 92.7798
+Noted throughput flows : 128 Tail min bw : 0.0551696 % below min bw : 0 95th percentile bw : 0.16623
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 13 Average CCT : 2653.2 Normalized : 1.98689
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+801.04
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 21 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 497 Odd FIDs : 496
+Generated flows : 1147 Completed (noted) : 1147 Missing : 0
+Noted flows : 1147
+Noted SRPT flows : 549 Average FCT : 602.737 Normalized : 1.27729
+Noted deadline flows : 214 Deadlines met : 192 Percentage met : 89.7196
+Noted throughput flows : 124 Tail min bw : 0.0420731 % below min bw : 0.00806452 95th percentile bw : 0.157859
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 7 Average CCT : 2080.54 Normalized : 1.6452
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+822.37
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 22 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 498 Odd FIDs : 497
+Generated flows : 1082 Completed (noted) : 1082 Missing : 0
+Noted flows : 1082
+Noted SRPT flows : 584 Average FCT : 539.932 Normalized : 1.28906
+Noted deadline flows : 191 Deadlines met : 165 Percentage met : 86.3874
+Noted throughput flows : 130 Tail min bw : 0.0158331 % below min bw : 0.0153846 95th percentile bw : 0.161192
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 5 Average CCT : 1859.88 Normalized : 1.75401
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+870.5000000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 23 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 489 Odd FIDs : 492
+Generated flows : 1439 Completed (noted) : 1439 Missing : 0
+Noted flows : 1439
+Noted SRPT flows : 700 Average FCT : 375.599 Normalized : 1.15971
+Noted deadline flows : 78 Deadlines met : 70 Percentage met : 89.7436
+Noted throughput flows : 108 Tail min bw : 0.0204194 % below min bw : 0.175926 95th percentile bw : 0.0274569
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 1877.2 Normalized : 1.48691
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+906.2499999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 24 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 497 Odd FIDs : 497
+Generated flows : 1089 Completed (noted) : 1089 Missing : 0
+Noted flows : 1089
+Noted SRPT flows : 613 Average FCT : 503.642 Normalized : 1.16991
+Noted deadline flows : 185 Deadlines met : 163 Percentage met : 88.1081
+Noted throughput flows : 76 Tail min bw : 0.000435269 % below min bw : 0.197368 95th percentile bw : 0.00116554
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 6 Average CCT : 1584.92 Normalized : 1.42551
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+863.0399999999998
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 25 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 498 Odd FIDs : 499
+Generated flows : 1081 Completed (noted) : 1081 Missing : 0
+Noted flows : 1081
+Noted SRPT flows : 561 Average FCT : 525.729 Normalized : 1.32822
+Noted deadline flows : 259 Deadlines met : 244 Percentage met : 94.2085
+Noted throughput flows : 99 Tail min bw : 0.024574 % below min bw : 0.020202 95th percentile bw : 0.15687
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 3 Average CCT : 2926.81 Normalized : 2.22519
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+857.2800000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 26 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1422 Completed (noted) : 1422 Missing : 0
+Noted flows : 1422
+Noted SRPT flows : 612 Average FCT : 454.801 Normalized : 1.23787
+Noted deadline flows : 142 Deadlines met : 132 Percentage met : 92.9577
+Noted throughput flows : 89 Tail min bw : 0.100775 % below min bw : 0 95th percentile bw : 0.172812
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2505.62 Normalized : 1.83159
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+943.7100000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 27 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 495 Odd FIDs : 496
+Generated flows : 1149 Completed (noted) : 1149 Missing : 0
+Noted flows : 1149
+Noted SRPT flows : 554 Average FCT : 486.758 Normalized : 1.16245
+Noted deadline flows : 247 Deadlines met : 204 Percentage met : 82.5911
+Noted throughput flows : 106 Tail min bw : 0.000156485 % below min bw : 0.160377 95th percentile bw : 0.000792356
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 9 Average CCT : 2034.66 Normalized : 1.50984
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+897.24
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 28 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1371 Completed (noted) : 1371 Missing : 0
+Noted flows : 1371
+Noted SRPT flows : 590 Average FCT : 465.72 Normalized : 1.14647
+Noted deadline flows : 162 Deadlines met : 150 Percentage met : 92.5926
+Noted throughput flows : 88 Tail min bw : 0.111717 % below min bw : 0 95th percentile bw : 0.214903
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 1868.7 Normalized : 1.38079
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+840.9700000000004
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 29 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 484 Odd FIDs : 487
+Generated flows : 1599 Completed (noted) : 1599 Missing : 0
+Noted flows : 1599
+Noted SRPT flows : 726 Average FCT : 391.264 Normalized : 1.17421
+Noted deadline flows : 87 Deadlines met : 80 Percentage met : 91.954
+Noted throughput flows : 76 Tail min bw : 0.0584574 % below min bw : 0 95th percentile bw : 0.180754
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 29 Average CCT : 2072.42 Normalized : 1.62486
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+879.3800000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 30 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 494 Odd FIDs : 497
+Generated flows : 1172 Completed (noted) : 1172 Missing : 0
+Noted flows : 1172
+Noted SRPT flows : 536 Average FCT : 562.298 Normalized : 1.1965
+Noted deadline flows : 291 Deadlines met : 270 Percentage met : 92.7835
+Noted throughput flows : 63 Tail min bw : 0.0416116 % below min bw : 0.031746 95th percentile bw : 0.072415
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 9 Average CCT : 2015.74 Normalized : 1.62139
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+849.5800000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 31 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 491 Odd FIDs : 493
+Generated flows : 1284 Completed (noted) : 1284 Missing : 0
+Noted flows : 1284
+Noted SRPT flows : 449 Average FCT : 639.093 Normalized : 1.18893
+Noted deadline flows : 381 Deadlines met : 366 Percentage met : 96.063
+Noted throughput flows : 75 Tail min bw : 0.169041 % below min bw : 0 95th percentile bw : 0.211517
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 16 Average CCT : 1915.76 Normalized : 1.39011
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+785.9300000000002
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 32 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 492 Odd FIDs : 493
+Generated flows : 1344 Completed (noted) : 1344 Missing : 0
+Noted flows : 1344
+Noted SRPT flows : 614 Average FCT : 410.948 Normalized : 1.2122
+Noted deadline flows : 231 Deadlines met : 218 Percentage met : 94.3723
+Noted throughput flows : 79 Tail min bw : 0.072321 % below min bw : 0 95th percentile bw : 0.186291
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 15 Average CCT : 2279.76 Normalized : 1.69551
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+787.2099999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 33 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 481 Odd FIDs : 479
+Generated flows : 1774 Completed (noted) : 1774 Missing : 0
+Noted flows : 1774
+Noted SRPT flows : 611 Average FCT : 400.402 Normalized : 1.14961
+Noted deadline flows : 110 Deadlines met : 102 Percentage met : 92.7273
+Noted throughput flows : 73 Tail min bw : 0.023486 % below min bw : 0.0136986 95th percentile bw : 0.0992516
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 40 Average CCT : 1931.31 Normalized : 1.4388
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+829.04
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 34 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1391 Completed (noted) : 1391 Missing : 0
+Noted flows : 1391
+Noted SRPT flows : 497 Average FCT : 501.059 Normalized : 1.18259
+Noted deadline flows : 309 Deadlines met : 296 Percentage met : 95.7929
+Noted throughput flows : 51 Tail min bw : 0.0537078 % below min bw : 0 95th percentile bw : 0.126562
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2083.06 Normalized : 1.45277
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+809.4
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 35 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 487 Odd FIDs : 490
+Generated flows : 1389 Completed (noted) : 1389 Missing : 0
+Noted flows : 1389
+Noted SRPT flows : 500 Average FCT : 578.112 Normalized : 1.17759
+Noted deadline flows : 347 Deadlines met : 333 Percentage met : 95.9654
+Noted throughput flows : 49 Tail min bw : 0.100775 % below min bw : 0 95th percentile bw : 0.242516
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 23 Average CCT : 1745.42 Normalized : 1.39657
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+748.32
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 36 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 483 Odd FIDs : 485
+Generated flows : 1598 Completed (noted) : 1598 Missing : 0
+Noted flows : 1598
+Noted SRPT flows : 555 Average FCT : 451.252 Normalized : 1.15063
+Noted deadline flows : 297 Deadlines met : 290 Percentage met : 97.6431
+Noted throughput flows : 62 Tail min bw : 0.054175 % below min bw : 0 95th percentile bw : 0.199361
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 32 Average CCT : 2011.92 Normalized : 1.59226
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+711.45
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 37 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 478 Odd FIDs : 483
+Generated flows : 1761 Completed (noted) : 1761 Missing : 0
+Noted flows : 1761
+Noted SRPT flows : 415 Average FCT : 569.951 Normalized : 1.15215
+Noted deadline flows : 330 Deadlines met : 318 Percentage met : 96.3636
+Noted throughput flows : 85 Tail min bw : 0.038927 % below min bw : 0.0117647 95th percentile bw : 0.183143
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 39 Average CCT : 1872.08 Normalized : 1.34597
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+697.9999999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 38 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 479 Odd FIDs : 480
+Generated flows : 1740 Completed (noted) : 1740 Missing : 0
+Noted flows : 1740
+Noted SRPT flows : 527 Average FCT : 393.525 Normalized : 1.10059
+Noted deadline flows : 289 Deadlines met : 281 Percentage met : 97.2318
+Noted throughput flows : 72 Tail min bw : 0.0887636 % below min bw : 0 95th percentile bw : 0.192708
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1688.59 Normalized : 1.34926
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+652.6499999999999
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 39 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 479 Odd FIDs : 471
+Generated flows : 2114 Completed (noted) : 2114 Missing : 0
+Noted flows : 2114
+Noted SRPT flows : 396 Average FCT : 586.167 Normalized : 1.13805
+Noted deadline flows : 343 Deadlines met : 336 Percentage met : 97.9592
+Noted throughput flows : 63 Tail min bw : 0.0598486 % below min bw : 0 95th percentile bw : 0.172668
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 50 Average CCT : 1787.54 Normalized : 1.2838
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+640.4300000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 40 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 479 Odd FIDs : 479
+Generated flows : 1816 Completed (noted) : 1816 Missing : 0
+Noted flows : 1816
+Noted SRPT flows : 357 Average FCT : 566.073 Normalized : 1.12451
+Noted deadline flows : 424 Deadlines met : 414 Percentage met : 97.6415
+Noted throughput flows : 82 Tail min bw : 0.00101719 % below min bw : 0.0243902 95th percentile bw : 0.343987
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 42 Average CCT : 1866.56 Normalized : 1.39492
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+656.1000000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 41 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 477 Odd FIDs : 482
+Generated flows : 1789 Completed (noted) : 1789 Missing : 0
+Noted flows : 1789
+Noted SRPT flows : 366 Average FCT : 508.949 Normalized : 1.11018
+Noted deadline flows : 413 Deadlines met : 403 Percentage met : 97.5787
+Noted throughput flows : 61 Tail min bw : 0.0482758 % below min bw : 0.0163934 95th percentile bw : 0.190785
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1667.4 Normalized : 1.41501
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+605.19
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 42 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 475 Odd FIDs : 479
+Generated flows : 1843 Completed (noted) : 1843 Missing : 0
+Noted flows : 1843
+Noted SRPT flows : 432 Average FCT : 557.388 Normalized : 1.12185
+Noted deadline flows : 337 Deadlines met : 331 Percentage met : 98.2196
+Noted throughput flows : 71 Tail min bw : 0.046661 % below min bw : 0.0140845 95th percentile bw : 0.156419
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 46 Average CCT : 1707.72 Normalized : 1.29521
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+549.9100000000001
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)
+EPOCH - 43 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+MARKET(PIFO) ************
+Even FIDs: 474 Odd FIDs : 472
+Generated flows : 2043 Completed (noted) : 2043 Missing : 0
+Noted flows : 2043
+Noted SRPT flows : 488 Average FCT : 503.236 Normalized : 1.099
+Noted deadline flows : 302 Deadlines met : 300 Percentage met : 99.3377
+Noted throughput flows : 79 Tail min bw : 0.0622156 % below min bw : 0 95th percentile bw : 0.179885
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 54 Average CCT : 1682.4 Normalized : 1.26154
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Average Price
+513.2
+Generating default bidding policies : SRPT (375.0), Deadline (90000.0), MinBw 10%)

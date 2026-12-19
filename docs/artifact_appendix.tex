@@ -1,0 +1,104 @@
+% USENIX Artifact Appendix for "Bring Your Own Objective: Inter-operability of
+% Network Objectives in Datacenters" (DMart). Paste into the ae_appendix
+% template (https://www.usenix.org/sites/default/files/ae_appendix_template.zip).
+% Fill in the commit hash / DOI marked TODO before submission.
+
+\section{Artifact Appendix}
+
+\subsection{Abstract}
+The artifact contains (i)~the ns-3 implementation of DMart (per-port
+second-price auction queue disciplines, the \texttt{TcpMarket} sender, the
+bid TCP option and the per-objective bidding predictors) together with the
+baselines used in the paper (pFabric, DCTCP, D2TCP, TCP-NewReno, an 8-level
+priority queue, Sincronia emulation, and ns-3 ports of Homa, NDP and
+ExpressPass); (ii)~the offline bidding-policy toolkit (price-signature
+estimation, the deadline/latency/min-bandwidth dynamic programs and the SLO
+inversion of \S4); (iii)~one runner and plotter per evaluated figure
+(Figs.~10--15, 20) that reproduces the simulation results and prints them
+next to the paper's numbers; (iv)~the raw as-run records of the paper's
+drift experiments; and (v)~the Tofino P4 program, eBPF host code and
+experiment tooling of the hardware prototype (\S7) with a scripted demo.
+
+\subsection{Artifact check-list (meta-information)}
+{\small
+\begin{itemize}
+  \item {\bf Program:} ns-3 (C++17), Python 3 scripts; P4\_16 (TNA) and eBPF for the testbed.
+  \item {\bf Compilation:} g++ $\ge$ 9 or clang $\ge$ 12, CMake $\ge$ 3.13 (a Dockerfile is provided).
+  \item {\bf Data set:} WebSearch, DataMining, Uniform, LongFlow and Alibaba flow-size CDFs (included); Facebook coflow trace (included); workload-drift traces of the paper runs (included).
+  \item {\bf Run-time environment:} Linux (tested Ubuntu 22.04) or macOS; Python with numpy, scipy, matplotlib. Gurobi only to recompute Sincronia orderings (precomputed ones included).
+  \item {\bf Hardware:} any x86-64/arm64 machine for simulations (4+ cores, 4\,GB RAM for the smoke test; a 32-core server per figure for the full sweeps). Testbed: Intel Tofino switch + Linux hosts with 50\,Gbps NICs (not required for the simulation claims).
+  \item {\bf Execution:} \texttt{getting\_started.sh} $\approx$30\,min; per figure 2--15\,h on 32 cores (Figs.~13 and 14 run their DMart warm-ups one after another; Fig.~10: $\approx$1 day, splittable across machines); \texttt{--quick} modes 25\,min--2\,h.
+  \item {\bf Metrics:} average/normalized FCT, deadline miss rate, average CCT, tail/95th-percentile minimum bandwidth, SLO miss rate, market price.
+  \item {\bf Output:} per-run logs and JSON summaries, \texttt{summary.csv} and PDF per figure, console tables "this run / paper".
+  \item {\bf Experiments:} \texttt{experiments/fig1N.sh} (one per figure); the top-level \texttt{README.md} gives one command per figure, the workloads and what to compare.
+  \item {\bf How much disk space required (approximately)?} 2\,GB built; up to 20\,GB of logs for all figures. Memory: about 1\,GB per concurrent simulation for Figs.~10--12 and 15, 4--6\,GB for Figs.~13 and 14 (set \texttt{DMART\_JOBS} accordingly).
+  \item {\bf How much time is needed to prepare workflow (approximately)?} 30\,min (build) or 5\,min with Docker.
+  \item {\bf How much time is needed to complete experiments (approximately)?} Smoke test 30\,min; Figs.~11--15 one day on four 32-core servers; Fig.~10 one more day.
+  \item {\bf Publicly available?} Yes (GitHub release; Zenodo DOI TODO).
+  \item {\bf Code licenses:} GPL-2.0-only (ns-3 tree).
+  \item {\bf Archived (provide DOI)?} TODO
+\end{itemize}
+}
+
+\subsection{Description}
+\subsubsection{How to access}
+\url{https://github.com/hipersys-team/DMart}, branch \texttt{artifact},
+tag \texttt{v1.0-nsdi27-ae} (the release page shows the commit); archived at
+\texttt{TODO DOI}. Reference results and the archive of per-SLO policy tables
+are assets of that release.
+
+\subsubsection{Hardware dependencies}
+Simulations: none beyond CPU cores and RAM; every runner has a
+\texttt{--quick} mode for laptops. Hardware prototype (Fig.~16, 17, 22):
+an Intel Tofino switch programmed with the included P4 program and four
+(dumbbell) or eight (star) Linux servers with 50\,Gbps NICs and a BTF-enabled
+kernel $\ge$ 5.13; these results are provided as data and a scripted demo
+and are not part of the reproducibility claim.
+
+\subsubsection{Software dependencies}
+See the top-level \texttt{README.md}, section 1; all pinned in the Dockerfile.
+
+\subsubsection{Data sets}
+Flow-size CDFs in \texttt{ns-3-dev/CDF/}; the as-run 43-epoch and 40-epoch
+drift traces and raw records under \texttt{experiments/fig10/paper\_run/}
+and \texttt{experiments/fig15/paper\_run/}; the plotted values
+of every figure under \texttt{paper\_data/}.
+
+\subsection{Installation}
+\texttt{git clone}, \texttt{pip3 install numpy scipy matplotlib},
+\texttt{./getting\_started.sh} (builds ns-3 and runs the smoke test). Or
+\texttt{docker build -t dmart-ae .} and run the same script in the container.
+
+\subsection{Experiment workflow}
+Each \texttt{experiments/fig1N.sh} creates isolated job directories (own
+bidding tables and price CDF), runs the baselines in parallel and the DMart
+market loop (simulate $\rightarrow$ update price CDF $\rightarrow$ refit
+policies) sequentially, parses every log into JSON, writes
+\texttt{summary.csv} and the figure, and prints a table comparing with the
+paper. Fig.~10 can be split across machines with \texttt{--schemes}.
+
+\subsection{Evaluation and expected results}
+The paper's simulation claims map to Figs.~12, 13, 14, 11, 15,
+10/20 and 18/19. Expected tolerances: $\pm$10\% on normalized FCT/CCT for
+the single-objective figures; preserved ordering of schemes and ratios
+within $\sim$30\% for the mixed-objective and drift figures (seeds, platform
+floating point and, for Fig.~10, a slightly different simulator snapshot
+explain the remaining differences; see \texttt{docs/TREE\_MERGE\_NOTES.md}).
+
+\subsection{Experiment customization}
+Loads, flow counts, warm-up iterations, seeds and scheme sets are runner
+flags; the objective mix and drift knobs are simulator flags
+(\texttt{--sl --dl --cl --fl --sh --burst --hotspot}); new objectives are
+added as described in \texttt{docs/BIDDING\_POLICIES.md}.
+
+\subsection{Notes}
+Sincronia is emulated via its flow-level simulator (Gurobi); the artifact
+ships the orderings we computed so the baseline runs without a licence.
+
+\subsection{Methodology}
+Submission, reviewing and badging methodology:
+\begin{itemize}
+  \item \url{https://www.acm.org/publications/policies/artifact-review-badging}
+  \item \url{http://cTuning.org/ae/submission-20201122.html}
+  \item \url{http://cTuning.org/ae/reviewing-20201122.html}
+\end{itemize}

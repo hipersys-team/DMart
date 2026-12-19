@@ -1,9 +1,9 @@
 # DMart artifact image: Ubuntu 22.04 + toolchain + a built ns-3 tree.
 #
 #   docker build -t dmart-ae .
-#   docker run -it --rm -v $PWD/results:/dmart/experiments/fig12_single_srpt/out dmart-ae
+#   docker run -it --rm -v $PWD/results:/dmart/experiments/fig12/out dmart-ae
 #   (inside)  ./getting_started.sh          # ~20 min smoke test
-#             experiments/fig12_single_srpt/run.sh --quick
+#             experiments/fig12.sh --quick
 #
 # The build step compiles ns-3 (10-30 min depending on cores). Gurobi (needed
 # only to recompute Sincronia flow orderings) is not included; see

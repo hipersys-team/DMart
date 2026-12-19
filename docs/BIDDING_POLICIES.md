@@ -123,5 +123,5 @@ paper's SLO experiments; `experiments/seed_state/policies/` holds the default
 tables fitted from it. Every runner starts from these so results do not
 depend on a cold start. Delete `ewma_bid_cdf.txt` from a job directory and
 run `plot_bid.py 0 0` to reproduce the cold-start experiment of Fig 18.
-The complete set of 1659 per-SLO tables used for the paper is archived as a
+The complete set of 1657 per-SLO tables used for the paper is archived as a
 release asset (`policy_tables_paper_snapshot.tgz`, 73 MB).

@@ -16,7 +16,7 @@ those. Map:
 | `run_full.sh`, `run_market.sh` + `run_full_*.csv` | testflow (older) | parameterised sweep driver; **its `bid_dp.py` calls use an older subcommand CLI and need updating before use** |
 
 The Fig 10/20 driver (`run_drift.sh` variant with the 43-epoch trace) is
-shipped with its records under `experiments/fig10_dynamics/paper_run/` on
+shipped with its records under `experiments/fig10/paper_run/` on
 the artifact branch. Each driver's market loop is: simulate, then `scripts/plot_bid.py` (price CDF),
 then `scripts/bid_dp.py --mode default` (policy tables). The original Fig 15 run
 used the older fitters `RL_deadline.py` / `RL_srpt.py` (removed; see git history

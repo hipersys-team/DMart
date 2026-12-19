@@ -1,0 +1,1247 @@
+EPOCH - 1 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 467 Odd FIDs : 472
+Generated flows : 2198 Completed (noted) : 2198 Missing : 0
+Noted flows : 2198
+Noted SRPT flows : 505 Average FCT : 454.631 Normalized : 1.10905
+Noted deadline flows : 256 Deadlines met : 241 Percentage met : 94.1406
+Noted throughput flows : 97 Tail min bw : 0.000196627 % below min bw : 0.0309278 95th percentile bw : 0.151086
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 61 Average CCT : 1564.26 Normalized : 1.20009
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 822
+Noted SRPT flows : 505 Average FCT : 380.0188284839104 Normalized : 1.0093239272427605
+Noted deadlime flows : 256 Deadlines met : 255 Percentage met : 99.609375
+Total coflows : 61 Average CCT : 1544.2759264267409 Normalized : 1.2422004265727933
+Sincronia (ns3) ************
+Even FIDs: 467 Odd FIDs : 472
+Generated flows : 2198 Completed (noted) : 2198 Missing : 0
+Noted flows : 2198
+Noted SRPT flows : 505 Average FCT : 435.414 Normalized : 1.07695
+Noted deadline flows : 256 Deadlines met : 251 Percentage met : 98.0469
+Noted throughput flows : 97 Tail min bw : 0.000375378 % below min bw : 0.0309278 95th percentile bw : 0.67711
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 61 Average CCT : 1704.5 Normalized : 1.29918
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 2 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 475 Odd FIDs : 477
+Generated flows : 1946 Completed (noted) : 1946 Missing : 0
+Noted flows : 1946
+Noted SRPT flows : 530 Average FCT : 431.023 Normalized : 1.10338
+Noted deadline flows : 288 Deadlines met : 264 Percentage met : 91.6667
+Noted throughput flows : 84 Tail min bw : 0.000116436 % below min bw : 0.0714286 95th percentile bw : 0.00785517
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 48 Average CCT : 1735.39 Normalized : 1.33606
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 866
+Noted SRPT flows : 530 Average FCT : 352.2481806031835 Normalized : 1.0149719699453854
+Noted deadlime flows : 288 Deadlines met : 287 Percentage met : 99.65277777777777
+Total coflows : 48 Average CCT : 1690.886793889973 Normalized : 1.3453865812328394
+Sincronia (ns3) ************
+Even FIDs: 475 Odd FIDs : 477
+Generated flows : 1946 Completed (noted) : 1946 Missing : 0
+Noted flows : 1946
+Noted SRPT flows : 530 Average FCT : 414.975 Normalized : 1.19184
+Noted deadline flows : 288 Deadlines met : 279 Percentage met : 96.875
+Noted throughput flows : 84 Tail min bw : 0.0100589 % below min bw : 0.0238095 95th percentile bw : 0.782764
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 48 Average CCT : 1928.94 Normalized : 1.43667
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 3 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 479 Odd FIDs : 480
+Generated flows : 1763 Completed (noted) : 1763 Missing : 0
+Noted flows : 1763
+Noted SRPT flows : 359 Average FCT : 677.778 Normalized : 1.12069
+Noted deadline flows : 450 Deadlines met : 426 Percentage met : 94.6667
+Noted throughput flows : 82 Tail min bw : 4.49647e-05 % below min bw : 0.0731707 95th percentile bw : 0.0173825
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1590.15 Normalized : 1.28322
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 850
+Noted SRPT flows : 359 Average FCT : 575.6999555453513 Normalized : 1.0224005349204253
+Noted deadlime flows : 450 Deadlines met : 448 Percentage met : 99.55555555555556
+Total coflows : 41 Average CCT : 1635.0750570007615 Normalized : 1.3578238245053622
+Sincronia (ns3) ************
+Even FIDs: 479 Odd FIDs : 480
+Generated flows : 1763 Completed (noted) : 1763 Missing : 0
+Noted flows : 1763
+Noted SRPT flows : 359 Average FCT : 669.526 Normalized : 1.10085
+Noted deadline flows : 450 Deadlines met : 440 Percentage met : 97.7778
+Noted throughput flows : 82 Tail min bw : 0.000841079 % below min bw : 0.0243902 95th percentile bw : 0.800226
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1751.71 Normalized : 1.37107
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 4 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 472 Odd FIDs : 479
+Generated flows : 1954 Completed (noted) : 1954 Missing : 0
+Noted flows : 1954
+Noted SRPT flows : 531 Average FCT : 401.841 Normalized : 1.14818
+Noted deadline flows : 215 Deadlines met : 199 Percentage met : 92.5581
+Noted throughput flows : 89 Tail min bw : 2.36715e-05 % below min bw : 0.0674157 95th percentile bw : 0.0206899
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 49 Average CCT : 1800.11 Normalized : 1.39649
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 795
+Noted SRPT flows : 531 Average FCT : 322.0042497775421 Normalized : 1.022632047873755
+Noted deadlime flows : 215 Deadlines met : 213 Percentage met : 99.06976744186046
+Total coflows : 49 Average CCT : 1765.9004624968102 Normalized : 1.3809464671056748
+Sincronia (ns3) ************
+Even FIDs: 472 Odd FIDs : 479
+Generated flows : 1954 Completed (noted) : 1954 Missing : 0
+Noted flows : 1954
+Noted SRPT flows : 531 Average FCT : 388.704 Normalized : 1.10431
+Noted deadline flows : 215 Deadlines met : 210 Percentage met : 97.6744
+Noted throughput flows : 89 Tail min bw : 0.0221324 % below min bw : 0.0224719 95th percentile bw : 0.784469
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 49 Average CCT : 2004.41 Normalized : 1.44768
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 5 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 476 Odd FIDs : 473
+Generated flows : 1838 Completed (noted) : 1838 Missing : 0
+Noted flows : 1838
+Noted SRPT flows : 392 Average FCT : 451.131 Normalized : 1.10068
+Noted deadline flows : 353 Deadlines met : 320 Percentage met : 90.6516
+Noted throughput flows : 84 Tail min bw : 0.00117902 % below min bw : 0.0833333 95th percentile bw : 0.0203331
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 51 Average CCT : 1576.19 Normalized : 1.29158
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 796
+Noted SRPT flows : 392 Average FCT : 376.3261344240268 Normalized : 1.0108282144476597
+Noted deadlime flows : 353 Deadlines met : 352 Percentage met : 99.71671388101983
+Total coflows : 51 Average CCT : 1575.7138826072303 Normalized : 1.3552253081725596
+Sincronia (ns3) ************
+Even FIDs: 476 Odd FIDs : 473
+Generated flows : 1838 Completed (noted) : 1838 Missing : 0
+Noted flows : 1838
+Noted SRPT flows : 392 Average FCT : 434.523 Normalized : 1.06959
+Noted deadline flows : 353 Deadlines met : 344 Percentage met : 97.4504
+Noted throughput flows : 84 Tail min bw : 0.00117902 % below min bw : 0.0595238 95th percentile bw : 0.0423912
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 51 Average CCT : 1801.97 Normalized : 1.4588
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 6 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 485 Odd FIDs : 489
+Generated flows : 1543 Completed (noted) : 1543 Missing : 0
+Noted flows : 1543
+Noted SRPT flows : 465 Average FCT : 510.588 Normalized : 1.12604
+Noted deadline flows : 254 Deadlines met : 228 Percentage met : 89.7638
+Noted throughput flows : 107 Tail min bw : 0.000274213 % below min bw : 0.140187 95th percentile bw : 0.00749747
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 26 Average CCT : 1913.32 Normalized : 1.33739
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 745
+Noted SRPT flows : 465 Average FCT : 418.83321323454305 Normalized : 1.0242771535522859
+Noted deadlime flows : 254 Deadlines met : 252 Percentage met : 99.21259842519684
+Total coflows : 26 Average CCT : 1845.6549324098544 Normalized : 1.3656931245743789
+Sincronia (ns3) ************
+Even FIDs: 485 Odd FIDs : 489
+Generated flows : 1543 Completed (noted) : 1543 Missing : 0
+Noted flows : 1543
+Noted SRPT flows : 465 Average FCT : 499.131 Normalized : 1.17852
+Noted deadline flows : 254 Deadlines met : 242 Percentage met : 95.2756
+Noted throughput flows : 107 Tail min bw : 3.70407e-05 % below min bw : 0.0654206 95th percentile bw : 0.0117791
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 26 Average CCT : 2178.54 Normalized : 1.46911
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 7 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 476 Odd FIDs : 478
+Generated flows : 1742 Completed (noted) : 1742 Missing : 0
+Noted flows : 1742
+Noted SRPT flows : 573 Average FCT : 534.149 Normalized : 1.14423
+Noted deadline flows : 197 Deadlines met : 181 Percentage met : 91.8782
+Noted throughput flows : 125 Tail min bw : 4.53515e-05 % below min bw : 0.096 95th percentile bw : 0.00976298
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 46 Average CCT : 1707.58 Normalized : 1.5057
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 816
+Noted SRPT flows : 573 Average FCT : 444.7300052953205 Normalized : 1.0391767144932256
+Noted deadlime flows : 197 Deadlines met : 194 Percentage met : 98.4771573604061
+Total coflows : 46 Average CCT : 1692.4552963145368 Normalized : 1.567332745143337
+Sincronia (ns3) ************
+Even FIDs: 476 Odd FIDs : 478
+Generated flows : 1742 Completed (noted) : 1742 Missing : 0
+Noted flows : 1742
+Noted SRPT flows : 573 Average FCT : 532.411 Normalized : 1.13921
+Noted deadline flows : 197 Deadlines met : 184 Percentage met : 93.401
+Noted throughput flows : 125 Tail min bw : 2.67692e-05 % below min bw : 0.04 95th percentile bw : 0.153362
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 46 Average CCT : 1863.76 Normalized : 1.60061
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 8 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 475 Odd FIDs : 481
+Generated flows : 1805 Completed (noted) : 1805 Missing : 0
+Noted flows : 1805
+Noted SRPT flows : 645 Average FCT : 430.343 Normalized : 1.14508
+Noted deadline flows : 87 Deadlines met : 77 Percentage met : 88.5057
+Noted throughput flows : 128 Tail min bw : 0.000563921 % below min bw : 0.125 95th percentile bw : 0.00450624
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 44 Average CCT : 1906.29 Normalized : 1.60746
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 776
+Noted SRPT flows : 645 Average FCT : 342.69048146075534 Normalized : 1.0186405843927018
+Noted deadlime flows : 87 Deadlines met : 86 Percentage met : 98.85057471264368
+Total coflows : 44 Average CCT : 1837.4582167151993 Normalized : 1.6087912806579865
+Sincronia (ns3) ************
+Even FIDs: 475 Odd FIDs : 481
+Generated flows : 1805 Completed (noted) : 1805 Missing : 0
+Noted flows : 1805
+Noted SRPT flows : 645 Average FCT : 412.074 Normalized : 1.10101
+Noted deadline flows : 87 Deadlines met : 84 Percentage met : 96.5517
+Noted throughput flows : 128 Tail min bw : 0.00178763 % below min bw : 0.03125 95th percentile bw : 0.0751646
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 44 Average CCT : 1961.51 Normalized : 1.5946
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 9 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 484 Odd FIDs : 485
+Generated flows : 1625 Completed (noted) : 1625 Missing : 0
+Noted flows : 1625
+Noted SRPT flows : 476 Average FCT : 588.263 Normalized : 1.18065
+Noted deadline flows : 257 Deadlines met : 216 Percentage met : 84.0467
+Noted throughput flows : 121 Tail min bw : 7.69656e-06 % below min bw : 0.0743802 95th percentile bw : 0.0309032
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 31 Average CCT : 2157.7 Normalized : 1.62222
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 764
+Noted SRPT flows : 476 Average FCT : 458.3674717410709 Normalized : 1.0375169434274791
+Noted deadlime flows : 257 Deadlines met : 252 Percentage met : 98.05447470817121
+Total coflows : 31 Average CCT : 2435.1873375806445 Normalized : 1.891434049993481
+Sincronia (ns3) ************
+Even FIDs: 484 Odd FIDs : 485
+Generated flows : 1625 Completed (noted) : 1625 Missing : 0
+Noted flows : 1625
+Noted SRPT flows : 476 Average FCT : 562.206 Normalized : 1.37661
+Noted deadline flows : 257 Deadlines met : 240 Percentage met : 93.3852
+Noted throughput flows : 121 Tail min bw : 0.000639645 % below min bw : 0.0495868 95th percentile bw : 0.0711143
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 31 Average CCT : 2808 Normalized : 2.04809
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 10 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 490 Odd FIDs : 486
+Generated flows : 1467 Completed (noted) : 1467 Missing : 0
+Noted flows : 1467
+Noted SRPT flows : 465 Average FCT : 524.343 Normalized : 1.17129
+Noted deadline flows : 284 Deadlines met : 243 Percentage met : 85.5634
+Noted throughput flows : 121 Tail min bw : 2.91948e-05 % below min bw : 0.0909091 95th percentile bw : 0.0225923
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 24 Average CCT : 2075.14 Normalized : 1.58406
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 773
+Noted SRPT flows : 465 Average FCT : 415.8396278719759 Normalized : 1.0364082060770103
+Noted deadlime flows : 284 Deadlines met : 277 Percentage met : 97.53521126760563
+Total coflows : 24 Average CCT : 2261.673736048177 Normalized : 1.765864807801738
+Sincronia (ns3) ************
+Even FIDs: 490 Odd FIDs : 486
+Generated flows : 1467 Completed (noted) : 1467 Missing : 0
+Noted flows : 1467
+Noted SRPT flows : 465 Average FCT : 493.793 Normalized : 1.14159
+Noted deadline flows : 284 Deadlines met : 253 Percentage met : 89.0845
+Noted throughput flows : 121 Tail min bw : 0.000359951 % below min bw : 0.0495868 95th percentile bw : 0.053037
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 24 Average CCT : 2401.43 Normalized : 1.78532
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 11 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 488 Odd FIDs : 486
+Generated flows : 1500 Completed (noted) : 1500 Missing : 0
+Noted flows : 1500
+Noted SRPT flows : 469 Average FCT : 625.048 Normalized : 1.22387
+Noted deadline flows : 331 Deadlines met : 270 Percentage met : 81.571
+Noted throughput flows : 121 Tail min bw : 2.95127e-05 % below min bw : 0.115702 95th percentile bw : 0.0114095
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 26 Average CCT : 2256.84 Normalized : 1.68407
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 826
+Noted SRPT flows : 469 Average FCT : 484.3986557629264 Normalized : 1.054056751398423
+Noted deadlime flows : 331 Deadlines met : 318 Percentage met : 96.07250755287009
+Total coflows : 26 Average CCT : 2426.73144015625 Normalized : 1.9344701963502753
+Sincronia (ns3) ************
+Even FIDs: 488 Odd FIDs : 486
+Generated flows : 1500 Completed (noted) : 1500 Missing : 0
+Noted flows : 1500
+Noted SRPT flows : 469 Average FCT : 611.163 Normalized : 1.28248
+Noted deadline flows : 331 Deadlines met : 288 Percentage met : 87.0091
+Noted throughput flows : 121 Tail min bw : 3.4796e-08 % below min bw : 0.0661157 95th percentile bw : 0.0345956
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 26 Average CCT : 2894.7 Normalized : 2.15289
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 12 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 492 Odd FIDs : 487
+Generated flows : 1318 Completed (noted) : 1318 Missing : 0
+Noted flows : 1318
+Noted SRPT flows : 488 Average FCT : 569.135 Normalized : 1.17468
+Noted deadline flows : 295 Deadlines met : 268 Percentage met : 90.8475
+Noted throughput flows : 118 Tail min bw : 0.000456776 % below min bw : 0.101695 95th percentile bw : 0.0133676
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 21 Average CCT : 1657.87 Normalized : 1.52428
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 804
+Noted SRPT flows : 488 Average FCT : 458.71536764152097 Normalized : 1.0491053601833118
+Noted deadlime flows : 295 Deadlines met : 287 Percentage met : 97.28813559322033
+Total coflows : 21 Average CCT : 1997.6549118452378 Normalized : 1.8386099090770178
+Sincronia (ns3) ************
+Even FIDs: 492 Odd FIDs : 487
+Generated flows : 1318 Completed (noted) : 1318 Missing : 0
+Noted flows : 1318
+Noted SRPT flows : 488 Average FCT : 572.159 Normalized : 1.23246
+Noted deadline flows : 295 Deadlines met : 270 Percentage met : 91.5254
+Noted throughput flows : 118 Tail min bw : 0.00339098 % below min bw : 0.059322 95th percentile bw : 0.0423912
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 21 Average CCT : 2132.53 Normalized : 1.80138
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 13 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 484 Odd FIDs : 481
+Generated flows : 1721 Completed (noted) : 1721 Missing : 0
+Noted flows : 1721
+Noted SRPT flows : 677 Average FCT : 467.23 Normalized : 1.20886
+Noted deadline flows : 78 Deadlines met : 70 Percentage met : 89.7436
+Noted throughput flows : 141 Tail min bw : 7.28423e-05 % below min bw : 0.177305 95th percentile bw : 0.00163242
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 35 Average CCT : 2612.77 Normalized : 2.14324
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 790
+Noted SRPT flows : 677 Average FCT : 357.5234508059449 Normalized : 1.0512831506287947
+Noted deadlime flows : 78 Deadlines met : 78 Percentage met : 100.0
+Total coflows : 35 Average CCT : 2354.4322728616066 Normalized : 1.972556674752475
+Sincronia (ns3) ************
+Even FIDs: 484 Odd FIDs : 481
+Generated flows : 1721 Completed (noted) : 1721 Missing : 0
+Noted flows : 1721
+Noted SRPT flows : 677 Average FCT : 441.248 Normalized : 1.1592
+Noted deadline flows : 78 Deadlines met : 76 Percentage met : 97.4359
+Noted throughput flows : 141 Tail min bw : 0.000185015 % below min bw : 0.0567376 95th percentile bw : 0.0446078
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 35 Average CCT : 2762.85 Normalized : 2.12886
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 14 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 491 Odd FIDs : 487
+Generated flows : 1405 Completed (noted) : 1405 Missing : 0
+Noted flows : 1405
+Noted SRPT flows : 534 Average FCT : 532.821 Normalized : 1.14511
+Noted deadline flows : 205 Deadlines met : 186 Percentage met : 90.7317
+Noted throughput flows : 125 Tail min bw : 3.18007e-07 % below min bw : 0.088 95th percentile bw : 0.0164232
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 22 Average CCT : 1672.23 Normalized : 1.43683
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 761
+Noted SRPT flows : 534 Average FCT : 435.2663132487706 Normalized : 1.039003775627125
+Noted deadlime flows : 205 Deadlines met : 201 Percentage met : 98.04878048780488
+Total coflows : 22 Average CCT : 1810.9082896022721 Normalized : 1.5333708462403288
+Sincronia (ns3) ************
+Even FIDs: 491 Odd FIDs : 487
+Generated flows : 1405 Completed (noted) : 1405 Missing : 0
+Noted flows : 1405
+Noted SRPT flows : 534 Average FCT : 521.256 Normalized : 1.14824
+Noted deadline flows : 205 Deadlines met : 193 Percentage met : 94.1463
+Noted throughput flows : 125 Tail min bw : 1.45092e-07 % below min bw : 0.04 95th percentile bw : 0.0563829
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 22 Average CCT : 2220.54 Normalized : 1.74315
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 15 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 494 Odd FIDs : 495
+Generated flows : 1220 Completed (noted) : 1220 Missing : 0
+Noted flows : 1220
+Noted SRPT flows : 547 Average FCT : 585.802 Normalized : 1.22206
+Noted deadline flows : 221 Deadlines met : 180 Percentage met : 81.448
+Noted throughput flows : 115 Tail min bw : 9.58501e-06 % below min bw : 0.147826 95th percentile bw : 0.00218639
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 11 Average CCT : 2301.89 Normalized : 1.6737
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 779
+Noted SRPT flows : 547 Average FCT : 448.5627629558954 Normalized : 1.0611344651999621
+Noted deadlime flows : 221 Deadlines met : 216 Percentage met : 97.73755656108597
+Total coflows : 11 Average CCT : 2573.2982170454543 Normalized : 2.0129982490571883
+Sincronia (ns3) ************
+Even FIDs: 494 Odd FIDs : 495
+Generated flows : 1220 Completed (noted) : 1220 Missing : 0
+Noted flows : 1220
+Noted SRPT flows : 547 Average FCT : 573.772 Normalized : 1.29843
+Noted deadline flows : 221 Deadlines met : 180 Percentage met : 81.448
+Noted throughput flows : 115 Tail min bw : 0.000121362 % below min bw : 0.0869565 95th percentile bw : 0.00672591
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 11 Average CCT : 3356.24 Normalized : 2.51871
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 16 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 493 Odd FIDs : 493
+Generated flows : 1333 Completed (noted) : 1333 Missing : 0
+Noted flows : 1333
+Noted SRPT flows : 648 Average FCT : 430.198 Normalized : 1.17551
+Noted deadline flows : 81 Deadlines met : 69 Percentage met : 85.1852
+Noted throughput flows : 121 Tail min bw : 1.27042e-05 % below min bw : 0.157025 95th percentile bw : 0.00197459
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 14 Average CCT : 2331.5 Normalized : 1.69335
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 743
+Noted SRPT flows : 648 Average FCT : 345.4936700455723 Normalized : 1.0481433168973502
+Noted deadlime flows : 81 Deadlines met : 79 Percentage met : 97.53086419753086
+Total coflows : 14 Average CCT : 2285.418303002232 Normalized : 1.7378389514020314
+Sincronia (ns3) ************
+Even FIDs: 493 Odd FIDs : 493
+Generated flows : 1333 Completed (noted) : 1333 Missing : 0
+Noted flows : 1333
+Noted SRPT flows : 648 Average FCT : 435.073 Normalized : 1.24755
+Noted deadline flows : 81 Deadlines met : 73 Percentage met : 90.1235
+Noted throughput flows : 121 Tail min bw : 1.27042e-05 % below min bw : 0.132231 95th percentile bw : 0.0118357
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 14 Average CCT : 2584.9 Normalized : 1.82091
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 17 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 492 Odd FIDs : 490
+Generated flows : 1329 Completed (noted) : 1329 Missing : 0
+Noted flows : 1329
+Noted SRPT flows : 534 Average FCT : 408.914 Normalized : 1.14855
+Noted deadline flows : 199 Deadlines met : 176 Percentage met : 88.4422
+Noted throughput flows : 130 Tail min bw : 0.000218475 % below min bw : 0.0615385 95th percentile bw : 0.038152
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 18 Average CCT : 2065.68 Normalized : 1.74786
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 751
+Noted SRPT flows : 534 Average FCT : 329.878615770716 Normalized : 1.0315715557243408
+Noted deadlime flows : 199 Deadlines met : 195 Percentage met : 97.98994974874371
+Total coflows : 18 Average CCT : 2078.5164151041663 Normalized : 1.7622630166504887
+Sincronia (ns3) ************
+Even FIDs: 492 Odd FIDs : 490
+Generated flows : 1329 Completed (noted) : 1329 Missing : 0
+Noted flows : 1329
+Noted SRPT flows : 534 Average FCT : 415.966 Normalized : 1.13495
+Noted deadline flows : 199 Deadlines met : 184 Percentage met : 92.4623
+Noted throughput flows : 130 Tail min bw : 0.000218475 % below min bw : 0.0461538 95th percentile bw : 0.0528904
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 18 Average CCT : 2526.7 Normalized : 1.97126
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 18 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 496 Odd FIDs : 497
+Generated flows : 1166 Completed (noted) : 1166 Missing : 0
+Noted flows : 1166
+Noted SRPT flows : 482 Average FCT : 550.772 Normalized : 1.20741
+Noted deadline flows : 238 Deadlines met : 209 Percentage met : 87.8151
+Noted throughput flows : 153 Tail min bw : 0.000267555 % below min bw : 0.156863 95th percentile bw : 0.00948761
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 7 Average CCT : 2403.98 Normalized : 1.62208
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 727
+Noted SRPT flows : 482 Average FCT : 453.1099057877333 Normalized : 1.0810503202183355
+Noted deadlime flows : 238 Deadlines met : 228 Percentage met : 95.7983193277311
+Total coflows : 7 Average CCT : 3018.05079640625 Normalized : 2.0915118110827406
+Sincronia (ns3) ************
+Even FIDs: 496 Odd FIDs : 497
+Generated flows : 1166 Completed (noted) : 1166 Missing : 0
+Noted flows : 1166
+Noted SRPT flows : 482 Average FCT : 568.821 Normalized : 1.40025
+Noted deadline flows : 238 Deadlines met : 203 Percentage met : 85.2941
+Noted throughput flows : 153 Tail min bw : 8.98145e-08 % below min bw : 0.111111 95th percentile bw : 0.0133578
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 7 Average CCT : 3338.01 Normalized : 2.15582
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 19 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 492 Odd FIDs : 493
+Generated flows : 1241 Completed (noted) : 1241 Missing : 0
+Noted flows : 1241
+Noted SRPT flows : 562 Average FCT : 422.574 Normalized : 1.15678
+Noted deadline flows : 227 Deadlines met : 210 Percentage met : 92.511
+Noted throughput flows : 126 Tail min bw : 0.00220183 % below min bw : 0.0555556 95th percentile bw : 0.0466688
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 15 Average CCT : 1764.69 Normalized : 1.48495
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 804
+Noted SRPT flows : 562 Average FCT : 334.40419754420606 Normalized : 1.0359473473357173
+Noted deadlime flows : 227 Deadlines met : 221 Percentage met : 97.3568281938326
+Total coflows : 15 Average CCT : 1919.0138189687493 Normalized : 1.7506152633003105
+Sincronia (ns3) ************
+Even FIDs: 492 Odd FIDs : 493
+Generated flows : 1241 Completed (noted) : 1241 Missing : 0
+Noted flows : 1241
+Noted SRPT flows : 562 Average FCT : 422.492 Normalized : 1.16432
+Noted deadline flows : 227 Deadlines met : 211 Percentage met : 92.9515
+Noted throughput flows : 126 Tail min bw : 1.16162e-05 % below min bw : 0.0634921 95th percentile bw : 0.0314896
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 15 Average CCT : 2140.94 Normalized : 1.78063
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 20 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 494 Odd FIDs : 493
+Generated flows : 1296 Completed (noted) : 1296 Missing : 0
+Noted flows : 1296
+Noted SRPT flows : 526 Average FCT : 524.608 Normalized : 1.2108
+Noted deadline flows : 277 Deadlines met : 241 Percentage met : 87.0036
+Noted throughput flows : 128 Tail min bw : 3.62324e-07 % below min bw : 0.15625 95th percentile bw : 0.00448493
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 13 Average CCT : 2140.1 Normalized : 1.57102
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 816
+Noted SRPT flows : 526 Average FCT : 420.6344898482058 Normalized : 1.0651356822076128
+Noted deadlime flows : 277 Deadlines met : 269 Percentage met : 97.11191335740072
+Total coflows : 13 Average CCT : 2601.420894338943 Normalized : 1.9759904685046306
+Sincronia (ns3) ************
+Even FIDs: 494 Odd FIDs : 493
+Generated flows : 1296 Completed (noted) : 1296 Missing : 0
+Noted flows : 1296
+Noted SRPT flows : 526 Average FCT : 513.521 Normalized : 1.19688
+Noted deadline flows : 277 Deadlines met : 250 Percentage met : 90.2527
+Noted throughput flows : 128 Tail min bw : 0.000291671 % below min bw : 0.117188 95th percentile bw : 0.0101875
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 13 Average CCT : 3155.07 Normalized : 2.28945
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 21 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 497 Odd FIDs : 496
+Generated flows : 1147 Completed (noted) : 1147 Missing : 0
+Noted flows : 1147
+Noted SRPT flows : 549 Average FCT : 601.897 Normalized : 1.19739
+Noted deadline flows : 214 Deadlines met : 186 Percentage met : 86.9159
+Noted throughput flows : 124 Tail min bw : 8.37983e-09 % below min bw : 0.153226 95th percentile bw : 0.00179701
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 7 Average CCT : 1685.83 Normalized : 1.34414
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 770
+Noted SRPT flows : 549 Average FCT : 486.8657999188868 Normalized : 1.0714558002039103
+Noted deadlime flows : 214 Deadlines met : 207 Percentage met : 96.72897196261682
+Total coflows : 7 Average CCT : 2106.5818479910713 Normalized : 1.7611362786116316
+Sincronia (ns3) ************
+Even FIDs: 497 Odd FIDs : 496
+Generated flows : 1147 Completed (noted) : 1147 Missing : 0
+Noted flows : 1147
+Noted SRPT flows : 549 Average FCT : 612.413 Normalized : 1.76467
+Noted deadline flows : 214 Deadlines met : 189 Percentage met : 88.3178
+Noted throughput flows : 124 Tail min bw : 3.4796e-08 % below min bw : 0.104839 95th percentile bw : 0.00364728
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 7 Average CCT : 2580.99 Normalized : 2.00167
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 22 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 498 Odd FIDs : 497
+Generated flows : 1082 Completed (noted) : 1082 Missing : 0
+Noted flows : 1082
+Noted SRPT flows : 584 Average FCT : 535.467 Normalized : 1.21247
+Noted deadline flows : 191 Deadlines met : 160 Percentage met : 83.7696
+Noted throughput flows : 130 Tail min bw : 3.53341e-07 % below min bw : 0.1 95th percentile bw : 0.0119558
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 5 Average CCT : 1681.67 Normalized : 1.6535
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 780
+Noted SRPT flows : 584 Average FCT : 436.36072904243355 Normalized : 1.084927826612906
+Noted deadlime flows : 191 Deadlines met : 183 Percentage met : 95.81151832460733
+Total coflows : 5 Average CCT : 2262.8657991874998 Normalized : 2.3323039178023026
+Sincronia (ns3) ************
+Even FIDs: 498 Odd FIDs : 497
+Generated flows : 1082 Completed (noted) : 1082 Missing : 0
+Noted flows : 1082
+Noted SRPT flows : 584 Average FCT : 547.023 Normalized : 1.43454
+Noted deadline flows : 191 Deadlines met : 162 Percentage met : 84.8168
+Noted throughput flows : 130 Tail min bw : 3.22925e-06 % below min bw : 0.1 95th percentile bw : 0.00338139
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 5 Average CCT : 2467.29 Normalized : 2.433
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 23 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 489 Odd FIDs : 492
+Generated flows : 1439 Completed (noted) : 1439 Missing : 0
+Noted flows : 1439
+Noted SRPT flows : 700 Average FCT : 422.049 Normalized : 1.17662
+Noted deadline flows : 78 Deadlines met : 72 Percentage met : 92.3077
+Noted throughput flows : 108 Tail min bw : 8.46415e-05 % below min bw : 0.111111 95th percentile bw : 0.00542752
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 1820.62 Normalized : 1.46007
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 797
+Noted SRPT flows : 700 Average FCT : 321.9029613470985 Normalized : 1.0437739652262268
+Noted deadlime flows : 78 Deadlines met : 75 Percentage met : 96.15384615384616
+Total coflows : 19 Average CCT : 1885.8052733388158 Normalized : 1.6059848749439698
+Sincronia (ns3) ************
+Even FIDs: 489 Odd FIDs : 492
+Generated flows : 1439 Completed (noted) : 1439 Missing : 0
+Noted flows : 1439
+Noted SRPT flows : 700 Average FCT : 402.474 Normalized : 1.33427
+Noted deadline flows : 78 Deadlines met : 74 Percentage met : 94.8718
+Noted throughput flows : 108 Tail min bw : 0.000336381 % below min bw : 0.111111 95th percentile bw : 0.00670024
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2058.3 Normalized : 1.64948
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 24 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 497 Odd FIDs : 497
+Generated flows : 1089 Completed (noted) : 1089 Missing : 0
+Noted flows : 1089
+Noted SRPT flows : 613 Average FCT : 529.886 Normalized : 1.17869
+Noted deadline flows : 185 Deadlines met : 176 Percentage met : 95.1351
+Noted throughput flows : 76 Tail min bw : 0.00390454 % below min bw : 0.0789474 95th percentile bw : 0.0369058
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 6 Average CCT : 1692.28 Normalized : 1.52833
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 804
+Noted SRPT flows : 613 Average FCT : 432.0273434645185 Normalized : 1.0596387104958158
+Noted deadlime flows : 185 Deadlines met : 181 Percentage met : 97.83783783783784
+Total coflows : 6 Average CCT : 2031.847877864584 Normalized : 1.8515591987513504
+Sincronia (ns3) ************
+Even FIDs: 497 Odd FIDs : 497
+Generated flows : 1089 Completed (noted) : 1089 Missing : 0
+Noted flows : 1089
+Noted SRPT flows : 613 Average FCT : 563.638 Normalized : 2.09411
+Noted deadline flows : 185 Deadlines met : 175 Percentage met : 94.5946
+Noted throughput flows : 76 Tail min bw : 1.09467e-05 % below min bw : 0.0394737 95th percentile bw : 0.0714529
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 6 Average CCT : 2325.33 Normalized : 1.99194
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 25 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 498 Odd FIDs : 499
+Generated flows : 1081 Completed (noted) : 1081 Missing : 0
+Noted flows : 1081
+Noted SRPT flows : 561 Average FCT : 504.268 Normalized : 1.19814
+Noted deadline flows : 259 Deadlines met : 236 Percentage met : 91.1197
+Noted throughput flows : 99 Tail min bw : 1.60459e-06 % below min bw : 0.151515 95th percentile bw : 0.00384838
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 3 Average CCT : 1866.58 Normalized : 1.42097
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 823
+Noted SRPT flows : 561 Average FCT : 396.71280310049 Normalized : 1.065873699243719
+Noted deadlime flows : 259 Deadlines met : 253 Percentage met : 97.68339768339769
+Total coflows : 3 Average CCT : 3027.0543223958334 Normalized : 2.3833208617382646
+Sincronia (ns3) ************
+Even FIDs: 498 Odd FIDs : 499
+Generated flows : 1081 Completed (noted) : 1081 Missing : 0
+Noted flows : 1081
+Noted SRPT flows : 561 Average FCT : 515.181 Normalized : 1.40179
+Noted deadline flows : 259 Deadlines met : 242 Percentage met : 93.4363
+Noted throughput flows : 99 Tail min bw : 1.25108e-06 % below min bw : 0.141414 95th percentile bw : 0.00110629
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 3 Average CCT : 3919.67 Normalized : 2.91718
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 26 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1422 Completed (noted) : 1422 Missing : 0
+Noted flows : 1422
+Noted SRPT flows : 612 Average FCT : 508.832 Normalized : 1.2388
+Noted deadline flows : 142 Deadlines met : 123 Percentage met : 86.6197
+Noted throughput flows : 89 Tail min bw : 2.37574e-06 % below min bw : 0.157303 95th percentile bw : 0.00246503
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2618.19 Normalized : 1.87278
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 773
+Noted SRPT flows : 612 Average FCT : 359.7328521384801 Normalized : 1.0593994652246197
+Noted deadlime flows : 142 Deadlines met : 139 Percentage met : 97.88732394366197
+Total coflows : 19 Average CCT : 2489.2170318256576 Normalized : 1.9365150762817431
+Sincronia (ns3) ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1422 Completed (noted) : 1422 Missing : 0
+Noted flows : 1422
+Noted SRPT flows : 612 Average FCT : 467.767 Normalized : 1.75294
+Noted deadline flows : 142 Deadlines met : 134 Percentage met : 94.3662
+Noted throughput flows : 89 Tail min bw : 4.46609e-08 % below min bw : 0.134831 95th percentile bw : 0.000437939
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2834.91 Normalized : 2.04243
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 27 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 495 Odd FIDs : 496
+Generated flows : 1149 Completed (noted) : 1149 Missing : 0
+Noted flows : 1149
+Noted SRPT flows : 554 Average FCT : 528.779 Normalized : 1.18672
+Noted deadline flows : 247 Deadlines met : 224 Percentage met : 90.6883
+Noted throughput flows : 106 Tail min bw : 0.00117902 % below min bw : 0.122642 95th percentile bw : 0.00349173
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 9 Average CCT : 2020.67 Normalized : 1.52307
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 810
+Noted SRPT flows : 554 Average FCT : 430.4867110362138 Normalized : 1.0723184108270503
+Noted deadlime flows : 247 Deadlines met : 244 Percentage met : 98.78542510121457
+Total coflows : 9 Average CCT : 1997.1107237499996 Normalized : 1.567008732435049
+Sincronia (ns3) ************
+Even FIDs: 495 Odd FIDs : 496
+Generated flows : 1149 Completed (noted) : 1149 Missing : 0
+Noted flows : 1149
+Noted SRPT flows : 554 Average FCT : 538.587 Normalized : 1.45673
+Noted deadline flows : 247 Deadlines met : 226 Percentage met : 91.498
+Noted throughput flows : 106 Tail min bw : 0.000218475 % below min bw : 0.0660377 95th percentile bw : 0.0080218
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 9 Average CCT : 2431.9 Normalized : 1.74867
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 28 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1371 Completed (noted) : 1371 Missing : 0
+Noted flows : 1371
+Noted SRPT flows : 590 Average FCT : 499.805 Normalized : 1.1577
+Noted deadline flows : 162 Deadlines met : 149 Percentage met : 91.9753
+Noted throughput flows : 88 Tail min bw : 0.00582651 % below min bw : 0.0454545 95th percentile bw : 0.0504676
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 1824.07 Normalized : 1.33474
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 771
+Noted SRPT flows : 590 Average FCT : 392.5482647388767 Normalized : 1.0300017839085163
+Noted deadlime flows : 162 Deadlines met : 161 Percentage met : 99.38271604938272
+Total coflows : 19 Average CCT : 1966.4087733470392 Normalized : 1.4611159671590086
+Sincronia (ns3) ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1371 Completed (noted) : 1371 Missing : 0
+Noted flows : 1371
+Noted SRPT flows : 590 Average FCT : 476.489 Normalized : 1.2734
+Noted deadline flows : 162 Deadlines met : 154 Percentage met : 95.0617
+Noted throughput flows : 88 Tail min bw : 0.0166068 % below min bw : 0.0227273 95th percentile bw : 0.135085
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2147.8 Normalized : 1.54519
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 29 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 484 Odd FIDs : 487
+Generated flows : 1599 Completed (noted) : 1599 Missing : 0
+Noted flows : 1599
+Noted SRPT flows : 726 Average FCT : 435.664 Normalized : 1.19281
+Noted deadline flows : 87 Deadlines met : 79 Percentage met : 90.8046
+Noted throughput flows : 76 Tail min bw : 1.65922e-07 % below min bw : 0.157895 95th percentile bw : 0.00249739
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 29 Average CCT : 2221.15 Normalized : 1.7738
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 842
+Noted SRPT flows : 726 Average FCT : 341.1827474778323 Normalized : 1.0475824233300657
+Noted deadlime flows : 87 Deadlines met : 85 Percentage met : 97.70114942528735
+Total coflows : 29 Average CCT : 2224.967210204741 Normalized : 1.809678492425339
+Sincronia (ns3) ************
+Even FIDs: 484 Odd FIDs : 487
+Generated flows : 1599 Completed (noted) : 1599 Missing : 0
+Noted flows : 1599
+Noted SRPT flows : 726 Average FCT : 411.067 Normalized : 1.19174
+Noted deadline flows : 87 Deadlines met : 82 Percentage met : 94.2529
+Noted throughput flows : 76 Tail min bw : 0.00277341 % below min bw : 0.0394737 95th percentile bw : 0.0583147
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 29 Average CCT : 2568.79 Normalized : 1.94705
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 30 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 494 Odd FIDs : 497
+Generated flows : 1172 Completed (noted) : 1172 Missing : 0
+Noted flows : 1172
+Noted SRPT flows : 536 Average FCT : 572.412 Normalized : 1.1627
+Noted deadline flows : 291 Deadlines met : 263 Percentage met : 90.378
+Noted throughput flows : 63 Tail min bw : 0.000408895 % below min bw : 0.0952381 95th percentile bw : 0.00221853
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 9 Average CCT : 1975.37 Normalized : 1.57913
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 836
+Noted SRPT flows : 536 Average FCT : 473.9826870501981 Normalized : 1.053317786787647
+Noted deadlime flows : 291 Deadlines met : 284 Percentage met : 97.59450171821305
+Total coflows : 9 Average CCT : 2036.8234830555557 Normalized : 1.7037413801790515
+Sincronia (ns3) ************
+Even FIDs: 494 Odd FIDs : 497
+Generated flows : 1172 Completed (noted) : 1172 Missing : 0
+Noted flows : 1172
+Noted SRPT flows : 536 Average FCT : 588.731 Normalized : 1.19446
+Noted deadline flows : 291 Deadlines met : 272 Percentage met : 93.4708
+Noted throughput flows : 63 Tail min bw : 0.000408895 % below min bw : 0.0952381 95th percentile bw : 0.0393771
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 9 Average CCT : 2145.13 Normalized : 1.6873
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 31 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 491 Odd FIDs : 493
+Generated flows : 1284 Completed (noted) : 1284 Missing : 0
+Noted flows : 1284
+Noted SRPT flows : 449 Average FCT : 659.604 Normalized : 1.16522
+Noted deadline flows : 381 Deadlines met : 362 Percentage met : 95.0131
+Noted throughput flows : 75 Tail min bw : 0.00190359 % below min bw : 0.0666667 95th percentile bw : 0.0267026
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 16 Average CCT : 1815.07 Normalized : 1.32125
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 846
+Noted SRPT flows : 449 Average FCT : 551.474076640103 Normalized : 1.057880548092706
+Noted deadlime flows : 381 Deadlines met : 376 Percentage met : 98.68766404199475
+Total coflows : 16 Average CCT : 1831.6214303710935 Normalized : 1.4117362165673084
+Sincronia (ns3) ************
+Even FIDs: 491 Odd FIDs : 493
+Generated flows : 1284 Completed (noted) : 1284 Missing : 0
+Noted flows : 1284
+Noted SRPT flows : 449 Average FCT : 657.609 Normalized : 1.17375
+Noted deadline flows : 381 Deadlines met : 365 Percentage met : 95.8005
+Noted throughput flows : 75 Tail min bw : 0.00246503 % below min bw : 0.04 95th percentile bw : 0.0779155
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 16 Average CCT : 2089.26 Normalized : 1.50082
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 32 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 492 Odd FIDs : 493
+Generated flows : 1344 Completed (noted) : 1344 Missing : 0
+Noted flows : 1344
+Noted SRPT flows : 614 Average FCT : 430.624 Normalized : 1.16817
+Noted deadline flows : 231 Deadlines met : 211 Percentage met : 91.342
+Noted throughput flows : 79 Tail min bw : 3.58805e-06 % below min bw : 0.126582 95th percentile bw : 0.00338139
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 15 Average CCT : 2111.64 Normalized : 1.5921
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 860
+Noted SRPT flows : 614 Average FCT : 335.2391613143831 Normalized : 1.040516114632686
+Noted deadlime flows : 231 Deadlines met : 230 Percentage met : 99.56709956709956
+Total coflows : 15 Average CCT : 2318.1898370729164 Normalized : 1.8822549880033828
+Sincronia (ns3) ************
+Even FIDs: 492 Odd FIDs : 493
+Generated flows : 1344 Completed (noted) : 1344 Missing : 0
+Noted flows : 1344
+Noted SRPT flows : 614 Average FCT : 422.538 Normalized : 1.26255
+Noted deadline flows : 231 Deadlines met : 217 Percentage met : 93.9394
+Noted throughput flows : 79 Tail min bw : 0.00278135 % below min bw : 0.0759494 95th percentile bw : 0.0312812
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 15 Average CCT : 2723.22 Normalized : 2.07918
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 33 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 481 Odd FIDs : 479
+Generated flows : 1774 Completed (noted) : 1774 Missing : 0
+Noted flows : 1774
+Noted SRPT flows : 611 Average FCT : 453.544 Normalized : 1.18142
+Noted deadline flows : 110 Deadlines met : 99 Percentage met : 90
+Noted throughput flows : 73 Tail min bw : 0.000485021 % below min bw : 0.205479 95th percentile bw : 0.00195173
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 40 Average CCT : 2010.9 Normalized : 1.51772
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 761
+Noted SRPT flows : 611 Average FCT : 329.70955259001573 Normalized : 1.0225007828409909
+Noted deadlime flows : 110 Deadlines met : 110 Percentage met : 100.0
+Total coflows : 40 Average CCT : 2019.223750585937 Normalized : 1.5755766571076237
+Sincronia (ns3) ************
+Even FIDs: 481 Odd FIDs : 479
+Generated flows : 1774 Completed (noted) : 1774 Missing : 0
+Noted flows : 1774
+Noted SRPT flows : 611 Average FCT : 401.623 Normalized : 1.22764
+Noted deadline flows : 110 Deadlines met : 105 Percentage met : 95.4545
+Noted throughput flows : 73 Tail min bw : 0.00494163 % below min bw : 0.0273973 95th percentile bw : 0.127282
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 40 Average CCT : 2400.45 Normalized : 1.75863
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 34 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1391 Completed (noted) : 1391 Missing : 0
+Noted flows : 1391
+Noted SRPT flows : 497 Average FCT : 508.428 Normalized : 1.14757
+Noted deadline flows : 309 Deadlines met : 286 Percentage met : 92.5566
+Noted throughput flows : 51 Tail min bw : 0.00322605 % below min bw : 0.0588235 95th percentile bw : 0.0225284
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 1885.72 Normalized : 1.3249
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 825
+Noted SRPT flows : 497 Average FCT : 411.70766726672497 Normalized : 1.0343423971204004
+Noted deadlime flows : 309 Deadlines met : 306 Percentage met : 99.02912621359224
+Total coflows : 19 Average CCT : 2190.8306985444083 Normalized : 1.5949968413792581
+Sincronia (ns3) ************
+Even FIDs: 490 Odd FIDs : 491
+Generated flows : 1391 Completed (noted) : 1391 Missing : 0
+Noted flows : 1391
+Noted SRPT flows : 497 Average FCT : 499.34 Normalized : 1.12985
+Noted deadline flows : 309 Deadlines met : 295 Percentage met : 95.4693
+Noted throughput flows : 51 Tail min bw : 6.85596e-05 % below min bw : 0.0588235 95th percentile bw : 0.0234071
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 19 Average CCT : 2411.18 Normalized : 1.63172
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 35 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 487 Odd FIDs : 490
+Generated flows : 1389 Completed (noted) : 1389 Missing : 0
+Noted flows : 1389
+Noted SRPT flows : 500 Average FCT : 583.522 Normalized : 1.1604
+Noted deadline flows : 347 Deadlines met : 320 Percentage met : 92.219
+Noted throughput flows : 49 Tail min bw : 0.00010572 % below min bw : 0.102041 95th percentile bw : 0.000793408
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 23 Average CCT : 1697.88 Normalized : 1.37105
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 870
+Noted SRPT flows : 500 Average FCT : 498.87928301812445 Normalized : 1.05214918822197
+Noted deadlime flows : 347 Deadlines met : 345 Percentage met : 99.42363112391931
+Total coflows : 23 Average CCT : 1761.0080147010867 Normalized : 1.48446802558224
+Sincronia (ns3) ************
+Even FIDs: 487 Odd FIDs : 490
+Generated flows : 1389 Completed (noted) : 1389 Missing : 0
+Noted flows : 1389
+Noted SRPT flows : 500 Average FCT : 598.507 Normalized : 1.20522
+Noted deadline flows : 347 Deadlines met : 332 Percentage met : 95.6772
+Noted throughput flows : 49 Tail min bw : 0.020397 % below min bw : 0.0204082 95th percentile bw : 0.167245
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 23 Average CCT : 2050.04 Normalized : 1.62316
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 36 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 483 Odd FIDs : 485
+Generated flows : 1598 Completed (noted) : 1598 Missing : 0
+Noted flows : 1598
+Noted SRPT flows : 555 Average FCT : 486.832 Normalized : 1.15428
+Noted deadline flows : 297 Deadlines met : 287 Percentage met : 96.633
+Noted throughput flows : 62 Tail min bw : 0.00343036 % below min bw : 0.112903 95th percentile bw : 0.0202756
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 32 Average CCT : 1799.06 Normalized : 1.44188
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 884
+Noted SRPT flows : 555 Average FCT : 391.96281592314136 Normalized : 1.034843136255419
+Noted deadlime flows : 297 Deadlines met : 297 Percentage met : 100.0
+Total coflows : 32 Average CCT : 1931.2353444824212 Normalized : 1.610533443234915
+Sincronia (ns3) ************
+Even FIDs: 483 Odd FIDs : 485
+Generated flows : 1598 Completed (noted) : 1598 Missing : 0
+Noted flows : 1598
+Noted SRPT flows : 555 Average FCT : 468.729 Normalized : 1.17009
+Noted deadline flows : 297 Deadlines met : 294 Percentage met : 98.9899
+Noted throughput flows : 62 Tail min bw : 0.029906 % below min bw : 0.0322581 95th percentile bw : 0.184365
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 32 Average CCT : 2183.89 Normalized : 1.69557
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 37 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 478 Odd FIDs : 483
+Generated flows : 1761 Completed (noted) : 1761 Missing : 0
+Noted flows : 1761
+Noted SRPT flows : 415 Average FCT : 594.604 Normalized : 1.16189
+Noted deadline flows : 330 Deadlines met : 317 Percentage met : 96.0606
+Noted throughput flows : 85 Tail min bw : 4.4982e-05 % below min bw : 0.105882 95th percentile bw : 0.00267752
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 39 Average CCT : 1877.78 Normalized : 1.40191
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 784
+Noted SRPT flows : 415 Average FCT : 477.30449960956275 Normalized : 1.0260187411371213
+Noted deadlime flows : 330 Deadlines met : 329 Percentage met : 99.6969696969697
+Total coflows : 39 Average CCT : 1833.5504979286857 Normalized : 1.4185665132149883
+Sincronia (ns3) ************
+Even FIDs: 478 Odd FIDs : 483
+Generated flows : 1761 Completed (noted) : 1761 Missing : 0
+Noted flows : 1761
+Noted SRPT flows : 415 Average FCT : 567.221 Normalized : 1.18376
+Noted deadline flows : 330 Deadlines met : 315 Percentage met : 95.4545
+Noted throughput flows : 85 Tail min bw : 0.004433 % below min bw : 0.0235294 95th percentile bw : 0.800226
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 39 Average CCT : 2054.54 Normalized : 1.45949
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 38 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 479 Odd FIDs : 480
+Generated flows : 1740 Completed (noted) : 1740 Missing : 0
+Noted flows : 1740
+Noted SRPT flows : 527 Average FCT : 418.626 Normalized : 1.11823
+Noted deadline flows : 289 Deadlines met : 282 Percentage met : 97.5779
+Noted throughput flows : 72 Tail min bw : 1.74269e-05 % below min bw : 0.0416667 95th percentile bw : 0.158478
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1599.38 Normalized : 1.3108
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 857
+Noted SRPT flows : 527 Average FCT : 343.5326709707066 Normalized : 1.0189111610480917
+Noted deadlime flows : 289 Deadlines met : 289 Percentage met : 100.0
+Total coflows : 41 Average CCT : 1708.1771588986285 Normalized : 1.4562381581119261
+Sincronia (ns3) ************
+Even FIDs: 479 Odd FIDs : 480
+Generated flows : 1740 Completed (noted) : 1740 Missing : 0
+Noted flows : 1740
+Noted SRPT flows : 527 Average FCT : 400.588 Normalized : 1.09517
+Noted deadline flows : 289 Deadlines met : 288 Percentage met : 99.654
+Noted throughput flows : 72 Tail min bw : 0.0739815 % below min bw : 0 95th percentile bw : 0.79609
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1729.59 Normalized : 1.37687
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 39 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 479 Odd FIDs : 471
+Generated flows : 2114 Completed (noted) : 2114 Missing : 0
+Noted flows : 2114
+Noted SRPT flows : 396 Average FCT : 614.108 Normalized : 1.14045
+Noted deadline flows : 343 Deadlines met : 328 Percentage met : 95.6268
+Noted throughput flows : 63 Tail min bw : 0.00113157 % below min bw : 0.0952381 95th percentile bw : 0.0153528
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 50 Average CCT : 1965.13 Normalized : 1.41344
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 789
+Noted SRPT flows : 396 Average FCT : 511.084387676767 Normalized : 1.0276461524637384
+Noted deadlime flows : 343 Deadlines met : 343 Percentage met : 100.0
+Total coflows : 50 Average CCT : 1884.6060583749997 Normalized : 1.3795613411178345
+Sincronia (ns3) ************
+Even FIDs: 479 Odd FIDs : 471
+Generated flows : 2114 Completed (noted) : 2114 Missing : 0
+Noted flows : 2114
+Noted SRPT flows : 396 Average FCT : 609.317 Normalized : 1.19012
+Noted deadline flows : 343 Deadlines met : 341 Percentage met : 99.4169
+Noted throughput flows : 63 Tail min bw : 0.000174823 % below min bw : 0.031746 95th percentile bw : 0.080556
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 50 Average CCT : 2099.25 Normalized : 1.44816
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 40 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 479 Odd FIDs : 479
+Generated flows : 1816 Completed (noted) : 1816 Missing : 0
+Noted flows : 1816
+Noted SRPT flows : 357 Average FCT : 617.518 Normalized : 1.14808
+Noted deadline flows : 424 Deadlines met : 397 Percentage met : 93.6321
+Noted throughput flows : 82 Tail min bw : 6.35678e-05 % below min bw : 0.182927 95th percentile bw : 0.00465811
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 42 Average CCT : 1909.68 Normalized : 1.44442
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 823
+Noted SRPT flows : 357 Average FCT : 505.6675620019257 Normalized : 1.0364489245878903
+Noted deadlime flows : 424 Deadlines met : 423 Percentage met : 99.76415094339623
+Total coflows : 42 Average CCT : 1866.8266115587799 Normalized : 1.492688189360464
+Sincronia (ns3) ************
+Even FIDs: 479 Odd FIDs : 479
+Generated flows : 1816 Completed (noted) : 1816 Missing : 0
+Noted flows : 1816
+Noted SRPT flows : 357 Average FCT : 585.652 Normalized : 1.11387
+Noted deadline flows : 424 Deadlines met : 419 Percentage met : 98.8208
+Noted throughput flows : 82 Tail min bw : 0.000773554 % below min bw : 0.0121951 95th percentile bw : 0.429652
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 42 Average CCT : 2151.88 Normalized : 1.60268
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 41 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 477 Odd FIDs : 482
+Generated flows : 1789 Completed (noted) : 1789 Missing : 0
+Noted flows : 1789
+Noted SRPT flows : 366 Average FCT : 545.745 Normalized : 1.13521
+Noted deadline flows : 413 Deadlines met : 401 Percentage met : 97.0944
+Noted throughput flows : 61 Tail min bw : 1.16796e-05 % below min bw : 0.0655738 95th percentile bw : 0.0396143
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1656.85 Normalized : 1.42341
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 820
+Noted SRPT flows : 366 Average FCT : 441.4398205780392 Normalized : 1.0216971238257602
+Noted deadlime flows : 413 Deadlines met : 412 Percentage met : 99.75786924939467
+Total coflows : 41 Average CCT : 1537.8464580411573 Normalized : 1.3741866595748091
+Sincronia (ns3) ************
+Even FIDs: 477 Odd FIDs : 482
+Generated flows : 1789 Completed (noted) : 1789 Missing : 0
+Noted flows : 1789
+Noted SRPT flows : 366 Average FCT : 535.323 Normalized : 1.14164
+Noted deadline flows : 413 Deadlines met : 407 Percentage met : 98.5472
+Noted throughput flows : 61 Tail min bw : 0.00176691 % below min bw : 0.0491803 95th percentile bw : 0.140671
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 41 Average CCT : 1695.84 Normalized : 1.42767
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 42 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 475 Odd FIDs : 479
+Generated flows : 1843 Completed (noted) : 1843 Missing : 0
+Noted flows : 1843
+Noted SRPT flows : 432 Average FCT : 593.421 Normalized : 1.13915
+Noted deadline flows : 337 Deadlines met : 325 Percentage met : 96.4392
+Noted throughput flows : 71 Tail min bw : 0.00210979 % below min bw : 0.056338 95th percentile bw : 0.0296002
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 46 Average CCT : 1681.88 Normalized : 1.30651
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 815
+Noted SRPT flows : 432 Average FCT : 486.47459307400106 Normalized : 1.0256746501347247
+Noted deadlime flows : 337 Deadlines met : 336 Percentage met : 99.70326409495549
+Total coflows : 46 Average CCT : 1626.863494374998 Normalized : 1.3140976687155952
+Sincronia (ns3) ************
+Even FIDs: 475 Odd FIDs : 479
+Generated flows : 1843 Completed (noted) : 1843 Missing : 0
+Noted flows : 1843
+Noted SRPT flows : 432 Average FCT : 569.107 Normalized : 1.22114
+Noted deadline flows : 337 Deadlines met : 332 Percentage met : 98.5163
+Noted throughput flows : 71 Tail min bw : 0.791954 % below min bw : 0 95th percentile bw : 0.804591
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 46 Average CCT : 1813.62 Normalized : 1.35621
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+EPOCH - 43 -------------------------------------------------------------------
+----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+PFABRIC ************
+Even FIDs: 474 Odd FIDs : 472
+Generated flows : 2043 Completed (noted) : 2043 Missing : 0
+Noted flows : 2043
+Noted SRPT flows : 488 Average FCT : 529.867 Normalized : 1.11509
+Noted deadline flows : 302 Deadlines met : 295 Percentage met : 97.6821
+Noted throughput flows : 79 Tail min bw : 0.000176964 % below min bw : 0.0632911 95th percentile bw : 0.0278128
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 54 Average CCT : 1737.43 Normalized : 1.30217
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 844
+Noted SRPT flows : 488 Average FCT : 452.7901034096434 Normalized : 1.02195590766415
+Noted deadlime flows : 302 Deadlines met : 302 Percentage met : 100.0
+Total coflows : 54 Average CCT : 1692.5880599623836 Normalized : 1.316803074632386
+Sincronia (ns3) ************
+Even FIDs: 474 Odd FIDs : 472
+Generated flows : 2043 Completed (noted) : 2043 Missing : 0
+Noted flows : 2043
+Noted SRPT flows : 488 Average FCT : 526.196 Normalized : 1.12428
+Noted deadline flows : 302 Deadlines met : 300 Percentage met : 99.3377
+Noted throughput flows : 79 Tail min bw : 0.0719662 % below min bw : 0 95th percentile bw : 0.791628
+Noted SLO flows : 0 SLOs met : 0 Percentage met : 0
+Total coflows : 54 Average CCT : 1902.11 Normalized : 1.38919
+TestFlow count : 0 Average Payment : 0 Average FCT : 0 Deadlines met : 0

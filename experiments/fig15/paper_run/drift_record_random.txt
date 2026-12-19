@@ -1,0 +1,1320 @@
+seed=1 load=0.41 sh=0.55 dl=0.524 cl=0.033 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 242 Odd FIDs : 240
+Noted flows : 846
+Noted SRPT flows : 223 Average FCT : 289.386 Normalized : 1.29688
+Noted deadline flows : 259 Deadlines met : 246 Percentage met : 94.9807
+Total coflows : 18 Average CCT : 1466.79 Normalized : 1.20609
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 223 Average FCT : 242.02046975616577 Normalized : 1.0121736956767131
+Noted deadlime flows : 259 Deadlines met : 257 Percentage met : 99.22779922779922
+Total coflows : 18 Average CCT : 1575.6387654513887 Normalized : 1.3653869706284822
+Sincronia (ns3) ************
+Even FIDs: 242 Odd FIDs : 240
+Noted flows : 846
+Noted SRPT flows : 223 Average FCT : 280.363 Normalized : 1.31163
+Noted deadline flows : 259 Deadlines met : 252 Percentage met : 97.2973
+Total coflows : 18 Average CCT : 1635.83 Normalized : 1.32558
+Market ************
+Even FIDs: 242 Odd FIDs : 240
+Noted flows : 846
+Noted SRPT flows : 223 Average FCT : 288.301 Normalized : 1.33125
+Noted deadline flows : 259 Deadlines met : 249 Percentage met : 96.139
+Total coflows : 18 Average CCT : 1543.96 Normalized : 1.26536
+Average Price
+103.97000000000003
+Average Price
+103.97000000000003
+Average Price
+103.97000000000003
+ 
+seed=2 load=0.47 sh=0.55 dl=0.571 cl=0.044 burst=1 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 285 Odd FIDs : 292
+Noted flows : 1067
+Noted SRPT flows : 310 Average FCT : 319.882 Normalized : 1.297
+Noted deadline flows : 267 Deadlines met : 249 Percentage met : 93.2584
+Total coflows : 23 Average CCT : 1547.75 Normalized : 1.20416
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 600
+Noted SRPT flows : 310 Average FCT : 253.58920653276118 Normalized : 1.0198367128651966
+Noted deadlime flows : 267 Deadlines met : 266 Percentage met : 99.62546816479401
+Total coflows : 23 Average CCT : 1579.0362624524441 Normalized : 1.285743463745788
+Sincronia (ns3) ************
+Even FIDs: 285 Odd FIDs : 292
+Noted flows : 1067
+Noted SRPT flows : 310 Average FCT : 302.834 Normalized : 1.47215
+Noted deadline flows : 267 Deadlines met : 258 Percentage met : 96.6292
+Total coflows : 23 Average CCT : 1736.23 Normalized : 1.31337
+Market ************
+Even FIDs: 285 Odd FIDs : 292
+Noted flows : 1067
+Noted SRPT flows : 310 Average FCT : 324.546 Normalized : 1.35782
+Noted deadline flows : 267 Deadlines met : 260 Percentage met : 97.3783
+Total coflows : 23 Average CCT : 1631.79 Normalized : 1.23952
+Average Price
+142.76999999999998
+Average Price
+142.76999999999998
+Average Price
+142.76999999999998
+ 
+seed=3 load=0.47 sh=0.4 dl=0.5 cl=0.025 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 246 Odd FIDs : 243
+Noted flows : 678
+Noted SRPT flows : 245 Average FCT : 370.377 Normalized : 1.22141
+Noted deadline flows : 244 Deadlines met : 229 Percentage met : 93.8525
+Total coflows : 11 Average CCT : 1485.42 Normalized : 1.23803
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 245 Average FCT : 313.0540978348212 Normalized : 1.0119025503485646
+Noted deadlime flows : 244 Deadlines met : 242 Percentage met : 99.18032786885246
+Total coflows : 11 Average CCT : 1530.1463905965902 Normalized : 1.3117920208551705
+Sincronia (ns3) ************
+Even FIDs: 246 Odd FIDs : 243
+Noted flows : 678
+Noted SRPT flows : 245 Average FCT : 361.799 Normalized : 1.19948
+Noted deadline flows : 244 Deadlines met : 235 Percentage met : 96.3115
+Total coflows : 11 Average CCT : 1534.76 Normalized : 1.24087
+Market ************
+Even FIDs: 246 Odd FIDs : 243
+Noted flows : 678
+Noted SRPT flows : 245 Average FCT : 377.649 Normalized : 1.27507
+Noted deadline flows : 244 Deadlines met : 235 Percentage met : 96.3115
+Total coflows : 11 Average CCT : 1497.13 Normalized : 1.24767
+Average Price
+188.63
+Average Price
+188.63
+Average Price
+188.63
+ 
+seed=4 load=0.54 sh=0.62 dl=0.540 cl=0.040 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 242 Odd FIDs : 238
+Noted flows : 913
+Noted SRPT flows : 234 Average FCT : 266.927 Normalized : 1.27715
+Noted deadline flows : 246 Deadlines met : 230 Percentage met : 93.4959
+Total coflows : 20 Average CCT : 1657.47 Normalized : 1.27483
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 234 Average FCT : 230.3992591165863 Normalized : 1.005064184812961
+Noted deadlime flows : 246 Deadlines met : 241 Percentage met : 97.96747967479675
+Total coflows : 20 Average CCT : 1571.912209007812 Normalized : 1.2684671995280938
+Sincronia (ns3) ************
+Even FIDs: 242 Odd FIDs : 238
+Noted flows : 913
+Noted SRPT flows : 234 Average FCT : 272.915 Normalized : 1.30231
+Noted deadline flows : 246 Deadlines met : 238 Percentage met : 96.748
+Total coflows : 20 Average CCT : 1858.54 Normalized : 1.39797
+Market ************
+Even FIDs: 242 Odd FIDs : 238
+Noted flows : 913
+Noted SRPT flows : 234 Average FCT : 276.864 Normalized : 1.32058
+Noted deadline flows : 246 Deadlines met : 236 Percentage met : 95.935
+Total coflows : 20 Average CCT : 1596.97 Normalized : 1.20818
+Average Price
+180.64999999999998
+Average Price
+180.64999999999998
+Average Price
+180.64999999999998
+
+seed=5 load=0.57 sh=0.45 dl=0.42 cl=0.025 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 242 Odd FIDs : 241
+Noted flows : 769
+Noted SRPT flows : 285 Average FCT : 313.453 Normalized : 1.26739
+Noted deadline flows : 198 Deadlines met : 182 Percentage met : 91.9192
+Total coflows : 17 Average CCT : 1408.58 Normalized : 1.23485
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 285 Average FCT : 258.641309480811 Normalized : 1.0032852483939318
+Noted deadlime flows : 198 Deadlines met : 194 Percentage met : 97.97979797979798
+Total coflows : 17 Average CCT : 1354.0298548437495 Normalized : 1.2442530303957402
+Sincronia (ns3) ************
+Even FIDs: 242 Odd FIDs : 241
+Noted flows : 769
+Noted SRPT flows : 285 Average FCT : 301.239 Normalized : 1.34535
+Noted deadline flows : 198 Deadlines met : 183 Percentage met : 92.4242
+Total coflows : 17 Average CCT : 1532.97 Normalized : 1.29598
+Market ************
+Even FIDs: 242 Odd FIDs : 241
+Noted flows : 769
+Noted SRPT flows : 285 Average FCT : 328.44 Normalized : 1.34224
+Noted deadline flows : 198 Deadlines met : 188 Percentage met : 94.9495
+Total coflows : 17 Average CCT : 1475.47 Normalized : 1.2791
+Average Price
+205.71999999999997
+Average Price
+205.71999999999997
+Average Price
+205.71999999999997
+ 
+seed=6 load=0.63 sh=0.43 dl=0.499 cl=0.033 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 240 Odd FIDs : 242
+Noted flows : 900
+Noted SRPT flows : 242 Average FCT : 382.029 Normalized : 1.24787
+Noted deadline flows : 240 Deadlines met : 224 Percentage met : 93.3333
+Total coflows : 18 Average CCT : 1831.39 Normalized : 1.41225
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 242 Average FCT : 308.55233507166827 Normalized : 1.0178829374145133
+Noted deadlime flows : 240 Deadlines met : 236 Percentage met : 98.33333333333333
+Total coflows : 18 Average CCT : 1879.197979418402 Normalized : 1.5242534900867333
+Sincronia (ns3) ************
+Even FIDs: 240 Odd FIDs : 242
+Noted flows : 900
+Noted SRPT flows : 242 Average FCT : 368.214 Normalized : 1.20445
+Noted deadline flows : 240 Deadlines met : 229 Percentage met : 95.4167
+Total coflows : 18 Average CCT : 1971.87 Normalized : 1.50304
+Market ************
+Even FIDs: 240 Odd FIDs : 242
+Noted flows : 900
+Noted SRPT flows : 242 Average FCT : 384.276 Normalized : 1.28574
+Noted deadline flows : 240 Deadlines met : 229 Percentage met : 95.4167
+Total coflows : 18 Average CCT : 1845.71 Normalized : 1.42257
+Average Price
+225.6299999999999
+Average Price
+225.6299999999999
+Average Price
+225.6299999999999
+ 
+seed=7 load=0.60 sh=0.40 dl=0.435 cl=0.031 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 239 Odd FIDs : 243
+Noted flows : 814
+Noted SRPT flows : 265 Average FCT : 353.357 Normalized : 1.23473
+Noted deadline flows : 217 Deadlines met : 198 Percentage met : 91.2442
+Total coflows : 18 Average CCT : 1638.67 Normalized : 1.29132
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 265 Average FCT : 283.5310729439856 Normalized : 1.008338324381007
+Noted deadlime flows : 217 Deadlines met : 216 Percentage met : 99.53917050691244
+Total coflows : 18 Average CCT : 1735.144183828125 Normalized : 1.426674105528959
+Sincronia (ns3) ************
+Even FIDs: 239 Odd FIDs : 243
+Noted flows : 814
+Noted SRPT flows : 265 Average FCT : 322.248 Normalized : 1.17597
+Noted deadline flows : 217 Deadlines met : 201 Percentage met : 92.6267
+Total coflows : 18 Average CCT : 1846 Normalized : 1.4267
+Market ************
+Even FIDs: 239 Odd FIDs : 243
+Noted flows : 814
+Noted SRPT flows : 265 Average FCT : 348.527 Normalized : 1.27158
+Noted deadline flows : 217 Deadlines met : 203 Percentage met : 93.5484
+Total coflows : 18 Average CCT : 1718.47 Normalized : 1.34769
+Average Price
+231.48999999999995
+Average Price
+231.48999999999995
+Average Price
+231.48999999999995
+ 
+seed=8 load=0.69 sh=0.47 dl=0.409 cl=0.028 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 243 Odd FIDs : 243
+Noted flows : 713
+Noted SRPT flows : 287 Average FCT : 385.862 Normalized : 1.21895
+Noted deadline flows : 199 Deadlines met : 186 Percentage met : 93.4673
+Total coflows : 14 Average CCT : 1762.53 Normalized : 1.58498
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 287 Average FCT : 330.29615192998665 Normalized : 1.0160666190312029
+Noted deadlime flows : 199 Deadlines met : 199 Percentage met : 100.0
+Total coflows : 14 Average CCT : 1714.5926114508927 Normalized : 1.569988118763345
+Sincronia (ns3) ************
+Even FIDs: 243 Odd FIDs : 243
+Noted flows : 713
+Noted SRPT flows : 287 Average FCT : 395.704 Normalized : 1.2168
+Noted deadline flows : 199 Deadlines met : 190 Percentage met : 95.4774
+Total coflows : 14 Average CCT : 1728.74 Normalized : 1.47398
+Market ************
+Even FIDs: 243 Odd FIDs : 243
+Noted flows : 713
+Noted SRPT flows : 287 Average FCT : 398.944 Normalized : 1.29677
+Noted deadline flows : 199 Deadlines met : 190 Percentage met : 95.4774
+Total coflows : 14 Average CCT : 1745.78 Normalized : 1.54634
+Average Price
+242.73999999999992
+Average Price
+242.73999999999992
+Average Price
+242.73999999999992
+ 
+seed=9 load=0.72 sh=0.43 dl=0.402 cl=0.021 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 244 Odd FIDs : 247
+Noted flows : 733
+Noted SRPT flows : 299 Average FCT : 437.32 Normalized : 1.30306
+Noted deadline flows : 192 Deadlines met : 167 Percentage met : 86.9792
+Total coflows : 9 Average CCT : 2066.74 Normalized : 1.45585
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 299 Average FCT : 326.2854104191051 Normalized : 1.0212072279780242
+Noted deadlime flows : 192 Deadlines met : 190 Percentage met : 98.95833333333333
+Total coflows : 9 Average CCT : 2307.3460435069437 Normalized : 1.7368814507609778
+Sincronia (ns3) ************
+Even FIDs: 244 Odd FIDs : 247
+
+Noted flows : 733
+Noted SRPT flows : 299 Average FCT : 416.059 Normalized : 1.2703
+Noted deadline flows : 192 Deadlines met : 177 Percentage met : 92.1875
+Total coflows : 9 Average CCT : 2706.59 Normalized : 1.89403
+Market ************
+Even FIDs: 244 Odd FIDs : 247
+Noted flows : 733
+Noted SRPT flows : 299 Average FCT : 433.343 Normalized : 1.33335
+Noted deadline flows : 192 Deadlines met : 177 Percentage met : 92.1875
+Total coflows : 9 Average CCT : 2034.38 Normalized : 1.41649
+Average Price
+258.4
+ Average Price
+258.4
+Average Price
+258.4
+ 
+seed=10 load=0.71 sh=0.43 dl=0.450 cl=0.014 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 245 Odd FIDs : 247
+Noted flows : 633
+Noted SRPT flows : 250 Average FCT : 371.306 Normalized : 1.29458
+Noted deadline flows : 242 Deadlines met : 223 Percentage met : 92.1488
+Total coflows : 8 Average CCT : 1704.28 Normalized : 1.50911
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 250 Average FCT : 294.38837254187496 Normalized : 1.02870139700842
+Noted deadlime flows : 242 Deadlines met : 234 Percentage met : 96.69421487603306
+Total coflows : 8 Average CCT : 1893.3805593164066 Normalized : 1.690914843570971
+Sincronia (ns3) ************
+Even FIDs: 245 Odd FIDs : 247
+Noted flows : 633
+Noted SRPT flows : 250 Average FCT : 369.275 Normalized : 1.45383
+Noted deadline flows : 242 Deadlines met : 223 Percentage met : 92.1488
+Total coflows : 8 Average CCT : 3026.47 Normalized : 2.43189
+Market ************
+Even FIDs: 245 Odd FIDs : 247
+Noted flows : 633
+Noted SRPT flows : 250 Average FCT : 378.348 Normalized : 1.35706
+Noted deadline flows : 242 Deadlines met : 222 Percentage met : 91.7355
+Total coflows : 8 Average CCT : 1624.22 Normalized : 1.38137
+Average Price
+263.4
+Average Price
+263.4
+Average Price
+263.4
+ 
+seed=11 load=0.80 sh=0.43 dl=0.502 cl=0.024 burst=1 hp=1
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 294 Odd FIDs : 296
+Noted flows : 783
+Noted SRPT flows : 345 Average FCT : 1533.56 Normalized : 5.19805
+Noted deadline flows : 245 Deadlines met : 221 Percentage met : 90.2041
+Total coflows : 10 Average CCT : 2323.72 Normalized : 2.05888
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 600
+Noted SRPT flows : 345 Average FCT : 358.21494524320644 Normalized : 1.057730459078466
+Noted deadlime flows : 245 Deadlines met : 239 Percentage met : 97.55102040816327
+Total coflows : 10 Average CCT : 4998.86897921875 Normalized : 4.560241289225152
+Sincronia (ns3) ************
+Even FIDs: 294 Odd FIDs : 296
+Noted flows : 783
+Noted SRPT flows : 345 Average FCT : 1482.05 Normalized : 5.45398
+Noted deadline flows : 245 Deadlines met : 214 Percentage met : 87.3469
+Total coflows : 10 Average CCT : 6185.42 Normalized : 5.23563
+Market ************
+Even FIDs: 294 Odd FIDs : 296
+Noted flows : 783
+Noted SRPT flows : 345 Average FCT : 1573.69 Normalized : 6.47638
+Noted deadline flows : 245 Deadlines met : 222 Percentage met : 90.6122
+Total coflows : 10 Average CCT : 2285.25 Normalized : 1.99966
+Average Price
+311.61
+Average Price
+311.61
+Average Price
+311.61
+ 
+seed=12 load=0.74 sh=0.41 dl=0.464 cl=0.026 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 669
+Noted SRPT flows : 268 Average FCT : 362.206 Normalized : 1.22691
+Noted deadline flows : 221 Deadlines met : 205 Percentage met : 92.7602
+Total coflows : 11 Average CCT : 1497.74 Normalized : 1.51889
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 268 Average FCT : 298.8346170050139 Normalized : 1.0120369784521335
+Noted deadlime flows : 221 Deadlines met : 216 Percentage met : 97.73755656108597
+Total coflows : 11 Average CCT : 1470.8840536647724 Normalized : 1.5581900991962323
+Sincronia (ns3) ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 669
+Noted SRPT flows : 268 Average FCT : 365.626 Normalized : 1.46976
+Noted deadline flows : 221 Deadlines met : 204 Percentage met : 92.3077
+Total coflows : 11 Average CCT : 1492.18 Normalized : 1.47501
+Market ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 669
+Noted SRPT flows : 268 Average FCT : 381.826 Normalized : 1.31714
+Noted deadline flows : 221 Deadlines met : 211 Percentage met : 95.4751
+Total coflows : 11 Average CCT : 1542.97 Normalized : 1.55863
+Average Price
+297.44000000000005
+Average Price
+297.44000000000005
+Average Price
+297.44000000000005
+ 
+seed=13 load=0.80 sh=0.40 dl=0.453 cl=0.013 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 249 Odd FIDs : 248
+Noted flows : 544
+Noted SRPT flows : 277 Average FCT : 371.205 Normalized : 1.24845
+Noted deadline flows : 220 Deadlines met : 205 Percentage met : 93.1818
+Total coflows : 3 Average CCT : 1710.71 Normalized : 1.65
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 277 Average FCT : 314.6850022196525 Normalized : 1.0282815996115484
+Noted deadlime flows : 220 Deadlines met : 212 Percentage met : 96.36363636363636
+Total coflows : 3 Average CCT : 1584.4272926041665 Normalized : 1.5864041422469588
+Sincronia (ns3) ************
+Even FIDs: 249 Odd FIDs : 248
+Noted flows : 544
+Noted SRPT flows : 277 Average FCT : 378.624 Normalized : 1.30552
+Noted deadline flows : 220 Deadlines met : 207 Percentage met : 94.0909
+Total coflows : 3 Average CCT : 1865.82 Normalized : 1.77196
+Market ************
+Even FIDs: 249 Odd FIDs : 248
+Noted flows : 544
+Noted SRPT flows : 277 Average FCT : 389.904 Normalized : 1.31963
+Noted deadline flows : 220 Deadlines met : 210 Percentage met : 95.4545
+Total coflows : 3 Average CCT : 1810.31 Normalized : 1.74036
+Average Price
+285.98
+Average Price
+285.98
+Average Price
+285.98
+ 
+seed=14 load=0.82 sh=0.50 dl=0.336 cl=0.023 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 246 Odd FIDs : 243
+Noted flows : 698
+Noted SRPT flows : 337 Average FCT : 384.313 Normalized : 1.30552
+Noted deadline flows : 152 Deadlines met : 139 Percentage met : 91.4474
+Total coflows : 11 Average CCT : 1910.53 Normalized : 1.68111
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 337 Average FCT : 303.72079814447335 Normalized : 1.0235822647101427
+Noted deadlime flows : 152 Deadlines met : 149 Percentage met : 98.02631578947368
+Total coflows : 11 Average CCT : 1929.3339525426136 Normalized : 1.716142497573589
+Sincronia (ns3) ************
+Even FIDs: 246 Odd FIDs : 243
+Noted flows : 698
+Noted SRPT flows : 337 Average FCT : 375.243 Normalized : 1.61821
+Noted deadline flows : 152 Deadlines met : 143 Percentage met : 94.0789
+Total coflows : 11 Average CCT : 2050.02 Normalized : 1.70234
+Market ************
+Even FIDs: 246 Odd FIDs : 243
+Noted flows : 698
+Noted SRPT flows : 337 Average FCT : 388.97 Normalized : 1.3647
+Noted deadline flows : 152 Deadlines met : 145 Percentage met : 95.3947
+Total coflows : 11 Average CCT : 1925.86 Normalized : 1.60653
+Average Price
+290.05
+Average Price
+290.05
+Average Price
+290.05
+ 
+seed=15 load=0.81 sh=0.64 dl=0.514 cl=0.007 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 247 Odd FIDs : 248
+Noted flows : 601
+Noted SRPT flows : 255 Average FCT : 394.135 Normalized : 1.32494
+Noted deadline flows : 240 Deadlines met : 221 Percentage met : 92.0833
+Total coflows : 5 Average CCT : 1549.23 Normalized : 1.21877
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 255 Average FCT : 330.88860954350474 Normalized : 1.03095902492244
+Noted deadlime flows : 240 Deadlines met : 230 Percentage met : 95.83333333333333
+Total coflows : 5 Average CCT : 1859.5630310312504 Normalized : 1.55807240739477
+Sincronia (ns3) ************
+Even FIDs: 247 Odd FIDs : 248
+Noted flows : 601
+Noted SRPT flows : 255 Average FCT : 387.192 Normalized : 1.86482
+Noted deadline flows : 240 Deadlines met : 222 Percentage met : 92.5
+Total coflows : 5 Average CCT : 1930.2 Normalized : 1.49137
+Market ************
+Even FIDs: 247 Odd FIDs : 248
+Noted flows : 601
+Noted SRPT flows : 255 Average FCT : 407.098 Normalized : 1.37778
+Noted deadline flows : 240 Deadlines met : 222 Percentage met : 92.5
+Total coflows : 5 Average CCT : 1757.85 Normalized : 1.36501
+Average Price
+287.55
+Average Price
+287.55
+Average Price
+287.55
+ 
+seed=16 load=0.85 sh=0.64 dl=0.483 cl=0.016 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 247 Odd FIDs : 249
+Noted flows : 572
+Noted SRPT flows : 246 Average FCT : 271.441 Normalized : 1.33593
+Noted deadline flows : 250 Deadlines met : 236 Percentage met : 94.4
+Total coflows : 4 Average CCT : 1638.08 Normalized : 1.20106
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 246 Average FCT : 227.25297437563535 Normalized : 1.0163728939707894
+Noted deadlime flows : 250 Deadlines met : 248 Percentage met : 99.2
+Total coflows : 4 Average CCT : 1650.5862205859376 Normalized : 1.2962207232297376
+Sincronia (ns3) ************
+Even FIDs: 247 Odd FIDs : 249
+Noted flows : 572
+Noted SRPT flows : 246 Average FCT : 284.844 Normalized : 3.37731
+Noted deadline flows : 250 Deadlines met : 239 Percentage met : 95.6
+Total coflows : 4 Average CCT : 1825.4 Normalized : 1.33638
+Market ************
+Even FIDs: 247 Odd FIDs : 249
+Noted flows : 572
+Noted SRPT flows : 246 Average FCT : 278.918 Normalized : 1.39987
+Noted deadline flows : 250 Deadlines met : 240 Percentage met : 96
+Total coflows : 4 Average CCT : 1802.04 Normalized : 1.32251
+Average Price
+276.7800000000001
+Average Price
+276.7800000000001
+Average Price
+276.7800000000001
+ 
+seed=17 load=0.85 sh=0.78 dl=0.258 cl=0.018 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 666
+Noted SRPT flows : 343 Average FCT : 267.736 Normalized : 1.3481
+Noted deadline flows : 147 Deadlines met : 136 Percentage met : 92.517
+Total coflows : 10 Average CCT : 1514.4 Normalized : 1.48247
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 343 Average FCT : 226.1051456655429 Normalized : 1.0186167308476786
+Noted deadlime flows : 147 Deadlines met : 141 Percentage met : 95.91836734693878
+Total coflows : 10 Average CCT : 1353.34000965625 Normalized : 1.386515861887013
+Sincronia (ns3) ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 666
+Noted SRPT flows : 343 Average FCT : 260.55 Normalized : 1.44652
+Noted deadline flows : 147 Deadlines met : 135 Percentage met : 91.8367
+Total coflows : 10 Average CCT : 1590.02 Normalized : 1.52801
+Market ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 666
+Noted SRPT flows : 343 Average FCT : 274.179 Normalized : 1.4006
+Noted deadline flows : 147 Deadlines met : 136 Percentage met : 92.517
+Total coflows : 10 Average CCT : 1440.08 Normalized : 1.40024
+Average Price
+272.1
+Average Price
+272.1
+Average Price
+272.1
+ 
+seed=18 load=0.84 sh=0.72 dl=0.416 cl=0.012 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 248 Odd FIDs : 246
+Noted flows : 638
+Noted SRPT flows : 285 Average FCT : 306.178 Normalized : 1.39372
+Noted deadline flows : 209 Deadlines met : 201 Percentage met : 96.1722
+Total coflows : 6 Average CCT : 1940.53 Normalized : 1.63433
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 285 Average FCT : 236.42681505701768 Normalized : 1.023101387933803
+Noted deadlime flows : 209 Deadlines met : 205 Percentage met : 98.08612440191388
+Total coflows : 6 Average CCT : 1697.6854740364586 Normalized : 1.491755021360558
+Sincronia (ns3) ************
+Even FIDs: 248 Odd FIDs : 246
+Noted flows : 638
+Noted SRPT flows : 285 Average FCT : 297.582 Normalized : 1.70851
+Noted deadline flows : 209 Deadlines met : 198 Percentage met : 94.7368
+Total coflows : 6 Average CCT : 2063.76 Normalized : 1.68311
+Market ************
+Even FIDs: 248 Odd FIDs : 246
+Noted flows : 638
+Noted SRPT flows : 285 Average FCT : 308.611 Normalized : 1.4301
+Noted deadline flows : 209 Deadlines met : 200 Percentage met : 95.6938
+Total coflows : 6 Average CCT : 1920.69 Normalized : 1.58742
+Average Price
+282.55000000000007
+Average Price
+282.55000000000007
+Average Price
+282.55000000000007
+ 
+seed=19 load=0.84 sh=0.72 dl=0.326 cl=0.016 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 248 Odd FIDs : 248
+Noted flows : 540
+Noted SRPT flows : 330 Average FCT : 253.795 Normalized : 1.33876
+Noted deadline flows : 166 Deadlines met : 160 Percentage met : 96.3855
+Total coflows : 4 Average CCT : 1236.17 Normalized : 1.15227
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 330 Average FCT : 213.67827113920458 Normalized : 1.015908131901426
+Noted deadlime flows : 166 Deadlines met : 164 Percentage met : 98.79518072289157
+Total coflows : 4 Average CCT : 1378.2228860156251 Normalized : 1.4710285621336179
+Sincronia (ns3) ************
+Even FIDs: 248 Odd FIDs : 248
+Noted flows : 540
+Noted SRPT flows : 330 Average FCT : 250.158 Normalized : 1.3373
+Noted deadline flows : 166 Deadlines met : 160 Percentage met : 96.3855
+Total coflows : 4 Average CCT : 1372.77 Normalized : 1.4093
+Market ************
+Even FIDs: 248 Odd FIDs : 248
+Noted flows : 540
+Noted SRPT flows : 330 Average FCT : 264.905 Normalized : 1.38787
+Noted deadline flows : 166 Deadlines met : 163 Percentage met : 98.1928
+Total coflows : 4 Average CCT : 1399.08 Normalized : 1.29585
+Average Price
+265.76
+Average Price
+265.76
+Average Price
+265.76
+ 
+seed=20 load=0.88 sh=0.72 dl=0.412 cl=0.006 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 247 Odd FIDs : 248
+Noted flows : 583
+Noted SRPT flows : 298 Average FCT : 345.873 Normalized : 1.36523
+Noted deadline flows : 197 Deadlines met : 189 Percentage met : 95.9391
+Total coflows : 5 Average CCT : 1683.59 Normalized : 1.25029
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 298 Average FCT : 280.46936390677433 Normalized : 1.0195156046084248
+Noted deadlime flows : 197 Deadlines met : 193 Percentage met : 97.96954314720813
+Total coflows : 5 Average CCT : 1888.1428695312502 Normalized : 1.4484439580322857
+Sincronia (ns3) ************
+Even FIDs: 247 Odd FIDs : 248
+Noted flows : 583
+Noted SRPT flows : 298 Average FCT : 340.616 Normalized : 1.3871
+Noted deadline flows : 197 Deadlines met : 185 Percentage met : 93.9086
+Total coflows : 5 Average CCT : 1684.33 Normalized : 1.25114
+Market ************
+Even FIDs: 247 Odd FIDs : 248
+Noted flows : 583
+Noted SRPT flows : 298 Average FCT : 356.635 Normalized : 1.4219
+Noted deadline flows : 197 Deadlines met : 184 Percentage met : 93.401
+Total coflows : 5 Average CCT : 1664.08 Normalized : 1.23714
+Average Price
+260.52
+Average Price
+260.52
+Average Price
+260.52
+ 
+seed=21 load=0.88 sh=0.72 dl=0.262 cl=0.015 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 244 Odd FIDs : 246
+Noted flows : 653
+Noted SRPT flows : 360 Average FCT : 348.41 Normalized : 1.366
+Noted deadline flows : 130 Deadlines met : 124 Percentage met : 95.3846
+Total coflows : 10 Average CCT : 1581.29 Normalized : 1.32444
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 360 Average FCT : 287.0926187617188 Normalized : 1.0203075888820214
+Noted deadlime flows : 130 Deadlines met : 129 Percentage met : 99.23076923076923
+Total coflows : 10 Average CCT : 1540.38576571875 Normalized : 1.3631694400871548
+Sincronia (ns3) ************
+Even FIDs: 244 Odd FIDs : 246
+Noted flows : 653
+Noted SRPT flows : 360 Average FCT : 343.586 Normalized : 1.48209
+Noted deadline flows : 130 Deadlines met : 127 Percentage met : 97.6923
+Total coflows : 10 Average CCT : 1578.93 Normalized : 1.2987
+Market ************
+Even FIDs: 244 Odd FIDs : 246
+Noted flows : 653
+Noted SRPT flows : 360 Average FCT : 349.933 Normalized : 1.41068
+Noted deadline flows : 130 Deadlines met : 126 Percentage met : 96.9231
+Total coflows : 10 Average CCT : 1683.86 Normalized : 1.3775
+Average Price
+268.93000000000006
+Average Price
+268.93000000000006
+Average Price
+268.93000000000006
+ 
+seed=22 load=0.91 sh=0.72 dl=0.419 cl=0.019 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 670
+Noted SRPT flows : 277 Average FCT : 304.988 Normalized : 1.41148
+Noted deadline flows : 213 Deadlines met : 195 Percentage met : 91.5493
+Total coflows : 10 Average CCT : 2181.84 Normalized : 1.83249
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 277 Average FCT : 237.34862998138544 Normalized : 1.0298418894536363
+Noted deadlime flows : 213 Deadlines met : 210 Percentage met : 98.59154929577464
+Total coflows : 10 Average CCT : 2215.903154078125 Normalized : 1.8853110797410622
+Sincronia (ns3) ************
+Even FIDs: 246 Odd FIDs : 244
+^[gg^[^[Noted flows : 670
+Noted SRPT flows : 277 Average FCT : 285.474 Normalized : 1.5273
+Noted deadline flows : 213 Deadlines met : 206 Percentage met : 96.7136
+Total coflows : 10 Average CCT : 2329.05 Normalized : 1.8607
+Market ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 670
+Noted SRPT flows : 277 Average FCT : 282.029 Normalized : 1.42512
+Noted deadline flows : 213 Deadlines met : 201 Percentage met : 94.3662
+Total coflows : 10 Average CCT : 2256.58 Normalized : 1.85974
+Average Price
+280.78000000000003
+Average Price
+280.78000000000003
+Average Price
+280.78000000000003
+ 
+seed=23 load=0.85 sh=0.72 dl=0.368 cl=0.014 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 245 Odd FIDs : 246
+Noted flows : 690
+Noted SRPT flows : 307 Average FCT : 321.58 Normalized : 1.32821
+Noted deadline flows : 184 Deadlines met : 169 Percentage met : 91.8478
+Total coflows : 9 Average CCT : 2015.76 Normalized : 1.28737
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 307 Average FCT : 274.779222282166 Normalized : 1.0304565626992463
+Noted deadlime flows : 184 Deadlines met : 179 Percentage met : 97.28260869565217
+Total coflows : 9 Average CCT : 1870.315772916667 Normalized : 1.319536580746612
+Sincronia (ns3) ************
+Even FIDs: 245 Odd FIDs : 246
+Noted flows : 690
+Noted SRPT flows : 307 Average FCT : 315.209 Normalized : 1.3564
+Noted deadline flows : 184 Deadlines met : 173 Percentage met : 94.0217
+Total coflows : 9 Average CCT : 3376.75 Normalized : 2.01944
+Market ************
+Even FIDs: 245 Odd FIDs : 246
+Noted flows : 690
+Noted SRPT flows : 307 Average FCT : 327.524 Normalized : 1.36565
+Noted deadline flows : 184 Deadlines met : 173 Percentage met : 94.0217
+Total coflows : 9 Average CCT : 1949.45 Normalized : 1.24801
+Average Price
+274.23
+Average Price
+274.23
+Average Price
+274.23
+ 
+seed=24 load=0.84 sh=0.72 dl=0.369 cl=0.010 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 249 Odd FIDs : 249
+Noted flows : 518
+Noted SRPT flows : 323 Average FCT : 324.777 Normalized : 1.30126
+Noted deadline flows : 175 Deadlines met : 162 Percentage met : 92.5714
+Total coflows : 2 Average CCT : 1000.73 Normalized : 1.00259
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 323 Average FCT : 285.84034825222506 Normalized : 1.0144565489494424
+Noted deadlime flows : 175 Deadlines met : 168 Percentage met : 96.0
+Total coflows : 2 Average CCT : 1140.8090775000007 Normalized : 1.2095571519843642
+Sincronia (ns3) ************
+Even FIDs: 249 Odd FIDs : 249
+Noted flows : 518
+Noted SRPT flows : 323 Average FCT : 328.289 Normalized : 1.67946
+Noted deadline flows : 175 Deadlines met : 162 Percentage met : 92.5714
+Total coflows : 2 Average CCT : 1137.53 Normalized : 1.12872
+Market ************
+Even FIDs: 249 Odd FIDs : 249
+Noted flows : 518
+Noted SRPT flows : 323 Average FCT : 339.545 Normalized : 1.35556
+Noted deadline flows : 175 Deadlines met : 161 Percentage met : 92
+Total coflows : 2 Average CCT : 1060.61 Normalized : 1.06055
+Average Price
+256.1400000000001
+Average Price
+256.1400000000001
+Average Price
+256.1400000000001
+ 
+seed=25 load=0.92 sh=0.81 dl=0.489 cl=0.014 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 244 Odd FIDs : 247
+Noted flows : 689
+Noted SRPT flows : 252 Average FCT : 201.05 Normalized : 1.39403
+Noted deadline flows : 239 Deadlines met : 225 Percentage met : 94.1423
+Total coflows : 9 Average CCT : 1652.71 Normalized : 1.24533
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 252 Average FCT : 156.68488113715284 Normalized : 1.0043296901415493
+Noted deadlime flows : 239 Deadlines met : 236 Percentage met : 98.74476987447699
+Total coflows : 9 Average CCT : 1772.586512934028 Normalized : 1.381961997714367
+Sincronia (ns3) ************
+Even FIDs: 244 Odd FIDs : 247
+Noted flows : 689
+Noted SRPT flows : 252 Average FCT : 186.068 Normalized : 1.40162
+Noted deadline flows : 239 Deadlines met : 231 Percentage met : 96.6527
+Total coflows : 9 Average CCT : 1787.41 Normalized : 1.3265
+Market ************
+Even FIDs: 244 Odd FIDs : 247
+Noted flows : 689
+Noted SRPT flows : 252 Average FCT : 202.508 Normalized : 1.43954
+Noted deadline flows : 239 Deadlines met : 232 Percentage met : 97.0711
+Total coflows : 9 Average CCT : 1738.62 Normalized : 1.32279
+Average Price
+258.43000000000006
+Average Price
+258.43000000000006
+Average Price
+258.43000000000006
+ 
+seed=26 load=0.84 sh=0.81 dl=0.360 cl=0.021 burst=1 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 296 Odd FIDs : 298
+Noted flows : 783
+Noted SRPT flows : 431 Average FCT : 311.33 Normalized : 1.38138
+Noted deadline flows : 163 Deadlines met : 151 Percentage met : 92.638
+Total coflows : 6 Average CCT : 1754.37 Normalized : 1.12943
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 600
+Noted SRPT flows : 431 Average FCT : 241.89266872933578 Normalized : 1.0290295654032189
+Noted deadlime flows : 163 Deadlines met : 157 Percentage met : 96.31901840490798
+Total coflows : 6 Average CCT : 2698.525241432291 Normalized : 1.8143792585978877
+Sincronia (ns3) ************
+Even FIDs: 296 Odd FIDs : 298
+Noted flows : 783
+Noted SRPT flows : 431 Average FCT : 280.328 Normalized : 1.36673
+Noted deadline flows : 163 Deadlines met : 159 Percentage met : 97.546
+Total coflows : 6 Average CCT : 3138.93 Normalized : 2.00087
+Market ************
+Even FIDs: 296 Odd FIDs : 298
+Noted flows : 783
+Noted SRPT flows : 431 Average FCT : 300.454 Normalized : 1.42742
+Noted deadline flows : 163 Deadlines met : 158 Percentage met : 96.9325
+Total coflows : 6 Average CCT : 2473.55 Normalized : 1.59528
+Average Price
+269.81000000000006
+Average Price
+269.81000000000006
+Average Price
+269.81000000000006
+ 
+seed=27 load=0.83 sh=0.81 dl=0.287 cl=0.016 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 247 Odd FIDs : 245
+Noted flows : 636
+Noted SRPT flows : 352 Average FCT : 333.708 Normalized : 1.33882
+Noted deadline flows : 140 Deadlines met : 130 Percentage met : 92.8571
+Total coflows : 8 Average CCT : 1744.57 Normalized : 1.42541
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 352 Average FCT : 287.1172877565695 Normalized : 1.0112207252392955
+Noted deadlime flows : 140 Deadlines met : 138 Percentage met : 98.57142857142857
+Total coflows : 8 Average CCT : 1743.2463077343748 Normalized : 1.3956540894504101
+Sincronia (ns3) ************
+Even FIDs: 247 Odd FIDs : 245
+Noted flows : 636
+Noted SRPT flows : 352 Average FCT : 328.816 Normalized : 1.32459
+Noted deadline flows : 140 Deadlines met : 133 Percentage met : 95
+Total coflows : 8 Average CCT : 2124.77 Normalized : 1.61695
+Market ************
+Even FIDs: 247 Odd FIDs : 245
+Noted flows : 636
+Noted SRPT flows : 352 Average FCT : 344.648 Normalized : 1.38453
+Noted deadline flows : 140 Deadlines met : 135 Percentage met : 96.4286
+Total coflows : 8 Average CCT : 1891.45 Normalized : 1.46387
+Average Price
+269.0200000000001
+Average Price
+269.0200000000001
+Average Price
+269.0200000000001
+ 
+seed=28 load=0.87 sh=0.77 dl=0.453 cl=0.024 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 242 Odd FIDs : 243
+Noted flows : 799
+Noted SRPT flows : 258 Average FCT : 320.088 Normalized : 1.35787
+Noted deadline flows : 227 Deadlines met : 209 Percentage met : 92.0705
+Total coflows : 15 Average CCT : 1640.05 Normalized : 1.34928
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 258 Average FCT : 239.96828629360468 Normalized : 1.0060248225982098
+Noted deadlime flows : 227 Deadlines met : 220 Percentage met : 96.91629955947137
+Total coflows : 15 Average CCT : 2129.8172048958327 Normalized : 1.813769146467884
+Sincronia (ns3) ************
+Even FIDs: 242 Odd FIDs : 243
+Noted flows : 799
+Noted SRPT flows : 258 Average FCT : 308.629 Normalized : 2.92347
+Noted deadline flows : 227 Deadlines met : 211 Percentage met : 92.9515
+Total coflows : 15 Average CCT : 2488.83 Normalized : 2.00939
+Market ************
+Even FIDs: 242 Odd FIDs : 243
+Noted flows : 799
+Noted SRPT flows : 258 Average FCT : 319.093 Normalized : 1.37712
+Noted deadline flows : 227 Deadlines met : 213 Percentage met : 93.8326
+Total coflows : 15 Average CCT : 1615.22 Normalized : 1.34147
+Average Price
+270.50000000000006
+Average Price
+270.50000000000006
+Average Price
+270.50000000000006
+ 
+seed=29 load=0.82 sh=0.77 dl=0.272 cl=0.017 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 247 Odd FIDs : 246
+Noted flows : 656
+Noted SRPT flows : 362 Average FCT : 301.022 Normalized : 1.34138
+Noted deadline flows : 131 Deadlines met : 122 Percentage met : 93.1298
+Total coflows : 7 Average CCT : 1810.5 Normalized : 1.36219
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 362 Average FCT : 259.71366049723764 Normalized : 1.0171650269776602
+Noted deadlime flows : 131 Deadlines met : 128 Percentage met : 97.70992366412214
+Total coflows : 7 Average CCT : 1950.7786453124993 Normalized : 1.4785519869851065
+Sincronia (ns3) ************
+Even FIDs: 247 Odd FIDs : 246
+Noted flows : 656
+Noted SRPT flows : 362 Average FCT : 311.791 Normalized : 1.37712
+Noted deadline flows : 131 Deadlines met : 125 Percentage met : 95.4198
+Total coflows : 7 Average CCT : 1966.73 Normalized : 1.408
+Market ************
+Even FIDs: 247 Odd FIDs : 246
+Noted flows : 656
+Noted SRPT flows : 362 Average FCT : 308.487 Normalized : 1.39262
+Noted deadline flows : 131 Deadlines met : 125 Percentage met : 95.4198
+Total coflows : 7 Average CCT : 1870.17 Normalized : 1.39273
+Average Price
+270.24000000000007
+Average Price
+270.24000000000007
+Average Price
+270.24000000000007
+ 
+seed=30 load=0.73 sh=0.90 dl=0.512 cl=0.023 burst=1 hp=1
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 294 Odd FIDs : 295
+Noted flows : 792
+Noted SRPT flows : 328 Average FCT : 1707.99 Normalized : 4.489
+Noted deadline flows : 261 Deadlines met : 254 Percentage met : 97.318
+Total coflows : 11 Average CCT : 1950.59 Normalized : 1.62142
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 600
+Noted SRPT flows : 328 Average FCT : 292.66275007717223 Normalized : 1.00943414048201
+Noted deadlime flows : 261 Deadlines met : 261 Percentage met : 100.0
+Total coflows : 11 Average CCT : 2493.950065241477 Normalized : 2.058793047473686
+Sincronia (ns3) ************
+Even FIDs: 294 Odd FIDs : 295
+Noted flows : 792
+Noted SRPT flows : 328 Average FCT : 1689.18 Normalized : 4.55322
+Noted deadline flows : 261 Deadlines met : 254 Percentage met : 97.318
+Total coflows : 11 Average CCT : 2581.18 Normalized : 2.03049
+Market ************
+Even FIDs: 294 Odd FIDs : 295
+Noted flows : 792
+Noted SRPT flows : 328 Average FCT : 1813.81 Normalized : 4.78835
+Noted deadline flows : 261 Deadlines met : 255 Percentage met : 97.7011
+Total coflows : 11 Average CCT : 1975.14 Normalized : 1.67625
+Average Price
+309.73
+Average Price
+309.73
+Average Price
+309.73
+ 
+seed=31 load=0.74 sh=0.90 dl=0.453 cl=0.020 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 725
+Noted SRPT flows : 284 Average FCT : 236.841 Normalized : 1.42098
+Noted deadline flows : 205 Deadlines met : 193 Percentage met : 94.1463
+Total coflows : 11 Average CCT : 1768.87 Normalized : 1.3949
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 284 Average FCT : 202.14927767110453 Normalized : 1.0129689927063723
+Noted deadlime flows : 205 Deadlines met : 203 Percentage met : 99.02439024390245
+Total coflows : 11 Average CCT : 1793.0402214630683 Normalized : 1.4841308634404229
+Sincronia (ns3) ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 725
+Noted SRPT flows : 284 Average FCT : 236.663 Normalized : 1.95828
+Noted deadline flows : 205 Deadlines met : 195 Percentage met : 95.122
+Total coflows : 11 Average CCT : 1640.92 Normalized : 1.27652
+Market ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 725
+Noted SRPT flows : 284 Average FCT : 239.549 Normalized : 1.44904
+Noted deadline flows : 205 Deadlines met : 196 Percentage met : 95.6098
+Total coflows : 11 Average CCT : 1743.17 Normalized : 1.37362
+Average Price
+295.65
+Average Price
+295.65
+Average Price
+295.65
+ 
+seed=32 load=0.75 sh=0.81 dl=0.575 cl=0.024 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 246 Odd FIDs : 245
+Noted flows : 729
+Noted SRPT flows : 210 Average FCT : 253.69 Normalized : 1.34939
+Noted deadline flows : 281 Deadlines met : 270 Percentage met : 96.0854
+Total coflows : 9 Average CCT : 1659.9 Normalized : 1.16355
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 210 Average FCT : 214.79399051190452 Normalized : 1.0154799004711463
+Noted deadlime flows : 281 Deadlines met : 277 Percentage met : 98.57651245551601
+Total coflows : 9 Average CCT : 1564.544869340277 Normalized : 1.2084940147178969
+Sincronia (ns3) ************
+Even FIDs: 246 Odd FIDs : 245
+Noted flows : 729
+Noted SRPT flows : 210 Average FCT : 251.296 Normalized : 1.33976
+Noted deadline flows : 281 Deadlines met : 275 Percentage met : 97.8648
+Total coflows : 9 Average CCT : 1756.24 Normalized : 1.27749
+Market ************
+Even FIDs: 246 Odd FIDs : 245
+Noted flows : 729
+Noted SRPT flows : 210 Average FCT : 259.328 Normalized : 1.39489
+Noted deadline flows : 281 Deadlines met : 273 Percentage met : 97.153
+Total coflows : 9 Average CCT : 1643.21 Normalized : 1.16282
+Average Price
+283.68999999999994
+Average Price
+283.68999999999994
+Average Price
+283.68999999999994
+ 
+seed=33 load=0.69 sh=0.72 dl=0.435 cl=0.016 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 714
+Noted SRPT flows : 293 Average FCT : 361.51 Normalized : 1.36318
+Noted deadline flows : 196 Deadlines met : 177 Percentage met : 90.3061
+Total coflows : 11 Average CCT : 1765.44 Normalized : 1.39546
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 293 Average FCT : 298.6340207705843 Normalized : 1.0154351882077564
+Noted deadlime flows : 196 Deadlines met : 193 Percentage met : 98.46938775510205
+Total coflows : 11 Average CCT : 2438.3744316903408 Normalized : 2.141654885200759
+Sincronia (ns3) ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 714
+Noted SRPT flows : 293 Average FCT : 347.22 Normalized : 1.35718
+Noted deadline flows : 196 Deadlines met : 183 Percentage met : 93.3673
+Total coflows : 11 Average CCT : 3608.72 Normalized : 2.81805
+Market ************
+Even FIDs: 244 Odd FIDs : 245
+Noted flows : 714
+Noted SRPT flows : 293 Average FCT : 360.288 Normalized : 1.37896
+Noted deadline flows : 196 Deadlines met : 185 Percentage met : 94.3878
+Total coflows : 11 Average CCT : 1758.5 Normalized : 1.4001
+Average Price
+276.3199999999999
+Average Price
+276.3199999999999
+Average Price
+276.3199999999999
+ 
+seed=34 load=0.64 sh=0.72 dl=0.392 cl=0.032 burst=1 hp=1
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 293 Odd FIDs : 294
+Noted flows : 892
+Noted SRPT flows : 397 Average FCT : 792.839 Normalized : 4.95366
+Noted deadline flows : 190 Deadlines met : 177 Percentage met : 93.1579
+Total coflows : 13 Average CCT : 1713.01 Normalized : 1.27861
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 600
+Noted SRPT flows : 397 Average FCT : 202.60721915302247 Normalized : 1.0047973802382175
+Noted deadlime flows : 190 Deadlines met : 188 Percentage met : 98.94736842105263
+Total coflows : 13 Average CCT : 1839.1619846153847 Normalized : 1.398634430057007
+Sincronia (ns3) ************
+Even FIDs: 293 Odd FIDs : 294
+Noted flows : 892
+Noted SRPT flows : 397 Average FCT : 705.875 Normalized : 4.94101
+Noted deadline flows : 190 Deadlines met : 182 Percentage met : 95.7895
+Total coflows : 13 Average CCT : 1965.26 Normalized : 1.39914
+Market ************
+Even FIDs: 293 Odd FIDs : 294
+Noted flows : 892
+Noted SRPT flows : 397 Average FCT : 736.994 Normalized : 6.07661
+Noted deadline flows : 190 Deadlines met : 184 Percentage met : 96.8421
+Total coflows : 13 Average CCT : 1786.5 Normalized : 1.2914
+Average Price
+305.78000000000003
+Average Price
+305.78000000000003
+Average Price
+305.78000000000003
+ 
+seed=35 load=0.59 sh=0.72 dl=0.438 cl=0.026 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 241 Odd FIDs : 245
+Noted flows : 755
+Noted SRPT flows : 290 Average FCT : 310.006 Normalized : 1.32501
+Noted deadline flows : 196 Deadlines met : 188 Percentage met : 95.9184
+Total coflows : 14 Average CCT : 1761.33 Normalized : 1.35999
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 290 Average FCT : 254.0039268146549 Normalized : 1.010560293937255
+Noted deadlime flows : 196 Deadlines met : 194 Percentage met : 98.9795918367347
+Total coflows : 14 Average CCT : 1618.9943881696424 Normalized : 1.266706860718783
+Sincronia (ns3) ************
+Even FIDs: 241 Odd FIDs : 245
+Noted flows : 755
+Noted SRPT flows : 290 Average FCT : 295.761 Normalized : 1.29139
+Noted deadline flows : 196 Deadlines met : 191 Percentage met : 97.449
+Total coflows : 14 Average CCT : 1869.08 Normalized : 1.38763
+Market ************
+Even FIDs: 241 Odd FIDs : 245
+Noted flows : 755
+Noted SRPT flows : 290 Average FCT : 297.299 Normalized : 1.36437
+Noted deadline flows : 196 Deadlines met : 189 Percentage met : 96.4286
+Total coflows : 14 Average CCT : 1791.18 Normalized : 1.36139
+Average Price
+286.8
+Average Price
+286.8
+Average Price
+286.8
+ 
+seed=36 load=0.56 sh=0.72 dl=0.499 cl=0.025 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 710
+Noted SRPT flows : 239 Average FCT : 214.276 Normalized : 1.32773
+Noted deadline flows : 251 Deadlines met : 236 Percentage met : 94.0239
+Total coflows : 10 Average CCT : 1545.86 Normalized : 1.39152
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 239 Average FCT : 175.57981727641206 Normalized : 1.0086599454103755
+Noted deadlime flows : 251 Deadlines met : 246 Percentage met : 98.00796812749005
+Total coflows : 10 Average CCT : 1680.2699268437486 Normalized : 1.539900905417493
+Sincronia (ns3) ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 710
+Noted SRPT flows : 239 Average FCT : 209.189 Normalized : 1.31191
+Noted deadline flows : 251 Deadlines met : 242 Percentage met : 96.4143
+Total coflows : 10 Average CCT : 1838.98 Normalized : 1.53521
+Market ************
+Even FIDs: 246 Odd FIDs : 244
+Noted flows : 710
+Noted SRPT flows : 239 Average FCT : 224.133 Normalized : 1.40004
+Noted deadline flows : 251 Deadlines met : 243 Percentage met : 96.8127
+Total coflows : 10 Average CCT : 1610.23 Normalized : 1.40661
+Average Price
+281.89
+Average Price
+281.89
+Average Price
+281.89
+ 
+seed=37 load=0.59 sh=0.72 dl=0.644 cl=0.034 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 242 Odd FIDs : 243
+Noted flows : 821
+Noted SRPT flows : 166 Average FCT : 371.322 Normalized : 1.38566
+Noted deadline flows : 319 Deadlines met : 306 Percentage met : 95.9248
+Total coflows : 15 Average CCT : 2058.26 Normalized : 1.41951
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 166 Average FCT : 297.42558450960075 Normalized : 1.0073749608229918
+Noted deadlime flows : 319 Deadlines met : 314 Percentage met : 98.43260188087774
+Total coflows : 15 Average CCT : 2016.9350405520834 Normalized : 1.4566087374194965
+Sincronia (ns3) ************
+Even FIDs: 242 Odd FIDs : 243
+Noted flows : 821
+Noted SRPT flows : 166 Average FCT : 340.597 Normalized : 1.33891
+Noted deadline flows : 319 Deadlines met : 308 Percentage met : 96.5517
+Total coflows : 15 Average CCT : 2376.64 Normalized : 1.6473
+Market ************
+Even FIDs: 242 Odd FIDs : 243
+Noted flows : 821
+Noted SRPT flows : 166 Average FCT : 369.387 Normalized : 1.39704
+Noted deadline flows : 319 Deadlines met : 308 Percentage met : 96.5517
+Total coflows : 15 Average CCT : 1974.56 Normalized : 1.36549
+Average Price
+273.2900000000001
+Average Price
+273.2900000000001
+Average Price
+273.2900000000001
+ 
+seed=38 load=0.54 sh=0.64 dl=0.462 cl=0.029 burst=1 hp=1
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 294 Odd FIDs : 297
+Noted flows : 746
+Noted SRPT flows : 364 Average FCT : 1072.1 Normalized : 4.15724
+Noted deadline flows : 227 Deadlines met : 217 Percentage met : 95.5947
+Total coflows : 9 Average CCT : 1462.74 Normalized : 1.17667
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 600
+Noted SRPT flows : 364 Average FCT : 255.59236656421695 Normalized : 1.001605024560952
+Noted deadlime flows : 227 Deadlines met : 224 Percentage met : 98.6784140969163
+Total coflows : 9 Average CCT : 1519.1852851041658 Normalized : 1.2874187463021947
+Sincronia (ns3) ************
+Even FIDs: 294 Odd FIDs : 297
+Noted flows : 746
+Noted SRPT flows : 364 Average FCT : 1092.58 Normalized : 4.50783
+Noted deadline flows : 227 Deadlines met : 222 Percentage met : 97.7974
+Total coflows : 9 Average CCT : 1627.62 Normalized : 1.31279
+Market ************
+Even FIDs: 294 Odd FIDs : 297
+Noted flows : 746
+Noted SRPT flows : 364 Average FCT : 1105.5 Normalized : 4.1694
+Noted deadline flows : 227 Deadlines met : 220 Percentage met : 96.9163
+Total coflows : 9 Average CCT : 1605.76 Normalized : 1.31659
+Average Price
+306.0900000000001
+Average Price
+306.0900000000001
+Average Price
+306.0900000000001
+ 
+seed=39 load=0.51 sh=0.64 dl=0.615 cl=0.032 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 239 Odd FIDs : 239
+Noted flows : 979
+Noted SRPT flows : 180 Average FCT : 341.587 Normalized : 1.32564
+Noted deadline flows : 298 Deadlines met : 272 Percentage met : 91.2752
+Total coflows : 22 Average CCT : 1808.09 Normalized : 1.2706
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 180 Average FCT : 278.42161195920124 Normalized : 1.0145858293575658
+Noted deadlime flows : 298 Deadlines met : 293 Percentage met : 98.32214765100672
+Total coflows : 22 Average CCT : 1898.1925778977266 Normalized : 1.394367480323979
+Sincronia (ns3) ************
+Even FIDs: 239 Odd FIDs : 239
+Noted flows : 979
+Noted SRPT flows : 180 Average FCT : 347.276 Normalized : 1.30002
+Noted deadline flows : 298 Deadlines met : 288 Percentage met : 96.6443
+Total coflows : 22 Average CCT : 1920.12 Normalized : 1.32519
+Market ************
+Even FIDs: 239 Odd FIDs : 239
+Noted flows : 979
+Noted SRPT flows : 180 Average FCT : 323.187 Normalized : 1.34127
+Noted deadline flows : 298 Deadlines met : 285 Percentage met : 95.6376
+Total coflows : 22 Average CCT : 1814.52 Normalized : 1.25271
+Average Price
+300.59000000000003
+Average Price
+300.59000000000003
+Average Price
+300.59000000000003
+ 
+seed=40 load=0.49 sh=0.64 dl=0.439 cl=0.047 burst=0 hp=0
+--------------------------------------------------
+PFABRIC ************
+Even FIDs: 237 Odd FIDs : 234
+Noted flows : 1073
+Noted SRPT flows : 286 Average FCT : 247.432 Normalized : 1.32171
+Noted deadline flows : 185 Deadlines met : 173 Percentage met : 93.5135
+Total coflows : 29 Average CCT : 1794.76 Normalized : 1.37287
+Sincronia flowsim ************
+\rm *.o onlinesim
+Noted flows : 500
+Noted SRPT flows : 286 Average FCT : 198.20764649912553 Normalized : 1.0019427745434515
+Noted deadlime flows : 185 Deadlines met : 181 Percentage met : 97.83783783783784
+Total coflows : 29 Average CCT : 1662.1919982596985 Normalized : 1.3397716899868142
+Sincronia (ns3) ************
+Even FIDs: 237 Odd FIDs : 234
+Noted flows : 1073
+Noted SRPT flows : 286 Average FCT : 245.523 Normalized : 2.34245
+Noted deadline flows : 185 Deadlines met : 177 Percentage met : 95.6757
+Total coflows : 29 Average CCT : 1889.79 Normalized : 1.41446
+Market ************
+Even FIDs: 237 Odd FIDs : 234
+Noted flows : 1073
+Noted SRPT flows : 286 Average FCT : 244.577 Normalized : 1.34787
+Noted deadline flows : 185 Deadlines met : 178 Percentage met : 96.2162
+Total coflows : 29 Average CCT : 1657.74 Normalized : 1.26265
+Average Price
+293.07000000000005
+Average Price
+293.07000000000005
+Average Price
+293.07000000000005

@@ -1,0 +1,25 @@
+mix,metric,scheme,load,value
+Coflow,Average CCT (µs),Sincronia,0.5,1500
+Coflow,Average CCT (µs),Sincronia,0.7,1706
+Coflow,Average CCT (µs),Sincronia,0.9,1816
+Coflow,Average CCT (µs),DMart (FIFO),0.5,1529
+Coflow,Average CCT (µs),DMart (FIFO),0.7,1695
+Coflow,Average CCT (µs),DMart (FIFO),0.9,1891
+Coflow,Average CCT (µs),pFabric,0.5,1747
+Coflow,Average CCT (µs),pFabric,0.7,2048
+Coflow,Average CCT (µs),pFabric,0.9,2310
+Coflow,Average CCT (µs),DCTCP,0.5,1851
+Coflow,Average CCT (µs),DCTCP,0.7,2320
+Coflow,Average CCT (µs),DCTCP,0.9,2651
+Coflow,Normalized average CCT,Sincronia,0.5,1.26
+Coflow,Normalized average CCT,Sincronia,0.7,1.4
+Coflow,Normalized average CCT,Sincronia,0.9,1.5
+Coflow,Normalized average CCT,DMart (FIFO),0.5,1.24
+Coflow,Normalized average CCT,DMart (FIFO),0.7,1.37
+Coflow,Normalized average CCT,DMart (FIFO),0.9,1.53
+Coflow,Normalized average CCT,pFabric,0.5,1.42
+Coflow,Normalized average CCT,pFabric,0.7,1.7
+Coflow,Normalized average CCT,pFabric,0.9,1.95
+Coflow,Normalized average CCT,DCTCP,0.5,1.47
+Coflow,Normalized average CCT,DCTCP,0.7,1.92
+Coflow,Normalized average CCT,DCTCP,0.9,2.24

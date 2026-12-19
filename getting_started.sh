@@ -31,7 +31,7 @@ echo "---- 1/2: build ns-3 (skipped if up to date) and run the DMart example ---
 grep -q '^flow' "$OUT/example.txt" || { echo "the DMart example produced no flow results"; exit 1; }
 echo
 echo "---- 2/2: one tiny Fig 12 point, 7 schemes with one market warm-up ----"
-PYTHON=$PY experiments/fig12_single_srpt/run.sh --out "$OUT" --loads "0.5" --flows 200 --warmups 1
+PYTHON=$PY experiments/fig12.sh --out "$OUT" --loads "0.5" --flows 200 --warmups 1
 echo
 echo "---- getting started finished in $((SECONDS - t0)) s ----"
 grep -c "FAILED" "$OUT/run.log" >/dev/null 2>&1 && { echo "some runs FAILED, see $OUT/run.log"; exit 1; }

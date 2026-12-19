@@ -1,0 +1,1193 @@
+metric,scheme,epoch,value
+deadline_misses,DMart (Prio),1,3.125
+deadline_misses,DMart (Prio),2,2.4305999999999983
+deadline_misses,DMart (Prio),3,2.222200000000001
+deadline_misses,DMart (Prio),4,2.3255999999999943
+deadline_misses,DMart (Prio),5,5.099199999999996
+deadline_misses,DMart (Prio),6,2.755899999999997
+deadline_misses,DMart (Prio),7,4.5685
+deadline_misses,DMart (Prio),8,4.597700000000003
+deadline_misses,DMart (Prio),9,11.284000000000006
+deadline_misses,DMart (Prio),10,14.084500000000006
+deadline_misses,DMart (Prio),11,19.9396
+deadline_misses,DMart (Prio),12,13.898300000000006
+deadline_misses,DMart (Prio),13,5.128200000000007
+deadline_misses,DMart (Prio),14,11.219499999999996
+deadline_misses,DMart (Prio),15,13.122200000000007
+deadline_misses,DMart (Prio),16,13.580200000000005
+deadline_misses,DMart (Prio),17,7.035200000000003
+deadline_misses,DMart (Prio),18,12.184899999999999
+deadline_misses,DMart (Prio),19,11.894300000000001
+deadline_misses,DMart (Prio),20,7.2202000000000055
+deadline_misses,DMart (Prio),21,10.2804
+deadline_misses,DMart (Prio),22,13.6126
+deadline_misses,DMart (Prio),23,10.2564
+deadline_misses,DMart (Prio),24,11.891900000000007
+deadline_misses,DMart (Prio),25,5.791499999999999
+deadline_misses,DMart (Prio),26,7.042299999999997
+deadline_misses,DMart (Prio),27,17.408900000000003
+deadline_misses,DMart (Prio),28,7.4073999999999955
+deadline_misses,DMart (Prio),29,8.046000000000006
+deadline_misses,DMart (Prio),30,7.216499999999996
+deadline_misses,DMart (Prio),31,3.9369999999999976
+deadline_misses,DMart (Prio),32,5.627700000000004
+deadline_misses,DMart (Prio),33,7.2727
+deadline_misses,DMart (Prio),34,4.207099999999997
+deadline_misses,DMart (Prio),35,4.0345999999999975
+deadline_misses,DMart (Prio),36,2.356899999999996
+deadline_misses,DMart (Prio),37,3.6363999999999947
+deadline_misses,DMart (Prio),38,2.768199999999993
+deadline_misses,DMart (Prio),39,2.0408000000000044
+deadline_misses,DMart (Prio),40,2.3585000000000065
+deadline_misses,DMart (Prio),41,2.4213000000000022
+deadline_misses,DMart (Prio),42,1.7804000000000002
+deadline_misses,DMart (Prio),43,0.6623000000000019
+deadline_misses,DMart (FIFO),1,1.7793999999999954
+deadline_misses,DMart (FIFO),2,2.258099999999999
+deadline_misses,DMart (FIFO),3,4.733699999999999
+deadline_misses,DMart (FIFO),4,4.651200000000003
+deadline_misses,DMart (FIFO),5,4.249300000000005
+deadline_misses,DMart (FIFO),6,3.9369999999999976
+deadline_misses,DMart (FIFO),7,7.1066
+deadline_misses,DMart (FIFO),8,5.747100000000003
+deadline_misses,DMart (FIFO),9,10.505799999999994
+deadline_misses,DMart (FIFO),10,12.323899999999995
+deadline_misses,DMart (FIFO),11,14.199399999999997
+deadline_misses,DMart (FIFO),12,6.440700000000007
+deadline_misses,DMart (FIFO),13,10.2564
+deadline_misses,DMart (FIFO),14,6.8293000000000035
+deadline_misses,DMart (FIFO),15,14.932100000000005
+deadline_misses,DMart (FIFO),16,7.4073999999999955
+deadline_misses,DMart (FIFO),17,9.547700000000006
+deadline_misses,DMart (FIFO),18,16.806700000000006
+deadline_misses,DMart (FIFO),19,9.251099999999994
+deadline_misses,DMart (FIFO),20,8.664299999999997
+deadline_misses,DMart (FIFO),21,12.149500000000003
+deadline_misses,DMart (FIFO),22,15.1832
+deadline_misses,DMart (FIFO),23,7.692300000000003
+deadline_misses,DMart (FIFO),24,11.891900000000007
+deadline_misses,DMart (FIFO),25,8.880300000000005
+deadline_misses,DMart (FIFO),26,11.971800000000002
+deadline_misses,DMart (FIFO),27,15.789500000000004
+deadline_misses,DMart (FIFO),28,8.024699999999996
+deadline_misses,DMart (FIFO),29,5.747100000000003
+deadline_misses,DMart (FIFO),30,9.278400000000005
+deadline_misses,DMart (FIFO),31,5.511799999999994
+deadline_misses,DMart (FIFO),32,5.627700000000004
+deadline_misses,DMart (FIFO),33,4.545500000000004
+deadline_misses,DMart (FIFO),34,4.207099999999997
+deadline_misses,DMart (FIFO),35,4.0345999999999975
+deadline_misses,DMart (FIFO),36,1.6834999999999951
+deadline_misses,DMart (FIFO),37,5.151499999999999
+deadline_misses,DMart (FIFO),38,3.4602000000000004
+deadline_misses,DMart (FIFO),39,2.332400000000007
+deadline_misses,DMart (FIFO),40,3.3019000000000034
+deadline_misses,Homa,1,5.859399999999994
+deadline_misses,Homa,2,7.986099999999993
+deadline_misses,Homa,3,6.666700000000006
+deadline_misses,Homa,4,8.372100000000003
+deadline_misses,Homa,5,9.348399999999998
+deadline_misses,Homa,6,11.417299999999997
+deadline_misses,Homa,7,6.599000000000004
+deadline_misses,Homa,8,12.643699999999995
+deadline_misses,Homa,9,15.953299999999999
+deadline_misses,Homa,10,17.605599999999995
+deadline_misses,Homa,11,21.752300000000005
+deadline_misses,Homa,12,11.186400000000006
+deadline_misses,Homa,13,12.820499999999996
+deadline_misses,Homa,14,9.756100000000004
+deadline_misses,Homa,15,19.004499999999993
+deadline_misses,Homa,16,14.814800000000005
+deadline_misses,Homa,17,11.055300000000003
+deadline_misses,Homa,18,15.546199999999999
+deadline_misses,Homa,19,9.691599999999994
+deadline_misses,Homa,20,13.357399999999998
+deadline_misses,Homa,21,15.420599999999993
+deadline_misses,Homa,22,16.230400000000003
+deadline_misses,Homa,23,8.974400000000003
+deadline_misses,Homa,24,6.486500000000007
+deadline_misses,Homa,25,10.424700000000001
+deadline_misses,Homa,26,14.788700000000006
+deadline_misses,Homa,27,10.931200000000004
+deadline_misses,Homa,28,9.876499999999993
+deadline_misses,Homa,29,12.643699999999995
+deadline_misses,Homa,30,10.309299999999993
+deadline_misses,Homa,31,6.299199999999999
+deadline_misses,Homa,32,10.389600000000002
+deadline_misses,Homa,33,6.421999999999997
+deadline_misses,Homa,34,7.766999999999996
+deadline_misses,Homa,35,8.933700000000002
+deadline_misses,Homa,36,2.6936000000000035
+deadline_misses,Homa,37,6.363600000000005
+deadline_misses,Homa,38,2.4221000000000004
+deadline_misses,Homa,39,4.081599999999995
+deadline_misses,Homa,40,6.839600000000004
+deadline_misses,Homa,41,3.389799999999994
+deadline_misses,Homa,42,4.154300000000006
+deadline_misses,Homa,43,2.3178999999999945
+deadline_misses,NDP,1,9.375
+deadline_misses,NDP,2,12.5
+deadline_misses,NDP,3,10.2222
+deadline_misses,NDP,4,12.558099999999996
+deadline_misses,NDP,5,15.580699999999993
+deadline_misses,NDP,6,17.716499999999996
+deadline_misses,NDP,7,13.705600000000004
+deadline_misses,NDP,8,20.689700000000002
+deadline_misses,NDP,9,28.793800000000005
+deadline_misses,NDP,10,25.7042
+deadline_misses,NDP,11,33.232600000000005
+deadline_misses,NDP,12,22.3729
+deadline_misses,NDP,13,19.230800000000002
+deadline_misses,NDP,14,14.634100000000004
+deadline_misses,NDP,15,31.6742
+deadline_misses,NDP,16,28.3951
+deadline_misses,NDP,17,19.598
+deadline_misses,NDP,18,27.310900000000004
+deadline_misses,NDP,19,12.334800000000001
+deadline_misses,NDP,20,22.3827
+deadline_misses,NDP,21,24.766400000000004
+deadline_misses,NDP,22,22.513099999999994
+deadline_misses,NDP,23,12.820499999999996
+deadline_misses,NDP,24,15.675700000000006
+deadline_misses,NDP,25,16.6023
+deadline_misses,NDP,26,26.760599999999997
+deadline_misses,NDP,27,19.0283
+deadline_misses,NDP,28,18.518500000000003
+deadline_misses,NDP,29,24.137900000000002
+deadline_misses,NDP,30,17.8694
+deadline_misses,NDP,31,15.748000000000005
+deadline_misses,NDP,32,17.316000000000003
+deadline_misses,NDP,33,15.454499999999996
+deadline_misses,NDP,34,12.944999999999993
+deadline_misses,NDP,35,16.714699999999993
+deadline_misses,NDP,36,8.417500000000004
+deadline_misses,NDP,37,9.393900000000002
+deadline_misses,NDP,38,4.1521999999999935
+deadline_misses,NDP,39,7.871700000000004
+deadline_misses,NDP,40,11.792500000000004
+deadline_misses,NDP,41,5.811099999999996
+deadline_misses,NDP,42,6.8248999999999995
+deadline_misses,NDP,43,5.298000000000002
+deadline_misses,DCTCP,1,10.546899999999994
+deadline_misses,DCTCP,2,14.930599999999998
+deadline_misses,DCTCP,3,11.333299999999994
+deadline_misses,DCTCP,4,14.418599999999998
+deadline_misses,DCTCP,5,15.580699999999993
+deadline_misses,DCTCP,6,18.5039
+deadline_misses,DCTCP,7,15.736000000000004
+deadline_misses,DCTCP,8,17.2414
+deadline_misses,DCTCP,9,29.572000000000003
+deadline_misses,DCTCP,10,24.647900000000007
+deadline_misses,DCTCP,11,35.0453
+deadline_misses,DCTCP,12,23.050799999999995
+deadline_misses,DCTCP,13,23.076899999999995
+deadline_misses,DCTCP,14,14.146299999999997
+deadline_misses,DCTCP,15,33.4842
+deadline_misses,DCTCP,16,28.3951
+deadline_misses,DCTCP,17,20.602999999999994
+deadline_misses,DCTCP,18,28.151300000000006
+deadline_misses,DCTCP,19,14.977999999999994
+deadline_misses,DCTCP,20,23.4657
+deadline_misses,DCTCP,21,28.5047
+deadline_misses,DCTCP,22,24.083799999999997
+deadline_misses,DCTCP,23,17.948700000000002
+deadline_misses,DCTCP,24,17.297300000000007
+deadline_misses,DCTCP,25,18.146699999999996
+deadline_misses,DCTCP,26,33.098600000000005
+deadline_misses,DCTCP,27,22.267200000000003
+deadline_misses,DCTCP,28,17.901200000000003
+deadline_misses,DCTCP,29,29.885099999999994
+deadline_misses,DCTCP,30,18.9003
+deadline_misses,DCTCP,31,15.223100000000002
+deadline_misses,DCTCP,32,19.913399999999996
+deadline_misses,DCTCP,33,19.090900000000005
+deadline_misses,DCTCP,34,13.592200000000005
+deadline_misses,DCTCP,35,17.002899999999997
+deadline_misses,DCTCP,36,8.417500000000004
+deadline_misses,DCTCP,37,10.909099999999995
+deadline_misses,DCTCP,38,5.536299999999997
+deadline_misses,DCTCP,39,8.454800000000006
+deadline_misses,DCTCP,40,11.792500000000004
+deadline_misses,DCTCP,41,7.748199999999997
+deadline_misses,DCTCP,42,8.011899999999997
+deadline_misses,DCTCP,43,5.629099999999994
+deadline_misses,pFabric,1,5.859399999999994
+deadline_misses,pFabric,2,8.333299999999994
+deadline_misses,pFabric,3,5.333299999999994
+deadline_misses,pFabric,4,7.441900000000004
+deadline_misses,pFabric,5,9.348399999999998
+deadline_misses,pFabric,6,10.236199999999997
+deadline_misses,pFabric,7,8.121799999999993
+deadline_misses,pFabric,8,11.494299999999996
+deadline_misses,pFabric,9,15.953299999999999
+deadline_misses,pFabric,10,14.436599999999999
+deadline_misses,pFabric,11,18.429000000000002
+deadline_misses,pFabric,12,9.152500000000003
+deadline_misses,pFabric,13,10.2564
+deadline_misses,pFabric,14,9.268299999999996
+deadline_misses,pFabric,15,18.552000000000007
+deadline_misses,pFabric,16,14.814800000000005
+deadline_misses,pFabric,17,11.5578
+deadline_misses,pFabric,18,12.184899999999999
+deadline_misses,pFabric,19,7.489000000000004
+deadline_misses,pFabric,20,12.996399999999994
+deadline_misses,pFabric,21,13.084100000000007
+deadline_misses,pFabric,22,16.230400000000003
+deadline_misses,pFabric,23,7.692300000000003
+deadline_misses,pFabric,24,4.864900000000006
+deadline_misses,pFabric,25,8.880300000000005
+deadline_misses,pFabric,26,13.380300000000005
+deadline_misses,pFabric,27,9.311700000000002
+deadline_misses,pFabric,28,8.024699999999996
+deadline_misses,pFabric,29,9.195400000000006
+deadline_misses,pFabric,30,9.622
+deadline_misses,pFabric,31,4.986900000000006
+deadline_misses,pFabric,32,8.658000000000001
+deadline_misses,pFabric,33,10.0
+deadline_misses,pFabric,34,7.443399999999997
+deadline_misses,pFabric,35,7.781000000000006
+deadline_misses,pFabric,36,3.3670000000000044
+deadline_misses,pFabric,37,3.9394000000000062
+deadline_misses,pFabric,38,2.4221000000000004
+deadline_misses,pFabric,39,4.373199999999997
+deadline_misses,pFabric,40,6.367900000000006
+deadline_misses,pFabric,41,2.905600000000007
+deadline_misses,pFabric,42,3.5608000000000004
+deadline_misses,pFabric,43,2.3178999999999945
+deadline_misses,Sincronia,1,1.9531000000000063
+deadline_misses,Sincronia,2,3.125
+deadline_misses,Sincronia,3,2.222200000000001
+deadline_misses,Sincronia,4,2.3255999999999943
+deadline_misses,Sincronia,5,2.549599999999998
+deadline_misses,Sincronia,6,4.724400000000003
+deadline_misses,Sincronia,7,6.599000000000004
+deadline_misses,Sincronia,8,3.4483000000000033
+deadline_misses,Sincronia,9,6.6148000000000025
+deadline_misses,Sincronia,10,10.915499999999994
+deadline_misses,Sincronia,11,12.990899999999996
+deadline_misses,Sincronia,12,8.474599999999995
+deadline_misses,Sincronia,13,2.5640999999999963
+deadline_misses,Sincronia,14,5.8537000000000035
+deadline_misses,Sincronia,15,18.552000000000007
+deadline_misses,Sincronia,16,9.876499999999993
+deadline_misses,Sincronia,17,7.537700000000001
+deadline_misses,Sincronia,18,14.7059
+deadline_misses,Sincronia,19,7.048500000000004
+deadline_misses,Sincronia,20,9.747299999999996
+deadline_misses,Sincronia,21,11.682199999999995
+deadline_misses,Sincronia,22,15.1832
+deadline_misses,Sincronia,23,5.128200000000007
+deadline_misses,Sincronia,24,5.4054
+deadline_misses,Sincronia,25,6.563699999999997
+deadline_misses,Sincronia,26,5.633799999999994
+deadline_misses,Sincronia,27,8.501999999999995
+deadline_misses,Sincronia,28,4.938299999999998
+deadline_misses,Sincronia,29,5.747100000000003
+deadline_misses,Sincronia,30,6.529200000000003
+deadline_misses,Sincronia,31,4.1995000000000005
+deadline_misses,Sincronia,32,6.060599999999994
+deadline_misses,Sincronia,33,4.545500000000004
+deadline_misses,Sincronia,34,4.530699999999996
+deadline_misses,Sincronia,35,4.322800000000001
+deadline_misses,Sincronia,36,1.0100999999999942
+deadline_misses,Sincronia,37,4.545500000000004
+deadline_misses,Sincronia,38,0.34600000000000364
+deadline_misses,Sincronia,39,0.5831000000000017
+deadline_misses,Sincronia,40,1.1791999999999945
+deadline_misses,Sincronia,41,1.4527999999999963
+deadline_misses,Sincronia,42,1.483699999999999
+deadline_misses,Sincronia,43,0.6623000000000019
+cct,DMart (Prio),1,1.17505
+cct,DMart (Prio),2,1.28916
+cct,DMart (Prio),3,1.28861
+cct,DMart (Prio),4,1.3035
+cct,DMart (Prio),5,1.32772
+cct,DMart (Prio),6,1.31108
+cct,DMart (Prio),7,1.42598
+cct,DMart (Prio),8,1.39064
+cct,DMart (Prio),9,1.65188
+cct,DMart (Prio),10,1.41083
+cct,DMart (Prio),11,1.56194
+cct,DMart (Prio),12,1.55191
+cct,DMart (Prio),13,1.8535
+cct,DMart (Prio),14,1.29652
+cct,DMart (Prio),15,1.79153
+cct,DMart (Prio),16,1.72468
+cct,DMart (Prio),17,1.70703
+cct,DMart (Prio),18,1.8343
+cct,DMart (Prio),19,1.35905
+cct,DMart (Prio),20,1.98689
+cct,DMart (Prio),21,1.6452
+cct,DMart (Prio),22,1.75401
+cct,DMart (Prio),23,1.48691
+cct,DMart (Prio),24,1.42551
+cct,DMart (Prio),25,2.22519
+cct,DMart (Prio),26,1.83159
+cct,DMart (Prio),27,1.50984
+cct,DMart (Prio),28,1.38079
+cct,DMart (Prio),29,1.62486
+cct,DMart (Prio),30,1.62139
+cct,DMart (Prio),31,1.39011
+cct,DMart (Prio),32,1.69551
+cct,DMart (Prio),33,1.4388
+cct,DMart (Prio),34,1.45277
+cct,DMart (Prio),35,1.39657
+cct,DMart (Prio),36,1.59226
+cct,DMart (Prio),37,1.34597
+cct,DMart (Prio),38,1.34926
+cct,DMart (Prio),39,1.2838
+cct,DMart (Prio),40,1.39492
+cct,DMart (Prio),41,1.41501
+cct,DMart (Prio),42,1.29521
+cct,DMart (Prio),43,1.26154
+cct,DMart (FIFO),1,1.29587
+cct,DMart (FIFO),2,1.61114
+cct,DMart (FIFO),3,1.74586
+cct,DMart (FIFO),4,1.41314
+cct,DMart (FIFO),5,1.38057
+cct,DMart (FIFO),6,1.34942
+cct,DMart (FIFO),7,1.49619
+cct,DMart (FIFO),8,1.46611
+cct,DMart (FIFO),9,1.78861
+cct,DMart (FIFO),10,1.56792
+cct,DMart (FIFO),11,2.0157
+cct,DMart (FIFO),12,1.7453
+cct,DMart (FIFO),13,2.15158
+cct,DMart (FIFO),14,1.66564
+cct,DMart (FIFO),15,1.98424
+cct,DMart (FIFO),16,2.04909
+cct,DMart (FIFO),17,1.89162
+cct,DMart (FIFO),18,2.16244
+cct,DMart (FIFO),19,1.42948
+cct,DMart (FIFO),20,2.08069
+cct,DMart (FIFO),21,1.83168
+cct,DMart (FIFO),22,2.23564
+cct,DMart (FIFO),23,1.59289
+cct,DMart (FIFO),24,1.53752
+cct,DMart (FIFO),25,2.18098
+cct,DMart (FIFO),26,2.08187
+cct,DMart (FIFO),27,1.50884
+cct,DMart (FIFO),28,1.44782
+cct,DMart (FIFO),29,1.87746
+cct,DMart (FIFO),30,1.81553
+cct,DMart (FIFO),31,1.48731
+cct,DMart (FIFO),32,1.7127
+cct,DMart (FIFO),33,1.58166
+cct,DMart (FIFO),34,1.50496
+cct,DMart (FIFO),35,1.47417
+cct,DMart (FIFO),36,1.58463
+cct,DMart (FIFO),37,1.41632
+cct,DMart (FIFO),38,1.37138
+cct,DMart (FIFO),39,1.36761
+cct,DMart (FIFO),40,1.45894
+cct,Homa,1,1.25946
+cct,Homa,2,1.39837
+cct,Homa,3,1.32919
+cct,Homa,4,1.49356
+cct,Homa,5,1.31005
+cct,Homa,6,1.41064
+cct,Homa,7,1.65462
+cct,Homa,8,1.72334
+cct,Homa,9,1.98178
+cct,Homa,10,2.01373
+cct,Homa,11,1.99264
+cct,Homa,12,1.64585
+cct,Homa,13,2.06499
+cct,Homa,14,1.5521
+cct,Homa,15,2.07873
+cct,Homa,16,1.79328
+cct,Homa,17,1.916
+cct,Homa,18,1.7553
+cct,Homa,19,1.39071
+cct,Homa,20,1.72741
+cct,Homa,21,1.6806
+cct,Homa,22,1.94839
+cct,Homa,23,1.49839
+cct,Homa,24,1.65498
+cct,Homa,25,1.76693
+cct,Homa,26,2.05191
+cct,Homa,27,1.49844
+cct,Homa,28,1.2418
+cct,Homa,29,1.86926
+cct,Homa,30,2.08059
+cct,Homa,31,1.2714
+cct,Homa,32,2.46552
+cct,Homa,33,1.63677
+cct,Homa,34,1.45493
+cct,Homa,35,1.52458
+cct,Homa,36,1.61808
+cct,Homa,37,1.50712
+cct,Homa,38,1.38628
+cct,Homa,39,1.45916
+cct,Homa,40,1.58868
+cct,Homa,41,1.5056
+cct,Homa,42,1.45938
+cct,Homa,43,1.40868
+cct,NDP,1,1.30697
+cct,NDP,2,1.38047
+cct,NDP,3,1.53014
+cct,NDP,4,1.59859
+cct,NDP,5,1.38113
+cct,NDP,6,1.5087
+cct,NDP,7,1.77323
+cct,NDP,8,1.73461
+cct,NDP,9,1.83265
+cct,NDP,10,1.85488
+cct,NDP,11,2.02459
+cct,NDP,12,1.74937
+cct,NDP,13,2.5535
+cct,NDP,14,1.70687
+cct,NDP,15,2.17321
+cct,NDP,16,1.86678
+cct,NDP,17,1.80589
+cct,NDP,18,1.89118
+cct,NDP,19,1.57853
+cct,NDP,20,2.02917
+cct,NDP,21,1.99555
+cct,NDP,22,1.84349
+cct,NDP,23,1.6608
+cct,NDP,24,1.7193
+cct,NDP,25,1.89342
+cct,NDP,26,2.41734
+cct,NDP,27,1.51481
+cct,NDP,28,1.35021
+cct,NDP,29,2.12392
+cct,NDP,30,1.6552
+cct,NDP,31,1.5
+cct,NDP,32,1.91161
+cct,NDP,33,1.81126
+cct,NDP,34,1.55209
+cct,NDP,35,1.56702
+cct,NDP,36,1.71273
+cct,NDP,37,1.60603
+cct,NDP,38,1.41647
+cct,NDP,39,1.58889
+cct,NDP,40,1.58933
+cct,NDP,41,1.63359
+cct,NDP,42,1.52348
+cct,NDP,43,1.43095
+cct,DCTCP,1,1.31976
+cct,DCTCP,2,1.44968
+cct,DCTCP,3,1.48404
+cct,DCTCP,4,1.62855
+cct,DCTCP,5,1.44881
+cct,DCTCP,6,1.6017
+cct,DCTCP,7,1.89428
+cct,DCTCP,8,1.7235
+cct,DCTCP,9,1.86698
+cct,DCTCP,10,1.80719
+cct,DCTCP,11,2.00423
+cct,DCTCP,12,1.899
+cct,DCTCP,13,2.29372
+cct,DCTCP,14,1.73027
+cct,DCTCP,15,2.10159
+cct,DCTCP,16,2.04487
+cct,DCTCP,17,1.8268
+cct,DCTCP,18,1.78843
+cct,DCTCP,19,1.78538
+cct,DCTCP,20,1.96781
+cct,DCTCP,21,1.87913
+cct,DCTCP,22,1.95526
+cct,DCTCP,23,1.75218
+cct,DCTCP,24,1.96506
+cct,DCTCP,25,2.05636
+cct,DCTCP,26,2.21555
+cct,DCTCP,27,1.61214
+cct,DCTCP,28,1.52019
+cct,DCTCP,29,2.07538
+cct,DCTCP,30,1.8982
+cct,DCTCP,31,1.62618
+cct,DCTCP,32,2.01854
+cct,DCTCP,33,1.84058
+cct,DCTCP,34,1.61182
+cct,DCTCP,35,1.67552
+cct,DCTCP,36,1.6767
+cct,DCTCP,37,1.59459
+cct,DCTCP,38,1.50464
+cct,DCTCP,39,1.67298
+cct,DCTCP,40,1.66204
+cct,DCTCP,41,1.66309
+cct,DCTCP,42,1.5321
+cct,DCTCP,43,1.49685
+cct,pFabric,1,1.20009
+cct,pFabric,2,1.33606
+cct,pFabric,3,1.28322
+cct,pFabric,4,1.39649
+cct,pFabric,5,1.29158
+cct,pFabric,6,1.33739
+cct,pFabric,7,1.5057
+cct,pFabric,8,1.60746
+cct,pFabric,9,1.62222
+cct,pFabric,10,1.58406
+cct,pFabric,11,1.68407
+cct,pFabric,12,1.52428
+cct,pFabric,13,2.14324
+cct,pFabric,14,1.43683
+cct,pFabric,15,1.6737
+cct,pFabric,16,1.69335
+cct,pFabric,17,1.74786
+cct,pFabric,18,1.62208
+cct,pFabric,19,1.48495
+cct,pFabric,20,1.57102
+cct,pFabric,21,1.34414
+cct,pFabric,22,1.6535
+cct,pFabric,23,1.46007
+cct,pFabric,24,1.52833
+cct,pFabric,25,1.42097
+cct,pFabric,26,1.87278
+cct,pFabric,27,1.52307
+cct,pFabric,28,1.33474
+cct,pFabric,29,1.7738
+cct,pFabric,30,1.57913
+cct,pFabric,31,1.32125
+cct,pFabric,32,1.5921
+cct,pFabric,33,1.51772
+cct,pFabric,34,1.3249
+cct,pFabric,35,1.37105
+cct,pFabric,36,1.44188
+cct,pFabric,37,1.40191
+cct,pFabric,38,1.3108
+cct,pFabric,39,1.41344
+cct,pFabric,40,1.44442
+cct,pFabric,41,1.42341
+cct,pFabric,42,1.30651
+cct,pFabric,43,1.30217
+cct,Sincronia,1,1.29918
+cct,Sincronia,2,1.43667
+cct,Sincronia,3,1.37107
+cct,Sincronia,4,1.44768
+cct,Sincronia,5,1.4588
+cct,Sincronia,6,1.46911
+cct,Sincronia,7,1.60061
+cct,Sincronia,8,1.5946
+cct,Sincronia,9,2.04809
+cct,Sincronia,10,1.78532
+cct,Sincronia,11,2.15289
+cct,Sincronia,12,1.80138
+cct,Sincronia,13,2.12886
+cct,Sincronia,14,1.74315
+cct,Sincronia,15,2.51871
+cct,Sincronia,16,1.82091
+cct,Sincronia,17,1.97126
+cct,Sincronia,18,2.15582
+cct,Sincronia,19,1.78063
+cct,Sincronia,20,2.28945
+cct,Sincronia,21,2.00167
+cct,Sincronia,22,2.433
+cct,Sincronia,23,1.64948
+cct,Sincronia,24,1.99194
+cct,Sincronia,25,2.91718
+cct,Sincronia,26,2.04243
+cct,Sincronia,27,1.74867
+cct,Sincronia,28,1.54519
+cct,Sincronia,29,1.94705
+cct,Sincronia,30,1.6873
+cct,Sincronia,31,1.50082
+cct,Sincronia,32,2.07918
+cct,Sincronia,33,1.75863
+cct,Sincronia,34,1.63172
+cct,Sincronia,35,1.62316
+cct,Sincronia,36,1.69557
+cct,Sincronia,37,1.45949
+cct,Sincronia,38,1.37687
+cct,Sincronia,39,1.44816
+cct,Sincronia,40,1.60268
+cct,Sincronia,41,1.42767
+cct,Sincronia,42,1.35621
+cct,Sincronia,43,1.38919
+fct,DMart (Prio),1,1.08824
+fct,DMart (Prio),2,1.10845
+fct,DMart (Prio),3,1.09685
+fct,DMart (Prio),4,1.11558
+fct,DMart (Prio),5,1.10217
+fct,DMart (Prio),6,1.12265
+fct,DMart (Prio),7,1.12393
+fct,DMart (Prio),8,1.13625
+fct,DMart (Prio),9,1.15622
+fct,DMart (Prio),10,1.1146
+fct,DMart (Prio),11,1.14606
+fct,DMart (Prio),12,1.13867
+fct,DMart (Prio),13,1.1871
+fct,DMart (Prio),14,1.11553
+fct,DMart (Prio),15,1.26041
+fct,DMart (Prio),16,1.15864
+fct,DMart (Prio),17,1.16276
+fct,DMart (Prio),18,1.23661
+fct,DMart (Prio),19,1.12978
+fct,DMart (Prio),20,1.29306
+fct,DMart (Prio),21,1.27729
+fct,DMart (Prio),22,1.28906
+fct,DMart (Prio),23,1.15971
+fct,DMart (Prio),24,1.16991
+fct,DMart (Prio),25,1.32822
+fct,DMart (Prio),26,1.23787
+fct,DMart (Prio),27,1.16245
+fct,DMart (Prio),28,1.14647
+fct,DMart (Prio),29,1.17421
+fct,DMart (Prio),30,1.1965
+fct,DMart (Prio),31,1.18893
+fct,DMart (Prio),32,1.2122
+fct,DMart (Prio),33,1.14961
+fct,DMart (Prio),34,1.18259
+fct,DMart (Prio),35,1.17759
+fct,DMart (Prio),36,1.15063
+fct,DMart (Prio),37,1.15215
+fct,DMart (Prio),38,1.10059
+fct,DMart (Prio),39,1.13805
+fct,DMart (Prio),40,1.12451
+fct,DMart (Prio),41,1.11018
+fct,DMart (Prio),42,1.12185
+fct,DMart (Prio),43,1.099
+fct,DMart (FIFO),1,1.12957
+fct,DMart (FIFO),2,1.15909
+fct,DMart (FIFO),3,1.19793
+fct,DMart (FIFO),4,1.1288
+fct,DMart (FIFO),5,1.12873
+fct,DMart (FIFO),6,1.17874
+fct,DMart (FIFO),7,1.15833
+fct,DMart (FIFO),8,1.1771
+fct,DMart (FIFO),9,1.19943
+fct,DMart (FIFO),10,1.24808
+fct,DMart (FIFO),11,1.37735
+fct,DMart (FIFO),12,1.26872
+fct,DMart (FIFO),13,1.25237
+fct,DMart (FIFO),14,1.19643
+fct,DMart (FIFO),15,1.37509
+fct,DMart (FIFO),16,1.28199
+fct,DMart (FIFO),17,1.21247
+fct,DMart (FIFO),18,1.364
+fct,DMart (FIFO),19,1.18423
+fct,DMart (FIFO),20,1.36764
+fct,DMart (FIFO),21,1.39601
+fct,DMart (FIFO),22,1.40088
+fct,DMart (FIFO),23,1.22175
+fct,DMart (FIFO),24,1.20446
+fct,DMart (FIFO),25,1.44528
+fct,DMart (FIFO),26,1.29885
+fct,DMart (FIFO),27,1.20346
+fct,DMart (FIFO),28,1.17674
+fct,DMart (FIFO),29,1.2134
+fct,DMart (FIFO),30,1.24463
+fct,DMart (FIFO),31,1.22618
+fct,DMart (FIFO),32,1.2726
+fct,DMart (FIFO),33,1.17422
+fct,DMart (FIFO),34,1.20997
+fct,DMart (FIFO),35,1.19917
+fct,DMart (FIFO),36,1.18168
+fct,DMart (FIFO),37,1.17733
+fct,DMart (FIFO),38,1.12868
+fct,DMart (FIFO),39,1.15141
+fct,DMart (FIFO),40,1.15552
+fct,Homa,1,1.0542
+fct,Homa,2,1.06163
+fct,Homa,3,1.07267
+fct,Homa,4,1.16787
+fct,Homa,5,1.07629
+fct,Homa,6,1.14217
+fct,Homa,7,1.13219
+fct,Homa,8,1.11054
+fct,Homa,9,1.15039
+fct,Homa,10,1.16605
+fct,Homa,11,1.28151
+fct,Homa,12,1.20738
+fct,Homa,13,1.34714
+fct,Homa,14,1.24247
+fct,Homa,15,1.33886
+fct,Homa,16,1.21459
+fct,Homa,17,1.14224
+fct,Homa,18,1.30035
+fct,Homa,19,1.12227
+fct,Homa,20,1.2504
+fct,Homa,21,1.24832
+fct,Homa,22,1.30054
+fct,Homa,23,1.14329
+fct,Homa,24,1.27447
+fct,Homa,25,1.20451
+fct,Homa,26,1.26905
+fct,Homa,27,1.21547
+fct,Homa,28,1.15955
+fct,Homa,29,1.31091
+fct,Homa,30,1.14326
+fct,Homa,31,1.12779
+fct,Homa,32,1.20315
+fct,Homa,33,1.22298
+fct,Homa,34,1.12614
+fct,Homa,35,1.24921
+fct,Homa,36,1.20879
+fct,Homa,37,1.15149
+fct,Homa,38,1.05956
+fct,Homa,39,1.15908
+fct,Homa,40,1.15607
+fct,Homa,41,1.07261
+fct,Homa,42,1.15289
+fct,Homa,43,1.053
+fct,NDP,1,1.12672
+fct,NDP,2,1.17168
+fct,NDP,3,1.19921
+fct,NDP,4,1.29198
+fct,NDP,5,1.24429
+fct,NDP,6,1.25431
+fct,NDP,7,1.3647
+fct,NDP,8,1.31425
+fct,NDP,9,1.44018
+fct,NDP,10,1.41133
+fct,NDP,11,1.51291
+fct,NDP,12,1.40747
+fct,NDP,13,1.64627
+fct,NDP,14,1.39254
+fct,NDP,15,1.56221
+fct,NDP,16,1.48071
+fct,NDP,17,1.36925
+fct,NDP,18,1.60065
+fct,NDP,19,1.32764
+fct,NDP,20,1.54385
+fct,NDP,21,1.54868
+fct,NDP,22,1.55786
+fct,NDP,23,1.53121
+fct,NDP,24,1.46482
+fct,NDP,25,1.47403
+fct,NDP,26,1.81154
+fct,NDP,27,1.49287
+fct,NDP,28,1.34964
+fct,NDP,29,1.62469
+fct,NDP,30,1.45069
+fct,NDP,31,1.35616
+fct,NDP,32,1.48191
+fct,NDP,33,1.47217
+fct,NDP,34,1.44408
+fct,NDP,35,1.34117
+fct,NDP,36,1.36763
+fct,NDP,37,1.35388
+fct,NDP,38,1.2207
+fct,NDP,39,1.24387
+fct,NDP,40,1.3273
+fct,NDP,41,1.1943
+fct,NDP,42,1.21839
+fct,NDP,43,1.21651
+fct,DCTCP,1,1.22557
+fct,DCTCP,2,1.27103
+fct,DCTCP,3,1.26249
+fct,DCTCP,4,1.34583
+fct,DCTCP,5,1.32402
+fct,DCTCP,6,1.32721
+fct,DCTCP,7,1.43777
+fct,DCTCP,8,1.41957
+fct,DCTCP,9,1.44858
+fct,DCTCP,10,1.47682
+fct,DCTCP,11,1.59928
+fct,DCTCP,12,1.46647
+fct,DCTCP,13,1.60449
+fct,DCTCP,14,1.43015
+fct,DCTCP,15,1.5976
+fct,DCTCP,16,1.58515
+fct,DCTCP,17,1.4429
+fct,DCTCP,18,1.58042
+fct,DCTCP,19,1.43544
+fct,DCTCP,20,1.55349
+fct,DCTCP,21,1.57048
+fct,DCTCP,22,1.61159
+fct,DCTCP,23,1.51918
+fct,DCTCP,24,1.50751
+fct,DCTCP,25,1.53442
+fct,DCTCP,26,1.69869
+fct,DCTCP,27,1.52344
+fct,DCTCP,28,1.39969
+fct,DCTCP,29,1.57845
+fct,DCTCP,30,1.45668
+fct,DCTCP,31,1.41053
+fct,DCTCP,32,1.50906
+fct,DCTCP,33,1.50135
+fct,DCTCP,34,1.39521
+fct,DCTCP,35,1.43955
+fct,DCTCP,36,1.42414
+fct,DCTCP,37,1.37073
+fct,DCTCP,38,1.28279
+fct,DCTCP,39,1.35031
+fct,DCTCP,40,1.37764
+fct,DCTCP,41,1.27687
+fct,DCTCP,42,1.30294
+fct,DCTCP,43,1.28322
+fct,pFabric,1,1.10905
+fct,pFabric,2,1.10338
+fct,pFabric,3,1.12069
+fct,pFabric,4,1.14818
+fct,pFabric,5,1.10068
+fct,pFabric,6,1.12604
+fct,pFabric,7,1.14423
+fct,pFabric,8,1.14508
+fct,pFabric,9,1.18065
+fct,pFabric,10,1.17129
+fct,pFabric,11,1.22387
+fct,pFabric,12,1.17468
+fct,pFabric,13,1.20886
+fct,pFabric,14,1.14511
+fct,pFabric,15,1.22206
+fct,pFabric,16,1.17551
+fct,pFabric,17,1.14855
+fct,pFabric,18,1.20741
+fct,pFabric,19,1.15678
+fct,pFabric,20,1.2108
+fct,pFabric,21,1.19739
+fct,pFabric,22,1.21247
+fct,pFabric,23,1.17662
+fct,pFabric,24,1.17869
+fct,pFabric,25,1.19814
+fct,pFabric,26,1.2388
+fct,pFabric,27,1.18672
+fct,pFabric,28,1.1577
+fct,pFabric,29,1.19281
+fct,pFabric,30,1.1627
+fct,pFabric,31,1.16522
+fct,pFabric,32,1.16817
+fct,pFabric,33,1.18142
+fct,pFabric,34,1.14757
+fct,pFabric,35,1.1604
+fct,pFabric,36,1.15428
+fct,pFabric,37,1.16189
+fct,pFabric,38,1.11823
+fct,pFabric,39,1.14045
+fct,pFabric,40,1.14808
+fct,pFabric,41,1.13521
+fct,pFabric,42,1.13915
+fct,pFabric,43,1.11509
+fct,Sincronia,1,1.07695
+fct,Sincronia,2,1.19184
+fct,Sincronia,3,1.10085
+fct,Sincronia,4,1.10431
+fct,Sincronia,5,1.06959
+fct,Sincronia,6,1.17852
+fct,Sincronia,7,1.13921
+fct,Sincronia,8,1.10101
+fct,Sincronia,9,1.37661
+fct,Sincronia,10,1.14159
+fct,Sincronia,11,1.28248
+fct,Sincronia,12,1.23246
+fct,Sincronia,13,1.1592
+fct,Sincronia,14,1.14824
+fct,Sincronia,15,1.29843
+fct,Sincronia,16,1.24755
+fct,Sincronia,17,1.13495
+fct,Sincronia,18,1.40025
+fct,Sincronia,19,1.16432
+fct,Sincronia,20,1.19688
+fct,Sincronia,21,1.76467
+fct,Sincronia,22,1.43454
+fct,Sincronia,23,1.33427
+fct,Sincronia,24,2.09411
+fct,Sincronia,25,1.40179
+fct,Sincronia,26,1.75294
+fct,Sincronia,27,1.45673
+fct,Sincronia,28,1.2734
+fct,Sincronia,29,1.19174
+fct,Sincronia,30,1.19446
+fct,Sincronia,31,1.17375
+fct,Sincronia,32,1.26255
+fct,Sincronia,33,1.22764
+fct,Sincronia,34,1.12985
+fct,Sincronia,35,1.20522
+fct,Sincronia,36,1.17009
+fct,Sincronia,37,1.18376
+fct,Sincronia,38,1.09517
+fct,Sincronia,39,1.19012
+fct,Sincronia,40,1.11387
+fct,Sincronia,41,1.14164
+fct,Sincronia,42,1.22114
+fct,Sincronia,43,1.12428
+fractional_bandwidth_shortfall,DMart (Prio),1,0.0
+fractional_bandwidth_shortfall,DMart (Prio),2,0.0
+fractional_bandwidth_shortfall,DMart (Prio),3,0.25189200000000006
+fractional_bandwidth_shortfall,DMart (Prio),4,0.0
+fractional_bandwidth_shortfall,DMart (Prio),5,0.0
+fractional_bandwidth_shortfall,DMart (Prio),6,0.44602400000000003
+fractional_bandwidth_shortfall,DMart (Prio),7,0.13569300000000006
+fractional_bandwidth_shortfall,DMart (Prio),8,0.04093300000000008
+fractional_bandwidth_shortfall,DMart (Prio),9,0.0
+fractional_bandwidth_shortfall,DMart (Prio),10,0.8702719999999999
+fractional_bandwidth_shortfall,DMart (Prio),11,0.9879258999999999
+fractional_bandwidth_shortfall,DMart (Prio),12,0.9444184
+fractional_bandwidth_shortfall,DMart (Prio),13,0.0
+fractional_bandwidth_shortfall,DMart (Prio),14,0.9979443699999999
+fractional_bandwidth_shortfall,DMart (Prio),15,0.0
+fractional_bandwidth_shortfall,DMart (Prio),16,0.716132
+fractional_bandwidth_shortfall,DMart (Prio),17,0.0
+fractional_bandwidth_shortfall,DMart (Prio),18,0.0
+fractional_bandwidth_shortfall,DMart (Prio),19,0.9990943840000001
+fractional_bandwidth_shortfall,DMart (Prio),20,0.0
+fractional_bandwidth_shortfall,DMart (Prio),21,0.0
+fractional_bandwidth_shortfall,DMart (Prio),22,0.0
+fractional_bandwidth_shortfall,DMart (Prio),23,0.7254309999999999
+fractional_bandwidth_shortfall,DMart (Prio),24,0.9883445999999999
+fractional_bandwidth_shortfall,DMart (Prio),25,0.0
+fractional_bandwidth_shortfall,DMart (Prio),26,0.0
+fractional_bandwidth_shortfall,DMart (Prio),27,0.9920764400000001
+fractional_bandwidth_shortfall,DMart (Prio),28,0.0
+fractional_bandwidth_shortfall,DMart (Prio),29,0.0
+fractional_bandwidth_shortfall,DMart (Prio),30,0.2758500000000001
+fractional_bandwidth_shortfall,DMart (Prio),31,0.0
+fractional_bandwidth_shortfall,DMart (Prio),32,0.0
+fractional_bandwidth_shortfall,DMart (Prio),33,0.007484000000000102
+fractional_bandwidth_shortfall,DMart (Prio),34,0.0
+fractional_bandwidth_shortfall,DMart (Prio),35,0.0
+fractional_bandwidth_shortfall,DMart (Prio),36,0.0
+fractional_bandwidth_shortfall,DMart (Prio),37,0.0
+fractional_bandwidth_shortfall,DMart (Prio),38,0.0
+fractional_bandwidth_shortfall,DMart (Prio),39,0.0
+fractional_bandwidth_shortfall,DMart (Prio),40,0.0
+fractional_bandwidth_shortfall,DMart (Prio),41,0.0
+fractional_bandwidth_shortfall,DMart (Prio),42,0.0
+fractional_bandwidth_shortfall,DMart (Prio),43,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),1,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),2,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),3,0.3648470000000001
+fractional_bandwidth_shortfall,DMart (FIFO),4,0.06484400000000001
+fractional_bandwidth_shortfall,DMart (FIFO),5,0.688718
+fractional_bandwidth_shortfall,DMart (FIFO),6,0.37255099999999997
+fractional_bandwidth_shortfall,DMart (FIFO),7,0.374043
+fractional_bandwidth_shortfall,DMart (FIFO),8,0.294785
+fractional_bandwidth_shortfall,DMart (FIFO),9,0.370052
+fractional_bandwidth_shortfall,DMart (FIFO),10,0.40556400000000004
+fractional_bandwidth_shortfall,DMart (FIFO),11,0.1766150000000001
+fractional_bandwidth_shortfall,DMart (FIFO),12,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),13,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),14,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),15,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),16,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),17,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),18,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),19,0.815781
+fractional_bandwidth_shortfall,DMart (FIFO),20,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),21,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),22,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),23,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),24,0.9736845000000001
+fractional_bandwidth_shortfall,DMart (FIFO),25,0.07180100000000009
+fractional_bandwidth_shortfall,DMart (FIFO),26,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),27,0.9885343999999999
+fractional_bandwidth_shortfall,DMart (FIFO),28,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),29,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),30,0.1981200000000001
+fractional_bandwidth_shortfall,DMart (FIFO),31,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),32,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),33,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),34,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),35,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),36,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),37,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),38,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),39,0.0
+fractional_bandwidth_shortfall,DMart (FIFO),40,0.2579060000000001
+fractional_bandwidth_shortfall,Homa,1,0.0
+fractional_bandwidth_shortfall,Homa,2,0.8547020000000001
+fractional_bandwidth_shortfall,Homa,3,0.409868
+fractional_bandwidth_shortfall,Homa,4,0.568754
+fractional_bandwidth_shortfall,Homa,5,0.410488
+fractional_bandwidth_shortfall,Homa,6,0.859836
+fractional_bandwidth_shortfall,Homa,7,0.814121
+fractional_bandwidth_shortfall,Homa,8,0.844729
+fractional_bandwidth_shortfall,Homa,9,0.6415660000000001
+fractional_bandwidth_shortfall,Homa,10,0.856944
+fractional_bandwidth_shortfall,Homa,11,0.821029
+fractional_bandwidth_shortfall,Homa,12,0.7696430000000001
+fractional_bandwidth_shortfall,Homa,13,0.9076591
+fractional_bandwidth_shortfall,Homa,14,0.760228
+fractional_bandwidth_shortfall,Homa,15,0.9044296
+fractional_bandwidth_shortfall,Homa,16,0.9114467
+fractional_bandwidth_shortfall,Homa,17,0.637395
+fractional_bandwidth_shortfall,Homa,18,0.850775
+fractional_bandwidth_shortfall,Homa,19,0.42998500000000006
+fractional_bandwidth_shortfall,Homa,20,0.9291131
+fractional_bandwidth_shortfall,Homa,21,0.716786
+fractional_bandwidth_shortfall,Homa,22,0.719444
+fractional_bandwidth_shortfall,Homa,23,0.8425509999999999
+fractional_bandwidth_shortfall,Homa,24,0.49442
+fractional_bandwidth_shortfall,Homa,25,0.8193210000000001
+fractional_bandwidth_shortfall,Homa,26,0.8890600000000001
+fractional_bandwidth_shortfall,Homa,27,0.811584
+fractional_bandwidth_shortfall,Homa,28,0.869597
+fractional_bandwidth_shortfall,Homa,29,0.9138096000000001
+fractional_bandwidth_shortfall,Homa,30,0.9358672000000001
+fractional_bandwidth_shortfall,Homa,31,0.6798860000000001
+fractional_bandwidth_shortfall,Homa,32,0.9438907
+fractional_bandwidth_shortfall,Homa,33,0.896552
+fractional_bandwidth_shortfall,Homa,34,0.758124
+fractional_bandwidth_shortfall,Homa,35,0.809636
+fractional_bandwidth_shortfall,Homa,36,0.49711000000000005
+fractional_bandwidth_shortfall,Homa,37,0.800775
+fractional_bandwidth_shortfall,Homa,38,0.46887600000000007
+fractional_bandwidth_shortfall,Homa,39,0.7810079999999999
+fractional_bandwidth_shortfall,Homa,40,0.9039802
+fractional_bandwidth_shortfall,Homa,41,0.5503720000000001
+fractional_bandwidth_shortfall,Homa,42,0.4990200000000001
+fractional_bandwidth_shortfall,Homa,43,0.590298
+fractional_bandwidth_shortfall,NDP,1,0.0
+fractional_bandwidth_shortfall,NDP,2,0.0
+fractional_bandwidth_shortfall,NDP,3,0.0
+fractional_bandwidth_shortfall,NDP,4,0.0
+fractional_bandwidth_shortfall,NDP,5,0.0
+fractional_bandwidth_shortfall,NDP,6,0.0
+fractional_bandwidth_shortfall,NDP,7,0.0
+fractional_bandwidth_shortfall,NDP,8,0.0
+fractional_bandwidth_shortfall,NDP,9,0.0
+fractional_bandwidth_shortfall,NDP,10,0.0
+fractional_bandwidth_shortfall,NDP,11,0.334768
+fractional_bandwidth_shortfall,NDP,12,0.0
+fractional_bandwidth_shortfall,NDP,13,0.7625719999999999
+fractional_bandwidth_shortfall,NDP,14,0.0
+fractional_bandwidth_shortfall,NDP,15,0.0
+fractional_bandwidth_shortfall,NDP,16,0.7475109999999999
+fractional_bandwidth_shortfall,NDP,17,0.0
+fractional_bandwidth_shortfall,NDP,18,0.0
+fractional_bandwidth_shortfall,NDP,19,0.0
+fractional_bandwidth_shortfall,NDP,20,0.0
+fractional_bandwidth_shortfall,NDP,21,0.376547
+fractional_bandwidth_shortfall,NDP,22,0.32205800000000007
+fractional_bandwidth_shortfall,NDP,23,0.0
+fractional_bandwidth_shortfall,NDP,24,0.0
+fractional_bandwidth_shortfall,NDP,25,0.0
+fractional_bandwidth_shortfall,NDP,26,0.92973
+fractional_bandwidth_shortfall,NDP,27,0.0
+fractional_bandwidth_shortfall,NDP,28,0.0
+fractional_bandwidth_shortfall,NDP,29,0.43457400000000007
+fractional_bandwidth_shortfall,NDP,30,0.0
+fractional_bandwidth_shortfall,NDP,31,0.0
+fractional_bandwidth_shortfall,NDP,32,0.0
+fractional_bandwidth_shortfall,NDP,33,0.273747
+fractional_bandwidth_shortfall,NDP,34,0.0
+fractional_bandwidth_shortfall,NDP,35,0.0
+fractional_bandwidth_shortfall,NDP,36,0.0
+fractional_bandwidth_shortfall,NDP,37,0.0
+fractional_bandwidth_shortfall,NDP,38,0.0
+fractional_bandwidth_shortfall,NDP,39,0.0
+fractional_bandwidth_shortfall,NDP,40,0.424653
+fractional_bandwidth_shortfall,NDP,41,0.0
+fractional_bandwidth_shortfall,NDP,42,0.0
+fractional_bandwidth_shortfall,NDP,43,0.0
+fractional_bandwidth_shortfall,DCTCP,1,0.0
+fractional_bandwidth_shortfall,DCTCP,2,0.0
+fractional_bandwidth_shortfall,DCTCP,3,0.0
+fractional_bandwidth_shortfall,DCTCP,4,0.0
+fractional_bandwidth_shortfall,DCTCP,5,0.0
+fractional_bandwidth_shortfall,DCTCP,6,0.0
+fractional_bandwidth_shortfall,DCTCP,7,0.0
+fractional_bandwidth_shortfall,DCTCP,8,0.0
+fractional_bandwidth_shortfall,DCTCP,9,0.0
+fractional_bandwidth_shortfall,DCTCP,10,0.0
+fractional_bandwidth_shortfall,DCTCP,11,0.0
+fractional_bandwidth_shortfall,DCTCP,12,0.0
+fractional_bandwidth_shortfall,DCTCP,13,0.0
+fractional_bandwidth_shortfall,DCTCP,14,0.0
+fractional_bandwidth_shortfall,DCTCP,15,0.0
+fractional_bandwidth_shortfall,DCTCP,16,0.0
+fractional_bandwidth_shortfall,DCTCP,17,0.0
+fractional_bandwidth_shortfall,DCTCP,18,0.0
+fractional_bandwidth_shortfall,DCTCP,19,0.0
+fractional_bandwidth_shortfall,DCTCP,20,0.0
+fractional_bandwidth_shortfall,DCTCP,21,0.0
+fractional_bandwidth_shortfall,DCTCP,22,0.0
+fractional_bandwidth_shortfall,DCTCP,23,0.0
+fractional_bandwidth_shortfall,DCTCP,24,0.0
+fractional_bandwidth_shortfall,DCTCP,25,0.0
+fractional_bandwidth_shortfall,DCTCP,26,0.10707500000000009
+fractional_bandwidth_shortfall,DCTCP,27,0.0
+fractional_bandwidth_shortfall,DCTCP,28,0.0
+fractional_bandwidth_shortfall,DCTCP,29,0.0
+fractional_bandwidth_shortfall,DCTCP,30,0.0
+fractional_bandwidth_shortfall,DCTCP,31,0.0
+fractional_bandwidth_shortfall,DCTCP,32,0.0
+fractional_bandwidth_shortfall,DCTCP,33,0.0
+fractional_bandwidth_shortfall,DCTCP,34,0.0
+fractional_bandwidth_shortfall,DCTCP,35,0.0
+fractional_bandwidth_shortfall,DCTCP,36,0.0
+fractional_bandwidth_shortfall,DCTCP,37,0.0
+fractional_bandwidth_shortfall,DCTCP,38,0.0
+fractional_bandwidth_shortfall,DCTCP,39,0.0
+fractional_bandwidth_shortfall,DCTCP,40,0.0
+fractional_bandwidth_shortfall,DCTCP,41,0.0
+fractional_bandwidth_shortfall,DCTCP,42,0.0
+fractional_bandwidth_shortfall,DCTCP,43,0.0
+fractional_bandwidth_shortfall,pFabric,1,0.0
+fractional_bandwidth_shortfall,pFabric,2,0.9214483000000001
+fractional_bandwidth_shortfall,pFabric,3,0.8261750000000001
+fractional_bandwidth_shortfall,pFabric,4,0.7931010000000001
+fractional_bandwidth_shortfall,pFabric,5,0.7966690000000001
+fractional_bandwidth_shortfall,pFabric,6,0.9250252999999999
+fractional_bandwidth_shortfall,pFabric,7,0.9023702
+fractional_bandwidth_shortfall,pFabric,8,0.9549376
+fractional_bandwidth_shortfall,pFabric,9,0.6909680000000001
+fractional_bandwidth_shortfall,pFabric,10,0.774077
+fractional_bandwidth_shortfall,pFabric,11,0.8859049999999999
+fractional_bandwidth_shortfall,pFabric,12,0.866324
+fractional_bandwidth_shortfall,pFabric,13,0.9836758000000001
+fractional_bandwidth_shortfall,pFabric,14,0.8357680000000001
+fractional_bandwidth_shortfall,pFabric,15,0.9781361000000001
+fractional_bandwidth_shortfall,pFabric,16,0.9802541
+fractional_bandwidth_shortfall,pFabric,17,0.61848
+fractional_bandwidth_shortfall,pFabric,18,0.9051239
+fractional_bandwidth_shortfall,pFabric,19,0.533312
+fractional_bandwidth_shortfall,pFabric,20,0.9551507
+fractional_bandwidth_shortfall,pFabric,21,0.9820299
+fractional_bandwidth_shortfall,pFabric,22,0.880442
+fractional_bandwidth_shortfall,pFabric,23,0.9457247999999999
+fractional_bandwidth_shortfall,pFabric,24,0.630942
+fractional_bandwidth_shortfall,pFabric,25,0.9615162
+fractional_bandwidth_shortfall,pFabric,26,0.9753497
+fractional_bandwidth_shortfall,pFabric,27,0.9650827000000001
+fractional_bandwidth_shortfall,pFabric,28,0.49532400000000004
+fractional_bandwidth_shortfall,pFabric,29,0.9750261
+fractional_bandwidth_shortfall,pFabric,30,0.9778147
+fractional_bandwidth_shortfall,pFabric,31,0.7329740000000001
+fractional_bandwidth_shortfall,pFabric,32,0.9661861
+fractional_bandwidth_shortfall,pFabric,33,0.9804827
+fractional_bandwidth_shortfall,pFabric,34,0.774716
+fractional_bandwidth_shortfall,pFabric,35,0.99206592
+fractional_bandwidth_shortfall,pFabric,36,0.797244
+fractional_bandwidth_shortfall,pFabric,37,0.9732248
+fractional_bandwidth_shortfall,pFabric,38,0.0
+fractional_bandwidth_shortfall,pFabric,39,0.846472
+fractional_bandwidth_shortfall,pFabric,40,0.9534189000000001
+fractional_bandwidth_shortfall,pFabric,41,0.6038570000000001
+fractional_bandwidth_shortfall,pFabric,42,0.7039980000000001
+fractional_bandwidth_shortfall,pFabric,43,0.7218720000000001
+fractional_bandwidth_shortfall,Sincronia,1,0.0
+fractional_bandwidth_shortfall,Sincronia,2,0.0
+fractional_bandwidth_shortfall,Sincronia,3,0.0
+fractional_bandwidth_shortfall,Sincronia,4,0.0
+fractional_bandwidth_shortfall,Sincronia,5,0.576088
+fractional_bandwidth_shortfall,Sincronia,6,0.882209
+fractional_bandwidth_shortfall,Sincronia,7,0.0
+fractional_bandwidth_shortfall,Sincronia,8,0.24835400000000007
+fractional_bandwidth_shortfall,Sincronia,9,0.288857
+fractional_bandwidth_shortfall,Sincronia,10,0.46963000000000005
+fractional_bandwidth_shortfall,Sincronia,11,0.654044
+fractional_bandwidth_shortfall,Sincronia,12,0.576088
+fractional_bandwidth_shortfall,Sincronia,13,0.553922
+fractional_bandwidth_shortfall,Sincronia,14,0.43617100000000003
+fractional_bandwidth_shortfall,Sincronia,15,0.9327409
+fractional_bandwidth_shortfall,Sincronia,16,0.881643
+fractional_bandwidth_shortfall,Sincronia,17,0.47109600000000007
+fractional_bandwidth_shortfall,Sincronia,18,0.866422
+fractional_bandwidth_shortfall,Sincronia,19,0.6851039999999999
+fractional_bandwidth_shortfall,Sincronia,20,0.898125
+fractional_bandwidth_shortfall,Sincronia,21,0.9635272
+fractional_bandwidth_shortfall,Sincronia,22,0.9661861
+fractional_bandwidth_shortfall,Sincronia,23,0.9329976000000001
+fractional_bandwidth_shortfall,Sincronia,24,0.28547100000000003
+fractional_bandwidth_shortfall,Sincronia,25,0.9889371
+fractional_bandwidth_shortfall,Sincronia,26,0.99562061
+fractional_bandwidth_shortfall,Sincronia,27,0.9197820000000001
+fractional_bandwidth_shortfall,Sincronia,28,0.0
+fractional_bandwidth_shortfall,Sincronia,29,0.4168530000000001
+fractional_bandwidth_shortfall,Sincronia,30,0.606229
+fractional_bandwidth_shortfall,Sincronia,31,0.22084500000000007
+fractional_bandwidth_shortfall,Sincronia,32,0.6871879999999999
+fractional_bandwidth_shortfall,Sincronia,33,0.0
+fractional_bandwidth_shortfall,Sincronia,34,0.765929
+fractional_bandwidth_shortfall,Sincronia,35,0.0
+fractional_bandwidth_shortfall,Sincronia,36,0.0
+fractional_bandwidth_shortfall,Sincronia,37,0.0
+fractional_bandwidth_shortfall,Sincronia,38,0.0
+fractional_bandwidth_shortfall,Sincronia,39,0.19444000000000003
+fractional_bandwidth_shortfall,Sincronia,40,0.0
+fractional_bandwidth_shortfall,Sincronia,41,0.0
+fractional_bandwidth_shortfall,Sincronia,42,0.0
+fractional_bandwidth_shortfall,Sincronia,43,0.0
