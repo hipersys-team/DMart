@@ -1,0 +1,11 @@
+.git
+ns-3-dev/build
+ns-3-dev/cmake-cache
+ns-3-dev/results
+ns-3-dev/.lock-ns3_*
+experiments/*/out*
+runs
+getting_started_out
+dmart_testbed/results
+dmart_testbed/experiment/results
+dmart_testbed/experiment/archive

@@ -1,0 +1,36 @@
+{
+  "source_run": "<repo>/dmart_testbed/src/scripts/results/srpt_dl-1000-load70-slack1-10ms-dmart",
+  "source_start_ns": 1789367657000000000,
+  "source_load": 0.7,
+  "source_kind": "poisson",
+  "solver_command": [
+    "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+    "<repo>/dmart_testbed/bid_dp.py",
+    "--cdf",
+    "<repo>/dmart_testbed/src/scripts/bid_tables/learned_load70_1789367657000000000_20260914T065618081119Z/price_cdf.csv",
+    "--out",
+    "<repo>/dmart_testbed/src/scripts/bid_tables/learned_load70_1789367657000000000_20260914T065618081119Z",
+    "--srpt-w",
+    "0.25",
+    "--deadline-w",
+    "3",
+    "--dl-p",
+    "0.8",
+    "--slot-us",
+    "72",
+    "--max-slack-us",
+    "10080",
+    "--max-flow-bytes",
+    "300000000"
+  ],
+  "output_sha256": {
+    "srpt_bid_strategy_0.csv": "85d5062751b13192d1058d74d2211631ab4183abf62b1295b67690fad387f85b",
+    "price_model.json": "e3d959f0dd0a9dad57a6328db0b5466c99f658a7bb992df3f481508fcc2ed959",
+    "dl_bid_strategy_0.csv": "328bae29b429d0f6872f837d3199064d0e38f98a705339e3d99fb694dceea312",
+    "bid_policies.png": "a72fa54206e939d4e3db3bead152f5dd239533b4bcfc88d61290c39858f4b330",
+    "policy_manifest.json": "f37387c021e52258c413f54a0dc0002566aece398e72180ee7e9ab4319dd5d4a",
+    "price_histogram.csv": "8acb2c599bf6084937a51cbe141a6f479ec45ef91a7adf9f50ff93aa18f31aa9",
+    "observed_prices.png": "2c6a6433bbf4dee99d4383dce0974a5604d2a456f40be7d390b7be37f2c13527",
+    "price_cdf.csv": "4031f9833a270a4a9047f58f0fe05912279f05eb7a54912f709e35500ea39628"
+  }
+}

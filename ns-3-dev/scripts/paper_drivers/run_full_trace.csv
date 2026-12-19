@@ -1,0 +1,48 @@
+# seed,load,sh,dl,cl,fl,sl,burst,hotspot,num_flows,budget[,iters][,w_sl,w_dl]
+# iters (optional, default 1): market/DP fixed-point iterations; use >1 on
+# lines where the mix/load changes so prices re-settle before measurement.
+# budget: 0 puts every flow on the legacy single bid table, so w_sl/w_dl below
+# are the only entitlement input. > 0 re-enables budget inversion via the guild.
+# w_sl: SRPT base stall penalty. RL_srpt.py shapes it by (1 - 0.9*fs/max_fct),
+# so the realized per-slot penalty grows as remaining size shrinks and the bid
+# escalates toward completion. Larger w_sl = short flows outbid everything.
+# w_dl: terminal reward RL_deadline.py grants for meeting the deadline. Its
+# ratio to w_sl is what decides whether a deadline flow can outbid a mouse.
+# Coflow has no DP fit and fairness self-calibrates from the price signature,
+# so neither takes a base reward.
+#
+# Experiments in paper order (arXiv:2602.10252, Section 7). Base rewards are
+# uniform across lines; see run_full_trace_budget.csv for the budget
+# sensitivity sweep. E5/E6 (drift, Figs 12-14) use run_full_drift_trace.csv.
+#
+# --- E1 (Fig 8): singl-objective SRPT: all latency-sensitive websearch ---
+4,0.9,1.0,0.1,0,0,0.9,0,0,1000,0,5,300,1000,1
+4,0.8,1.0,0.1,0,0,0.9,0,0,1000,0,3,300,80000
+4,0.7,1.0,0.1,0,0,0.9,0,0,1000,0,3,300,80000
+4,0.6,1.0,0.1,0,0,0.9,0,0,1000,0,3,300,80000
+4,0.5,1.0,0.1,0,0,0.9,0,0,1000,0,3,300,80000
+4,0.4,1.0,0.1,0,0,0.9,0,0,1000,0,3,300,80000
+#4,0.7,1.0,0,0,0,1.0,0,0,1000,0,3,400,80000
+#4,0.9,1.0,0,0,0,1.0,0,0,1000,0,3,400,80000
+##
+## --- E2 (Fig 9): single-objective coflows (SEBF), uniform sizes ---
+#4,0.5,1.0,0,1.0,0,0,0,0,500,0,3,400,80000
+#4,0.7,1.0,0,1.0,0,0,0,0,500,0,3,400,80000
+#4,0.9,1.0,0,1.0,0,0,0,0,500,0,3,400,80000
+##
+## --- E3 (Fig 10): heterogeneous mix: 85% short latency + 15% deadline ---
+#4,0.5,1.0,0.15,0,0,0.85,0,0,8000,0,3,400,80000
+#4,0.7,1.0,0.15,0,0,0.85,0,0,8000,0,3,400,80000
+#4,0.9,1.0,0.15,0,0,0.85,0,0,8000,0,3,400,80000
+##
+## --- E4 (Fig 11): homogeneous random mix: 50/50 deadline vs latency,
+##     ws+dm+uniform sizes (sh=0.66 => two thirds short distributions) ---
+#4,0.5,0.66,0.5,0,0,0.5,0,0,8000,0,3,400,80000
+#4,0.7,0.66,0.5,0,0,0.5,0,0,8000,0,3,400,80000
+#4,0.9,0.66,0.5,0,0,0.5,0,0,8000,0,3,400,80000
+##
+## --- E7 (Fig 15): latency + fairness (min bw) + best effort at load 0.9,
+##     sweeping aggregate fairness+besteffort share (bl = remainder) ---
+#4,0.9,1.0,0,0,0.05,0.85,0,0,8000,0,3,400,80000
+#4,0.9,1.0,0,0,0.15,0.55,0,0,8000,0,3,400,80000
+#4,0.9,1.0,0,0,0.25,0.25,0,0,8000,0,3,400,80000

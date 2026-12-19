@@ -1,0 +1,11 @@
+# ns-3 ignores scratch/ by default. DMart keeps its paper simulators here,
+# so un-ignore them explicitly.
+/*
+!/.gitignore
+!/CMakeLists.txt
+!/README.md
+!/market-simulator-*.cc
+!/ndp-paper-fig15-23.cc
+!/ndp-incast-test.cc
+!/xpass-simple-test.cc
+!dmart-example.cc

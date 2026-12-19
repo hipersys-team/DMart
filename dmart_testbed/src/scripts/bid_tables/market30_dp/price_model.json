@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "path": "<repo>/dmart_testbed/src/scripts/results/market_dumbbell_2_servers_2000_flows_websearch_scale10_load30_seed1_20260913T233407Z/host1/events.csv",
+      "sha256": "0f011b26082aad19265d5d8827da7b7aec60d06c1aa45e9804e568f911e649a6",
+      "rows": 76396,
+      "probe_rows": 76396,
+      "samples": 76396,
+      "duplicates_removed": 0,
+      "wins": 54881,
+      "losses": 21515
+    },
+    {
+      "path": "<repo>/dmart_testbed/src/scripts/results/market_dumbbell_2_servers_2000_flows_websearch_scale10_load30_seed1_20260913T233407Z/host2/events.csv",
+      "sha256": "2d1949316ea1b10213eadd8040022d53dc4e38e2610eabca8a4592ba6ca83d5f",
+      "rows": 78643,
+      "probe_rows": 78643,
+      "samples": 78643,
+      "duplicates_removed": 0,
+      "wins": 55674,
+      "losses": 22969
+    }
+  ],
+  "field": "datareq",
+  "filter": "probe==1; exact duplicate rows removed",
+  "weighting": "one weight per recorded probe feedback; pooled senders",
+  "samples": 155039,
+  "max_bid": 6000,
+  "mean_price": 5470.170202336187,
+  "cap_mass": 0.007011139132734344,
+  "win_rule": "strict price < bid; ties conservatively lose; actual switch tie behavior may differ",
+  "limitations": [
+    "Feedback samples depend on the existing SRPT policy and probe timing.",
+    "Recorded feedback may include own-bid contamination or multiple-link effects; empirical model does not correct these.",
+    "No guarantees under the changed population of policies."
+  ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use DMart, please cite the paper below."
+title: "DMart: Bring Your Own Objective: Inter-operability of Network Objectives in Datacenters"
+type: software
+repository-code: "https://github.com/hipersys-team/DtMart"
+preferred-citation:
+  type: conference-paper
+  title: "Bring Your Own Objective: Inter-operability of Network Objectives in Datacenters"
+  collection-title: "22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI 27)"
+  year: 2027
+  authors:
+    - family-names: Narang
+      given-names: Sanjoli

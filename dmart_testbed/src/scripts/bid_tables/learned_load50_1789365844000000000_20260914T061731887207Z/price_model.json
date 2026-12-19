@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "path": "<repo>/dmart_testbed/src/scripts/results/srpt_dl-1000-load50-slack1-10ms-dmart/host1/events.csv",
+      "sha256": "db0aaae0bcb60dca18b21f969cf9c14d58057de66ce5f54269f56633cb5bdbc6",
+      "rows": 109469,
+      "probe_rows": 109469,
+      "samples": 109469,
+      "duplicates_removed": 0,
+      "wins": 45691,
+      "losses": 63778
+    },
+    {
+      "path": "<repo>/dmart_testbed/src/scripts/results/srpt_dl-1000-load50-slack1-10ms-dmart/host2/events.csv",
+      "sha256": "0f3f4a19b1fa40bfebcc8baf7f60d4284a108b3a736ba15e9cf744d29bdabb85",
+      "rows": 105368,
+      "probe_rows": 105368,
+      "samples": 105368,
+      "duplicates_removed": 0,
+      "wins": 46695,
+      "losses": 58673
+    }
+  ],
+  "field": "datareq",
+  "filter": "probe==1; exact duplicate rows removed",
+  "weighting": "one weight per recorded probe feedback; pooled senders",
+  "samples": 214837,
+  "max_bid": 6000,
+  "mean_price": 1047.9109604025377,
+  "cap_mass": 0.0,
+  "win_rule": "strict price < bid; ties conservatively lose; actual switch tie behavior may differ",
+  "limitations": [
+    "Feedback samples depend on the existing SRPT policy and probe timing.",
+    "Recorded feedback may include own-bid contamination or multiple-link effects; empirical model does not correct these.",
+    "No guarantees under the changed population of policies."
+  ]
+}

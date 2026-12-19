@@ -1,0 +1,79 @@
+# --- build outputs ---
+ns-3-dev/build/
+ns-3-dev/cmake-cache/
+ns-3-dev/.lock-ns3_*
+ns-3-dev/testpy-output/
+**/__pycache__/
+*.pyc
+*.o
+*.dylib
+*.so
+.DS_Store
+*.swp
+*~
+
+# --- simulation outputs / scratch state ---
+ns-3-dev/results/
+ns-3-dev/results_*/
+ns-3-dev/full_runs/
+ns-3-dev/market_runs/
+ns-3-dev/drift_runs_conc/
+ns-3-dev/log_*.txt
+ns-3-dev/*.log
+ns-3-dev/bid_cdf_*.txt
+ns-3-dev/slo_rewards.csv
+ns-3-dev/.lipschitz_state/
+ns-3-dev/debug_*.png
+experiments/**/runs/
+experiments/**/logs/
+# --- sincronia flow-level simulator (binary + proprietary Gurobi headers) ---
+ns-3-dev/sincronia/simulator/onlinesim/onlinesim
+ns-3-dev/sincronia/simulator/onlinesim/gurobi_c.h
+ns-3-dev/sincronia/simulator/onlinesim/gurobi_c++.h
+ns-3-dev/sincronia/simulator/onlinesim/output.*
+ns-3-dev/sincronia/simulator/onlinesim/testi.txt
+# --- testbed: compiled artefacts, runs and site-specific tables ---
+dmart_testbed/src/host/flow_gen
+dmart_testbed/src/host/bid_loader
+dmart_testbed/src/host/bid_logger
+dmart_testbed/src/host/bid_updater
+dmart_testbed/src/host/*.bpf.o
+dmart_testbed/src/host/vmlinux.h
+dmart_testbed/src/scripts/runs/
+dmart_testbed/src/scripts/results/
+dmart_testbed/src/scripts/output/
+dmart_testbed/src/scripts/testbed_hosts_local.py
+dmart_testbed/src/switch/hosts_local.py
+dmart_testbed/**/__pycache__/
+# P4 build output (cmake build dir, or a cmake run inside src/switch)
+dmart_testbed/build/
+dmart_testbed/src/switch/pfc_setup_mart/
+dmart_testbed/src/switch/CMakeCache.txt
+dmart_testbed/src/switch/CMakeFiles/
+dmart_testbed/src/switch/cmake_install.cmake
+dmart_testbed/src/switch/Makefile
+dmart_testbed/src/switch/install_manifest.txt
+dmart_testbed/src/switch/*.log
+dmart_testbed/src/switch/zlog-cfg-cur
+# experiment outputs
+experiments/*/out/
+experiments/**/out/
+# generated market / baseline state at the ns-3 root (seeds live in experiments/seed_state)
+ns-3-dev/cflow_order.csv
+ns-3-dev/cflow_order.txt
+ns-3-dev/ewma_bid_cdf.txt
+ns-3-dev/priority_thresholds.txt
+ns-3-dev/coflow_arrv.txt
+# old-layout leftovers must never come back
+ns-3-dev/*.png
+ns-3-dev/navi_copy/
+ns-3-dev/drift_runs*/
+ns-3-dev/*record*.txt
+ns-3-dev/fb_cflow_trace.txt
+ns-3-dev/*_cdf.txt
+ns-3-dev/*.xml
+# artifact-branch outputs
+experiments/*/out*/
+runs/
+getting_started_out/
+

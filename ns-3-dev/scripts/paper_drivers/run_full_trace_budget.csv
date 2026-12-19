@@ -1,0 +1,7 @@
+# seed,load,sh,dl,cl,fl,sl,burst,hotspot,num_flows,budget[,iters]
+# Budget sensitivity on the E3 heterogeneous mix (load 0.9):
+# same workload, three equal-per-flow budgets.
+# iters (optional, default 1): market/DP fixed-point iterations per line.
+4,0.9,1.0,0.15,0,0,0.85,0,0,8000,30
+4,0.9,1.0,0.15,0,0,0.85,0,0,8000,100
+4,0.9,1.0,0.15,0,0,0.85,0,0,8000,300

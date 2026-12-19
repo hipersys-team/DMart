@@ -1,0 +1,4 @@
+# Operator SLO targets. When this file exists, the guild inverts each line to
+# slo_id, slo_type, state-0 low, state-0 high, state-1 low, state-1 high, ...., target 
+1,1,1,5,1.4
+4,2,40,80,1,8,0.9

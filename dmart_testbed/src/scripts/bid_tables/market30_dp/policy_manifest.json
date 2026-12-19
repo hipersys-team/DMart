@@ -1,0 +1,35 @@
+{
+  "cdf": "<repo>/dmart_testbed/src/scripts/bid_tables/market30_dp/price_cdf.csv",
+  "cdf_sha256": "a78686e53ccb4429bf8d42c59c0d91f78ff8855765039c02576427dfb5eb47cd",
+  "srpt": {
+    "w": 1.2,
+    "base_penalty": 300,
+    "epsilon": 0.9,
+    "states": 6000,
+    "quantum_bytes": 65536,
+    "state": "floor(remaining_unacked_bytes/quantum_bytes); clamp last state",
+    "bid_min": 3698,
+    "bid_max": 5727,
+    "distinct_bids": 1973,
+    "method": "exact discrete renewal Bellman solution; size-shaped penalty adapted from scripts/bid_dp.py"
+  },
+  "deadline": {
+    "w": 0.5,
+    "reward": 60000.0,
+    "slot_us": 72.0,
+    "service_bytes_per_win": 450000.0,
+    "state": "ns3: fs=max(1,floor(service_us/72)); dl=max(1,floor(time_left_us/72)); slack=dl-fs; bid 1 if fs>=dl",
+    "max_size_slots": 667,
+    "max_time_slots": 13,
+    "method": "original slack-state Bellman recursion; win preserves slack with P=.95, loses one otherwise; loss consumes one slack unit",
+    "win_preserves_slack": 0.95,
+    "deployment": "flow_gen --deadline-table; optional sixth trace column is extra slack in us"
+  },
+  "assumptions": [
+    "IID stationary observed price distribution, unchanged by our new bids.",
+    "Strict price<bid; ties treated as losses.",
+    "Deadline uses original solver DL_P=.95 (not fitted from these samples); 72us quantization and 50Gbps serialization.",
+    "SRPT penalty unit uses 65536-byte service states to match the existing loader; not a simulator RTT.",
+    "Objective values are explicit defaults from the original solver, not inferred from data or tuned to FCT."
+  ]
+}
